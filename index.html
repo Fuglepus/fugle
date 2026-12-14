@@ -424,6 +424,10 @@
     box-shadow:0 18px 40px -22px color-mix(in srgb, var(--ink) 45%, transparent);
   }
   .project:hover::after{opacity:1}
+  .more-projects .project:first-of-type{margin-top:18px}
+  .more-toggle{margin-top:22px;text-align:center}
+  .more-toggle .btn{font-family:inherit;cursor:pointer}
+  .more-toggle .btn[hidden]{display:none}
   .project-head{padding-right:40px}
   .project h2{font-size:1.55rem;letter-spacing:-0.02em}
   .project h2 a{border-bottom-width:0;background:linear-gradient(var(--yellow),var(--yellow)) 0 100%/100% 2px no-repeat;transition:background-size .2s ease,color .15s ease}
@@ -679,6 +683,7 @@
       </ul>
     </article>
 
+    <div class="more-projects" id="flere-prosjekter">
     <article class="project">
       <div class="project-head">
         <h2><a href="https://aistil.no" target="_blank" rel="noopener">AiStil.no</a><span class="revenue" tabindex="0" aria-label="Denne nettsiden har inntekter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span class="revenue-tip">Denne nettsiden har inntekter</span></span></h2>
@@ -867,6 +872,11 @@
         <li>Frilans</li>
       </ul>
     </article>
+    </div>
+
+    <div class="more-toggle">
+      <button class="btn btn-ghost" id="vis-mer" type="button" aria-expanded="true" aria-controls="flere-prosjekter" hidden>Vis mer</button>
+    </div>
 
   </section>
 
@@ -993,6 +1003,19 @@
       card.style.setProperty('--my', (ev.clientY - r.top) + 'px');
     });
   });
+  var more = document.getElementById('flere-prosjekter');
+  var toggle = document.getElementById('vis-mer');
+  if (more && toggle) {
+    more.hidden = true;
+    toggle.hidden = false;
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', function(){
+      var open = more.hidden;
+      more.hidden = !open;
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? 'Vis mindre' : 'Vis mer';
+    });
+  }
 })();
 </script>
 </body>
