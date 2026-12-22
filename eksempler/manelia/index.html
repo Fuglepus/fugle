@@ -17,13 +17,14 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,svg{display:block}ul,ol{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+.hjem{position:relative;z-index:5;height:48px;background:#1A2023;color:#E8EAE7;font:600 15px/1 system-ui,sans-serif;letter-spacing:0;padding:0 max(3vw,20px);display:flex;align-items:center;justify-content:space-between;gap:20px}.hjem a{display:flex;align-items:center;gap:9px;height:48px;text-decoration:none;white-space:nowrap}.hjem a:hover{text-decoration:underline;text-underline-offset:4px}.hjem a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
 .fugle{background:#1A2023;color:#E8EAE7;font:500 14px/1.45 system-ui,sans-serif;padding:14px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 .fugle a{font-weight:600;text-underline-offset:3px}
 body{background:#E8EAE7;color:#1A2023;font:400 18px/1.55 "Hanken Grotesk",sans-serif}
 img{display:block;width:100%;height:auto}
 h1,h2,h3{font-weight:400;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
 :focus-visible{outline:2px solid currentColor;outline-offset:5px}
-.topp{position:relative;height:100svh;min-height:560px;max-height:1200px;color:#fff;background:#26334A;overflow:hidden;display:flex;flex-direction:column}
+.topp{position:relative;height:calc(100svh - 48px);min-height:560px;max-height:1200px;color:#fff;background:#26334A;overflow:hidden;display:flex;flex-direction:column}
 .topp>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:72% 60%;opacity:0;transition:opacity 1.6s ease}
 .topp>img.paa{opacity:1}
 .topp::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,22,34,.42),rgba(14,22,34,.12) 38%,rgba(14,22,34,0) 60%,rgba(10,16,24,.5));pointer-events:none}
@@ -55,6 +56,7 @@ h2{font-size:clamp(2.4rem,5.2vw,5.4rem)}.bes>div p{margin-top:22px;max-width:25e
 </style>
 </head>
 <body>
+<div class="hjem" role="navigation" aria-label="Fugle"><a href="/"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M26 13L20 11.2V14.8Z" fill="#fff"/></svg>Til fugle.no</a><a href="/#eksempler">Flere eksempler</a></div>
 <header class="topp"><img class=paa data-b=kveld src="/eksempler/manelia/kveld-1200.jpg" srcset="/eksempler/manelia/kveld-1200.jpg 1200w, /eksempler/manelia/kveld.jpg 2400w" sizes="max(100vw,178vh)" width="2400" height="1350" alt="Mørk trehytte med torvtak ved et stille fjellvann, med lys i vinduet" fetchpriority=high>
 <nav><b>Månelia</b><a href="#hyttene">Hyttene</a><a href="#pris">Bestill</a></nav><h1>Tre hytter. Ingen naboer.</h1>
 <div class="tid"><p>Se hvordan det er her gjennom et døgn.</p><div role="group" aria-label="Velg klokkeslett"><button type="button" data-t="morgen" aria-pressed="false">06:40</button><button type="button" data-t="dag" aria-pressed="false">13:00</button><button type="button" data-t="kveld" aria-pressed="true">20:15</button></div></div></header>

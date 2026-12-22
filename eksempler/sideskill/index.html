@@ -17,12 +17,13 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,svg{display:block}ul,ol{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+.hjem{position:relative;z-index:5;height:48px;background:#10291F;color:#CFB7D2;font:600 15px/1 system-ui,sans-serif;letter-spacing:0;padding:0 max(3vw,20px);display:flex;align-items:center;justify-content:space-between;gap:20px}.hjem a{display:flex;align-items:center;gap:9px;height:48px;text-decoration:none;white-space:nowrap}.hjem a:hover{text-decoration:underline;text-underline-offset:4px}.hjem a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
 .fugle{background:#10291F;color:#CFB7D2;font:500 14px/1.45 system-ui,sans-serif;padding:14px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 .fugle a{font-weight:600;text-underline-offset:3px}
 body{background:#CFB7D2;color:#10291F;font:500 18px/1.5 "Albert Sans",sans-serif}
 h1,h2,.navn button,.logo{font-family:"Gloock",serif;font-weight:400;letter-spacing:-.025em}
 :focus-visible{outline:3px solid #10291F;outline-offset:4px}
-.topp{display:grid;grid-template-columns:1.08fr 1fr;min-height:min(100svh,980px)}
+.topp{display:grid;grid-template-columns:1.08fr 1fr;min-height:min(calc(100svh - 48px),980px)}
 .v{display:flex;flex-direction:column;padding:26px max(3.6vw,20px) 34px}
 nav{display:flex;align-items:baseline;gap:28px}.logo{font-size:1.65rem;margin-right:auto}nav a{text-underline-offset:5px;text-decoration-thickness:1.5px}
 h1{font-size:1.65rem;margin-top:auto;padding-top:28px}
@@ -45,6 +46,7 @@ table{width:100%;border-collapse:collapse;font-size:1.2rem}td{padding:17px 0;bor
 </style>
 </head>
 <body>
+<div class="hjem" role="navigation" aria-label="Fugle"><a href="/"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M26 13L20 11.2V14.8Z" fill="#fff"/></svg>Til fugle.no</a><a href="/#eksempler">Flere eksempler</a></div>
 <header class="topp"><div class="v"><nav><span class="logo">Sideskill</span><a href="#priser">Priser</a><a href="#finn">Finn oss</a></nav><h1>Hva skal det være?</h1>
 <div class="navn" role="group" aria-label="Velg klipp"><button type="button" data-k="kort" data-p="520" data-m="45" data-t="Maskin i nakken, saks på toppen." aria-pressed="true">Kort</button><button type="button" data-k="bob" data-p="690" data-m="60" data-t="Rett kant, tørrklippet til slutt." aria-pressed="false">Bob</button><button type="button" data-k="kroller" data-p="790" data-m="75" data-t="Klippes tørt, krøll for krøll." aria-pressed="false">Krøller</button></div>
 <div class="info" aria-live="polite"><b id="pr">520 kr</b><span id="mi">45 min</span><span id="te">Maskin i nakken, saks på toppen.</span></div>

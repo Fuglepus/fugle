@@ -17,12 +17,13 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,svg{display:block}ul,ol{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+.hjem{position:relative;z-index:5;height:48px;background:#0C1D66;color:#FFDB2A;font:600 15px/1 system-ui,sans-serif;letter-spacing:0;padding:0 max(3vw,20px);display:flex;align-items:center;justify-content:space-between;gap:20px}.hjem a{display:flex;align-items:center;gap:9px;height:48px;text-decoration:none;white-space:nowrap}.hjem a:hover{text-decoration:underline;text-underline-offset:4px}.hjem a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
 .fugle{background:#0C1D66;color:#FFDB2A;font:500 14px/1.45 system-ui,sans-serif;padding:14px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 .fugle a{font-weight:600;text-underline-offset:3px}
 body{background:#FFDB2A;color:#0C1D66;font:500 18px/1.5 "Figtree",sans-serif}
 h1,h2,h3,.logo{font-family:"Caprasimo",serif;font-weight:400;line-height:.94;letter-spacing:-.02em;text-wrap:balance}
 :focus-visible{outline:4px solid #FF6A4D;outline-offset:4px}
-.topp{display:grid;grid-template-columns:1.02fr 1fr;min-height:min(100svh,940px)}
+.topp{display:grid;grid-template-columns:1.02fr 1fr;min-height:min(calc(100svh - 48px),940px)}
 .v{display:flex;flex-direction:column;padding:26px max(4vw,20px) 40px}
 .logo{font-size:1.7rem}nav{display:flex;justify-content:space-between;align-items:center;gap:20px}nav a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:3px}
 h1{font-size:clamp(4rem,10vw,10.4rem);margin-block:auto 28px;padding-top:40px;color:#124E93}
@@ -39,6 +40,7 @@ h2{font-size:clamp(2.8rem,6.4vw,6.4rem)}.meny h2{color:#FFDB2A}.meny>div>p{margi
 </style>
 </head>
 <body>
+<div class="hjem" role="navigation" aria-label="Fugle"><a href="/"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M26 13L20 11.2V14.8Z" fill="#fff"/></svg>Til fugle.no</a><a href="/#eksempler">Flere eksempler</a></div>
 <header class="topp"><div class="v"><nav><span class="logo">Sei &amp; Sitron</span><a href="#meny">Menyen</a></nav><h1>Rett fra båten, rett i panna</h1><p>Fisk og grønt i et lite lokale med tjueåtte stoler. Menyen bestemmes av fangsten.</p><div><a class="knapp" href="#finn">Se når vi har åpent</a></div></div><div><img src="/eksempler/sei-og-sitron/fisk-900.jpg" srcset="/eksempler/sei-og-sitron/fisk-900.jpg 900w, /eksempler/sei-og-sitron/fisk.jpg 1800w" sizes="(max-width:820px) 100vw, 50vw" width="1800" height="2250" alt="Hel stekt sei i panne med brunet smør, kapers og sitron på et blått bord" fetchpriority=high></div></header>
 <main><section class="meny" id="meny"><div><h2>I kveld</h2><p>Fem retter til deling. Ta alle for 595 kroner per person.</p></div><ul><li><h3>Rå kamskjell</h3><b>165</b><span>Eple, pepperrot og iskald dill</span></li><li><h3>Stekt sei</h3><b>245</b><span>Brunet smør, sitron og sprø kapers</span></li><li><h3>Grillet spisskål</h3><b>155</b><span>Røkt rømme og hasselnøtter</span></li><li><h3>Blåskjell i cider</h3><b>195</b><span>Purre, timian og brød til å dyppe</span></li><li><h3>Sitronterte</h3><b>125</b><span>Brent marengs, ingenting mer</span></li></ul></section>
 <div class="retter"><img src="/eksempler/sei-og-sitron/kamskjell-900.jpg" srcset="/eksempler/sei-og-sitron/kamskjell-900.jpg 900w, /eksempler/sei-og-sitron/kamskjell.jpg 1600w" sizes="(max-width:820px) 100vw, 34vw" width="1600" height="1600" alt="Rå kamskjell i skjell med eple, pepperrot og dill" loading=lazy><img src="/eksempler/sei-og-sitron/blaaskjell-900.jpg" srcset="/eksempler/sei-og-sitron/blaaskjell-900.jpg 900w, /eksempler/sei-og-sitron/blaaskjell.jpg 1600w" sizes="(max-width:820px) 100vw, 34vw" width="1600" height="1600" alt="Blåskjell i cider med purre og timian, og brød ved siden av" loading=lazy><img src="/eksempler/sei-og-sitron/terte-900.jpg" srcset="/eksempler/sei-og-sitron/terte-900.jpg 900w, /eksempler/sei-og-sitron/terte.jpg 1600w" sizes="(max-width:820px) 100vw, 34vw" width="1600" height="1600" alt="Et stykke sitronterte med brent marengs" loading=lazy></div>
