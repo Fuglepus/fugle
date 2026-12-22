@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sideskill | Frisør</title>
+<meta name="description" content="Eksempel på nettside for en frisørsalong, laget av Fugle.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10291F">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block}ul,ol{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+.fugle{background:#10291F;color:#CFB7D2;font:500 14px/1.45 system-ui,sans-serif;padding:14px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+.fugle a{font-weight:600;text-underline-offset:3px}
+body{background:#CFB7D2;color:#10291F;font:500 18px/1.5 "Albert Sans",sans-serif}
+h1,h2,.navn button,.logo{font-family:"Gloock",serif;font-weight:400;letter-spacing:-.025em}
+:focus-visible{outline:3px solid #10291F;outline-offset:4px}
+.topp{display:grid;grid-template-columns:1.08fr 1fr;min-height:min(100svh,980px)}
+.v{display:flex;flex-direction:column;padding:26px max(3.6vw,20px) 34px}
+nav{display:flex;align-items:baseline;gap:28px}.logo{font-size:1.65rem;margin-right:auto}nav a{text-underline-offset:5px;text-decoration-thickness:1.5px}
+h1{font-size:1.65rem;margin-top:auto;padding-top:28px}
+.navn{display:grid;justify-items:start;margin:4px 0 22px -.03em}
+.navn button{background:none;border:0;padding:0 .06em 0 0;cursor:pointer;font-size:clamp(4rem,min(9.4vw,17svh),10.5rem);line-height:.98;color:#8C6594;transition:color .25s}
+.navn button:hover{color:#5B3D63}.navn button[aria-pressed=true]{color:#10291F}
+.info{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-bottom:18px}.info b{font-size:1.35rem;font-weight:700}
+.tider{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tider span{width:100%}
+.tider button{background:none;border:1.5px solid #10291F;padding:11px 16px;cursor:pointer;font-weight:600;font-variant-numeric:tabular-nums}
+.tider button:hover{background:#DFCDE1}.tider button[aria-pressed=true]{background:#10291F;color:#F1E9D6}
+#svar{min-height:3em;margin-top:16px;max-width:30em}
+.h{position:relative;overflow:hidden;background:#17352A}.h img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 22%;opacity:0;transition:opacity .45s}.h img.paa{opacity:1}
+.salong img{width:100%;height:auto;max-height:96svh;object-fit:cover}
+.pris{background:#10291F;color:#F1E9D6;padding:clamp(72px,9vw,150px) max(3.6vw,20px);display:grid;grid-template-columns:1fr 1.5fr;gap:44px 6vw}
+h2{font-size:clamp(2.6rem,6vw,6rem);line-height:1;text-wrap:balance}
+table{width:100%;border-collapse:collapse;font-size:1.2rem}td{padding:17px 0;border-bottom:1px solid #4C6A5C}td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.finn{background:#F1E9D6;padding:clamp(72px,9vw,150px) max(3.6vw,20px);display:grid;grid-template-columns:1.5fr 1fr;gap:36px 6vw;align-items:end}.finn td{border-color:#10291F}
+@media (max-width:820px){.topp,.pris,.finn{grid-template-columns:1fr}.v{display:contents}nav{order:1;padding:20px 20px 16px}.h{order:2;aspect-ratio:1/1.135}h1{order:3;padding:26px 20px 0;margin:0}.navn{order:4;padding:0 20px;margin:4px 0 18px}.navn button{font-size:20vw}.info,.tider,#svar{order:5;padding:0 20px}#svar{margin:16px 0 34px}nav a:not(:last-child){display:none}.salong img{aspect-ratio:4/3.6;object-position:44% 50%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topp"><div class="v"><nav><span class="logo">Sideskill</span><a href="#priser">Priser</a><a href="#finn">Finn oss</a></nav><h1>Hva skal det være?</h1>
+<div class="navn" role="group" aria-label="Velg klipp"><button type="button" data-k="kort" data-p="520" data-m="45" data-t="Maskin i nakken, saks på toppen." aria-pressed="true">Kort</button><button type="button" data-k="bob" data-p="690" data-m="60" data-t="Rett kant, tørrklippet til slutt." aria-pressed="false">Bob</button><button type="button" data-k="kroller" data-p="790" data-m="75" data-t="Klippes tørt, krøll for krøll." aria-pressed="false">Krøller</button></div>
+<div class="info" aria-live="polite"><b id="pr">520 kr</b><span id="mi">45 min</span><span id="te">Maskin i nakken, saks på toppen.</span></div>
+<div class="tider" role="group" aria-label="Velg time"><span>Ledig i dag</span><button type="button" aria-pressed="false">12:15</button><button type="button" aria-pressed="false">14:30</button><button type="button" aria-pressed="false">17:00</button></div><p id="svar" aria-live="polite">Velg en time, så holder vi stolen.</p></div>
+<div class="h"><img class="paa" data-b="kort" src="/eksempler/sideskill/kort-liten.jpg" srcset="/eksempler/sideskill/kort-liten.jpg 720w, /eksempler/sideskill/kort.jpg 1122w" sizes="(max-width:820px) 100vw, 50vw" width="1122" height="1402" alt="Mann med kort, teksturert klipp i frisørstolen" fetchpriority="high"><img class="" data-b="bob" src="/eksempler/sideskill/bob-liten.jpg" srcset="/eksempler/sideskill/bob-liten.jpg 720w, /eksempler/sideskill/bob.jpg 1122w" sizes="(max-width:820px) 100vw, 50vw" width="1122" height="1402" alt="Kvinne med mørk bob og kort pannelugg i frisørstolen" fetchpriority="low" aria-hidden="true"><img class="" data-b="kroller" src="/eksempler/sideskill/kroller-liten.jpg" srcset="/eksempler/sideskill/kroller-liten.jpg 720w, /eksempler/sideskill/kroller.jpg 1122w" sizes="(max-width:820px) 100vw, 50vw" width="1122" height="1402" alt="Kvinne med store, naturlige krøller i frisørstolen" fetchpriority="low" aria-hidden="true"></div></header>
+<main><figure class="salong"><img src="/eksempler/sideskill/salong-liten.jpg" srcset="/eksempler/sideskill/salong-liten.jpg 900w, /eksempler/sideskill/salong.jpg 1585w" sizes="(max-width:820px) 140vw, 100vw" width="1585" height="992" alt="Salongen: grønn frisørstol foran et rundt speil og mørkegrønne fliser" loading="lazy"></figure>
+<section class="pris" id="priser"><h2>Én stol, god tid</h2><table><tr><td>Kort klipp</td><td>520 kr</td></tr><tr><td>Bob</td><td>690 kr</td></tr><tr><td>Krøller</td><td>790 kr</td></tr><tr><td>Bare luggen</td><td>150 kr</td></tr><tr><td>Barn under 12</td><td>390 kr</td></tr><tr><td>Farge, fra</td><td>1&nbsp;250 kr</td></tr></table></section>
+<section class="finn" id="finn"><h2>Kom innom, også bare for luggen</h2><table><tr><td>Tirsdag til fredag</td><td>10 til 18</td></tr><tr><td>Lørdag</td><td>10 til 15</td></tr><tr><td>Søndag og mandag</td><td>Stengt</td></tr></table></section></main>
+<aside class="fugle"><span>Dette er et eksempel laget av Fugle. Sideskill er oppdiktet, og bildene er laget med KI.</span><a href="/#eksempler">Tilbake til fugle.no</a></aside>
+<script>(function(){var $=function(s){return [].slice.call(document.querySelectorAll(s))},k=$('.navn button'),t=$('.tider button'),b=$('.h img'),id=function(x){return document.getElementById(x)};
+function valgt(l){return l.filter(function(x){return x.getAttribute('aria-pressed')==='true'})[0]}
+function velg(l,x){l.forEach(function(y){y.setAttribute('aria-pressed',y===x)})}
+function skriv(){var v=valgt(k),h=valgt(t);id('pr').textContent=v.dataset.p+' kr';id('mi').textContent=v.dataset.m+' min';id('te').textContent=v.dataset.t;if(h)id('svar').textContent=v.textContent+' i dag klokka '+h.textContent+'. Dette er et eksempel, så timen blir ikke bestilt.'}
+k.forEach(function(x){x.onclick=function(){velg(k,x);b.forEach(function(i){var p=i.dataset.b===x.dataset.k;i.classList.toggle('paa',p);if(p)i.removeAttribute('aria-hidden');else i.setAttribute('aria-hidden','true')});skriv()}});
+t.forEach(function(x){x.onclick=function(){velg(t,x);skriv()}})})()</script>
+</body>
+</html>
