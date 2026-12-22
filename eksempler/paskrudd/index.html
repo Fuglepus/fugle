@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Påskrudd | Elektriker</title>
+<meta name="description" content="Eksempel på nettside for en elektriker, laget av Fugle.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C0C15">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block}ul,ol{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+.fugle{background:#1C0C15;color:#fff;font:500 14px/1.45 system-ui,sans-serif;padding:14px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+.fugle a{font-weight:600;text-underline-offset:3px}
+:root{--bg:#0D0710;--fg:#D9D3E2;--strek:#40344A;--bryt:#A9A3B4}
+.lyst{--bg:#F7DDAE;--fg:#2C0F1C;--strek:#C79E63;--bryt:#FFF8EA}
+body{background:var(--bg);color:var(--fg);font:500 18px/1.5 "Familjen Grotesk",sans-serif;transition:background .5s,color .5s}
+h1,h2,.logo{font-weight:700;letter-spacing:-.04em;line-height:.95;text-wrap:balance}
+:focus-visible{outline:3px solid #F2A33A;outline-offset:5px}
+.topp{position:relative;height:min(62.5vw,100svh);min-height:50vw;overflow:hidden;background:#0D0710;color:#F6EBDD}
+.rom,.rom img{position:absolute;inset:0;width:100%;height:100%}.rom img{object-fit:cover;object-position:50% 30%}
+.rom img+img{opacity:0;transition:opacity .25s}.lyst .rom img+img{opacity:1;animation:tenn .5s linear}
+@keyframes tenn{0%{opacity:0}18%{opacity:.65}34%{opacity:.2}100%{opacity:1}}
+.felt{position:absolute;left:3vw;top:0;right:3vw;z-index:1;pointer-events:none}.felt>*{pointer-events:auto}
+nav{display:flex;align-items:baseline;gap:2vw;padding-top:1.8vw;font-size:max(1.15vw,16px)}.logo{font-size:1.6em;margin-right:auto}nav a{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+h1{font-size:4.9vw;padding:4vw 0 2.6vw;width:21vw}h1 span{display:block}
+.lyst .m,body:not(.lyst) .l{display:none}
+.bryt{appearance:none;border:0;cursor:pointer;display:block;width:var(--s);height:var(--s);flex:none;border-radius:calc(var(--s)*.1);padding:calc(var(--s)*.15);background:var(--bryt);box-shadow:0 calc(var(--s)*.03) calc(var(--s)*.1) #0007,inset 0 1px 0 #fff8;transition:background .4s}
+.bryt i{display:block;height:100%;border-radius:calc(var(--s)*.04);background:linear-gradient(#0002,#0000 48%,#fff7 52%,#fff3);box-shadow:0 0 0 1px #0004,inset 0 calc(var(--s)*.05) calc(var(--s)*.06) #0004}
+.bryt[aria-checked=true] i{background:linear-gradient(#fff6,#fffb 48%,#0000 52%,#0002);box-shadow:0 0 0 1px #0004,inset 0 calc(var(--s)*-.05) calc(var(--s)*.06) #0003}
+.liste .bryt[aria-checked=true] i{background:linear-gradient(#FFC56B,#F2A33A 48%,#DD8415 52%,#E8952A)}
+#lys{--s:max(8.6vw,88px)}
+.pris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 7vw;padding:clamp(64px,8vw,130px) max(4vw,20px)}
+h2{font-size:clamp(2.6rem,5.6vw,5.8rem)}
+.sum{margin-top:clamp(28px,4vw,64px)}.sum b{display:block;font-size:clamp(2rem,3.4vw,3.4rem);letter-spacing:-.03em;line-height:1.1}.sum span{font-size:1.15rem}
+.liste li{display:flex;align-items:center;gap:22px;padding:18px 0;border-top:2px solid var(--strek);font-size:clamp(1.2rem,1.9vw,1.75rem);font-weight:600;line-height:1.2}.liste li:last-child{border-bottom:2px solid var(--strek)}.liste .bryt{--s:64px}.liste label{flex:1;cursor:pointer}.liste em{font-style:normal;white-space:nowrap}
+.bil img{width:100%;height:auto;max-height:100svh;object-fit:cover;object-position:50% 60%}
+.bilt{display:grid;grid-template-columns:1.25fr 1fr;gap:28px 6vw;align-items:end;padding:clamp(56px,7vw,120px) max(4vw,20px)}p{font-size:1.25rem;max-width:27em}
+.hast{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:#4A1B2B;color:#FBE9CF}.hast img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;min-height:min(46vw,86svh)}.hast div{padding:clamp(48px,5vw,90px) max(4vw,20px);align-self:center;display:grid;gap:22px}.hast h2{font-size:clamp(2.6rem,4.8vw,5rem)}
+@media (max-width:820px){.topp{height:auto;min-height:0;display:flex;flex-direction:column}.felt{position:relative;left:0;right:0;padding:0 20px;z-index:1}nav{padding-top:20px;gap:18px}h1{font-size:16.5vw;width:auto;padding:34px 0 0}#lys{--s:104px;position:absolute;right:20px;top:calc(100% + 16.5vw)}.rom{position:relative;inset:auto;height:auto;aspect-ratio:1/1.12;margin-top:-2vw}.rom img{object-position:38% 50%;-webkit-mask-image:linear-gradient(#0000,#000 22%);mask-image:linear-gradient(#0000,#000 22%)}.pris,.bilt,.hast{grid-template-columns:minmax(0,1fr)}.bil img{aspect-ratio:1/1;object-position:46% 50%}.hast img{min-height:0;aspect-ratio:1/1;object-position:56% 50%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topp"><div class="felt"><nav><span class="logo">Påskrudd</span><a href="#pris">Priser</a><a href="#hast">Haster det?</a></nav><h1 aria-live="polite"><span class="m">Mørkt hjemme?</span><span class="l">Der kom lyset.</span></h1><button class="bryt" id="lys" type="button" role="switch" aria-checked="false" aria-label="Lyset i stua"><i></i></button></div><div class="rom"><img src="/eksempler/paskrudd/av-960.jpg" srcset="/eksempler/paskrudd/av-960.jpg 960w, /eksempler/paskrudd/av.jpg 1585w" sizes="(max-width:820px) 180vw, 100vw" width="1585" height="992" alt="Mørk stue en vinterkveld, bare stearinlysene brenner" fetchpriority="high"><img src="/eksempler/paskrudd/paa-960.jpg" srcset="/eksempler/paskrudd/paa-960.jpg 960w, /eksempler/paskrudd/paa.jpg 1585w" sizes="(max-width:820px) 180vw, 100vw" width="1585" height="992" alt="" ></div></header>
+<main><section class="pris" id="pris"><div><h2>Skru på det dere trenger</h2><div class="sum" aria-live="polite"><b id="sum"></b><span id="tid"></span></div></div><ul class="liste"><li><button class="bryt" type="button" role="switch" aria-checked="true" id="j0" aria-labelledby="n0"><i></i></button><label for="j0" id="n0">Elbillader på veggen</label><em>14 900 kr</em></li><li><button class="bryt" type="button" role="switch" aria-checked="false" id="j1" aria-labelledby="n1"><i></i></button><label for="j1" id="n1">Nytt sikringsskap</label><em>24 900 kr</em></li><li><button class="bryt" type="button" role="switch" aria-checked="false" id="j2" aria-labelledby="n2"><i></i></button><label for="j2" id="n2">Ny stikkontakt</label><em>1 490 kr</em></li><li><button class="bryt" type="button" role="switch" aria-checked="false" id="j3" aria-labelledby="n3"><i></i></button><label for="j3" id="n3">Lampe i taket</label><em>990 kr</em></li></ul></section>
+<figure class="bil"><img src="/eksempler/paskrudd/lader-960.jpg" srcset="/eksempler/paskrudd/lader-960.jpg 960w, /eksempler/paskrudd/lader.jpg 1585w" sizes="(max-width:820px) 160vw, 100vw" width="1585" height="992" alt="Elbil som lader ved et mørkt trehus i snøen" loading="lazy"></figure>
+<section class="bilt"><h2>Full bil hver morgen</h2><p>Vi sjekker at sikringsskapet tåler laderen før dere kjøper den. Når vi er ferdige, får dere samsvarserklæringen.</p></section>
+<section class="hast" id="hast"><img src="/eksempler/paskrudd/folk-960.jpg" srcset="/eksempler/paskrudd/folk-960.jpg 960w, /eksempler/paskrudd/folk.jpg 1585w" sizes="(max-width:820px) 160vw, 75vw" width="1585" height="992" alt="Elektriker med skrutrekker ved siden av et lukket sikringsskap" loading="lazy"><div><h2>Lukter det svidd?</h2><p>Slå av hovedsikringen og ring oss. Vi tar telefonen hele døgnet. Ser dere røyk eller flammer, ring 110 først.</p></div></section></main>
+<aside class="fugle"><span>Dette er et eksempel laget av Fugle. Påskrudd er oppdiktet, og bildene er laget med KI.</span><a href="/#eksempler">Tilbake til fugle.no</a></aside>
+<script>(function(){var J=[[14900, 4], [24900, 7], [1490, 1], [990, 1]],$=function(x){return document.getElementById(x)},paa=function(b){return b.getAttribute('aria-checked')==='true'},snu=function(b){b.setAttribute('aria-checked',!paa(b))};
+$('lys').onclick=function(){snu(this);document.body.classList.toggle('lyst',paa(this))};
+function vis(){var s=0,t=0;J.forEach(function(j,i){if(paa($('j'+i))){s+=j[0];t+=j[1]}});$('sum').textContent=s?String(s).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+' kr':'Ingenting ennå';$('tid').textContent=!s?'Trykk på en bryter, så regner vi.':t<=2?'Vi er ferdige på et par timer.':t<=5?'Vi er ferdige på en halv dag.':t<=8?'Vi er ferdige på en dag.':'Vi er ferdige på to dager.'}
+J.forEach(function(j,i){$('j'+i).onclick=function(){snu(this);vis()}});vis()})()</script>
+</body>
+</html>
