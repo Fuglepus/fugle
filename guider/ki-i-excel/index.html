@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI i Excel: formler som virker i norsk Excel | Fugle.no</title>
+<meta name="description" content="Virker ikke formelen fra ChatGPT? Oversett den til norsk Excel med ett klikk, og lær å bruke KI til formler, rydding og analyse. Med ferdige prompter.">
+<link rel="canonical" href="https://www.fugle.no/guider/ki-i-excel/">
+<meta property="og:title" content="KI i Excel: formler som virker i norsk Excel">
+<meta property="og:description" content="Oversett formler fra ChatGPT til norsk Excel med ett klikk, og få prompter som gir riktig formel første gang.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.fugle.no/guider/ki-i-excel/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png?v=2">
+<link rel="apple-touch-icon" href="/favicon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stil.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "KI i Excel: formler som virker i norsk Excel",
+      "description": "Virker ikke formelen fra ChatGPT? Oversett den til norsk Excel med ett klikk, og lær å bruke KI til formler, rydding og analyse. Med ferdige prompter.",
+      "inLanguage": "nb-NO",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "image": "https://www.fugle.no/og.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Fugle",
+        "url": "https://www.fugle.no"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fugle",
+        "url": "https://www.fugle.no"
+      },
+      "mainEntityOfPage": "https://www.fugle.no/guider/ki-i-excel/",
+      "citation": [
+        "https://support.microsoft.com/nb-no/office/excel-funksjoner-alfabetisk-b3944572-255d-4efb-bb96-c6d90033e188",
+        "https://support.microsoft.com/nb-no/excel/how-to-correct-a-name-error",
+        "https://support.microsoft.com/nb-no/excel/functions/vlookup-function",
+        "https://support.microsoft.com/nb-no/excel/copilot/get-started-with-copilot-in-excel"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forsiden",
+          "item": "https://www.fugle.no/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guider",
+          "item": "https://www.fugle.no/guider/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "KI i Excel",
+          "item": "https://www.fugle.no/guider/ki-i-excel/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvorfor virker ikke formelen fra ChatGPT i Excel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Den er sannsynligvis skrevet for engelsk Excel. I norsk Excel må du bruke norske funksjonsnavn og semikolon mellom argumentene."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hva heter VLOOKUP på norsk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FINN.RAD. Den nyere XLOOKUP heter XOPPSLAG, og er enklere å bruke hvis du har Microsoft 365."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er KI i Excel gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Du kan få formler gratis fra ChatGPT, Claude eller Gemini og lime dem inn. Copilot inne i Excel krever et abonnement der den er med."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ChatGPT lese Excel-filen min?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, du kan laste den opp. Fjern navn, lønn og kundedata først, og kontroller alltid tallene den kommer frem til."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Må jeg oversette formler hvis jeg åpner en engelsk fil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nei. Excel oversetter formler i filen automatisk. Det er bare når du skriver eller limer inn formelen som tekst at språket må stemme."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="og:image" content="https://www.fugle.no/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="mark">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
+      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
+      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
+      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
+    </svg>
+    <a href="/">fugle.no</a>
+  </div>
+  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / KI i Excel</nav>
+</header>
+
+<main class="wrap">
+  <article>
+    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
+    <h1>KI i Excel: formler som virker i norsk Excel</h1>
+    <p class="ingress">Kort svar: formler fra ChatGPT feiler ofte i norsk Excel fordi de er engelske. Norsk Excel bruker egne navn, som HVIS i stedet for IF, og semikolon i stedet for komma. Lim formelen inn under, så får du den norske. Skriv "jeg bruker norsk Excel med semikolon" i prompten, så slipper du problemet neste gang.</p>
+<h2>Oversett formelen til norsk Excel</h2>
+<div class="verktoy" id="xl">
+  <label>Formel på engelsk
+    <textarea id="x-i" rows="3" spellcheck="false">=IFERROR(VLOOKUP(A2,Priser!A:C,3,FALSE)*1.25,"Mangler")</textarea></label>
+  <p class="v-tittel">I norsk Excel</p>
+  <p class="v-svar kode" id="x-ut" aria-live="polite"></p>
+  <p id="x-m"></p>
+  <button type="button" id="x-k">Kopier formelen</button>
+</div>
+<p>Verktøyet bytter funksjonsnavn, komma mellom argumenter og punktum i desimaltall. Tekst i anførselstegn blir stående. Det kjører i nettleseren din, og formelen sendes ikke til oss.</p>
+
+<h2>Hvorfor får du #NAVN? i Excel?</h2>
+<p>Fordi Excel ikke kjenner igjen et navn i formelen. Med formler fra KI er det nesten alltid fordi funksjonen er skrevet på engelsk. Får du i stedet beskjed om at det er et problem med formelen, er det som regel kommaene. De vanligste funksjonene heter dette:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Engelsk</th><th>Norsk</th><th>Hva den gjør</th></tr></thead>
+<tbody>
+<tr><td>IF</td><td>HVIS</td><td>Velger mellom to svar</td></tr>
+<tr><td>IFERROR</td><td>HVISFEIL</td><td>Viser noe annet når det blir feil</td></tr>
+<tr><td>VLOOKUP</td><td>FINN.RAD</td><td>Slår opp i en tabell</td></tr>
+<tr><td>XLOOKUP</td><td>XOPPSLAG</td><td>Nyere og enklere oppslag</td></tr>
+<tr><td>SUMIFS</td><td>SUMMER.HVIS.SETT</td><td>Summerer med flere vilkår</td></tr>
+<tr><td>COUNTIF</td><td>ANTALL.HVIS</td><td>Teller celler som passer</td></tr>
+<tr><td>AVERAGE</td><td>GJENNOMSNITT</td><td>Regner ut snittet</td></tr>
+<tr><td>TODAY</td><td>IDAG</td><td>Dagens dato</td></tr>
+<tr><td>TRIM</td><td>TRIMME</td><td>Fjerner ekstra mellomrom</td></tr>
+<tr><td>TRUE og FALSE</td><td>SANN og USANN</td><td>Ja og nei</td></tr>
+</tbody></table></div>
+<p>Er Excel satt til engelsk hos deg, skal du bruke de engelske navnene. Skilletegnet følger innstillingene på PC-en, så du kan ha engelske navn og likevel trenge semikolon.</p>
+
+<h2>Hvordan ber du KI om en formel?</h2>
+<p>Fortell hvilke kolonner du har, vis et par rader og si hva svaret skal bli. Da kan KI-en kontrollere seg selv.</p>
+<pre class="prompt"><code>Jeg bruker norsk Excel. Bruk norske funksjonsnavn, semikolon mellom argumentene og komma i desimaltall.
+
+Ark: Timer
+A: dato, B: ansatt, C: prosjekt, D: timer
+Eksempel: 02.12.2026 | Ola | Bad Storgata | 7,5
+
+Jeg vil summere timene per ansatt for desember 2026.
+Navnet står i F2, og svaret skal i G2.
+
+Gi meg formelen, forklar den i to setninger, og si hva svaret blir for eksempelraden.</code></pre>
+<p>Et riktig svar kan se slik ut:</p>
+<pre class="raw"><code>=SUMMER.HVIS.SETT(D:D;B:B;F2;A:A;">="&amp;DATO(2026;12;1);A:A;"&lt;"&amp;DATO(2027;1;1))</code></pre>
+<p>Den legger sammen timene i kolonne D når navnet er likt F2 og datoen er i desember. Med bare eksempelraden og Ola i F2 blir svaret 7,5.</p>
+
+<h2>Hva mer kan du bruke KI til i Excel?</h2>
+<h3>Forklare et regneark du har arvet</h3>
+<pre class="prompt"><code>Forklar denne formelen som om jeg aldri har sett den før. Hva gjør hver del, og når vil den gi feil svar? [lim inn formelen]</code></pre>
+<h3>Rydde rotete lister</h3>
+<pre class="prompt"><code>Kolonne A har telefonnumre skrevet på mange måter, for eksempel "+47 912 34 567", "91234567" og "912 34 567".
+Lag en formel for norsk Excel som gjør alle om til åtte siffer uten mellomrom.</code></pre>
+<h3>Finne ut hva tallene sier</h3>
+<p>I ChatGPT, Claude og Gemini kan du laste opp selve filen. Be om de tre viktigste endringene og hvilke celler de bygger på. Uten cellehenvisninger er det vanskelig å kontrollere svaret.</p>
+
+<h2>Skal du bruke Copilot, Claude eller ChatGPT?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Verktøy</th><th>Passer når</th></tr></thead>
+<tbody>
+<tr><td>ChatGPT eller Gemini, gratis</td><td>Du trenger en formel eller en forklaring av og til</td></tr>
+<tr><td>Copilot i Excel</td><td>Du vil at KI-en skal jobbe i arket og lage tabeller, diagrammer og formler der. Krever et abonnement som har Copilot</td></tr>
+<tr><td>Claude i Excel</td><td>Du jobber med store modeller og vil ha dem forklart og endret. Krever betalt Claude</td></tr>
+</tbody></table></div>
+<p>Copilot i Excel har tre moduser. Den starter i redigeringsmodus og kan endre arket med en gang. Velg chat når du bare vil spørre, og plan når du vil se hva den har tenkt å gjøre først. Vi viser mer i <a href="/guider/hvordan-bruke-copilot/">guiden til Copilot</a>.</p>
+
+<h2>Slik unngår du dyre feil</h2>
+<ul>
+<li><strong>Jobb på en kopi.</strong> Særlig når KI-en kan endre arket selv.</li>
+<li><strong>Test på tre rader du kan regne ut i hodet.</strong> En formel uten feilmelding kan fortsatt være feil.</li>
+<li><strong>Test en tom celle, en null og en skrivefeil.</strong> Det er der formlene ryker.</li>
+<li><strong>Ikke skjul feil med HVISFEIL for tidlig.</strong> Da ser du ikke at noe mangler. Legg den på til slutt.</li>
+<li><strong>Fjern navn og lønn før du laster opp.</strong> Bytt ut personer med Ansatt 1 og Ansatt 2. Formelen blir den samme.</li>
+</ul>
+<p>Gjør dere det samme arket hver uke, er det bedre å automatisere det. Vi har skrevet om <a href="/guider/zapier-make-n8n/">verktøyene for det</a>.</p>
+
+    <h2>Kilder</h2>
+    <p>Sjekket 22. desember 2026: <a href="https://support.microsoft.com/nb-no/office/excel-funksjoner-alfabetisk-b3944572-255d-4efb-bb96-c6d90033e188" rel="noopener">Excel-funksjoner på norsk</a>, <a href="https://support.microsoft.com/nb-no/excel/how-to-correct-a-name-error" rel="noopener">Rette en #NAVN?-feil</a>, <a href="https://support.microsoft.com/nb-no/excel/functions/vlookup-function" rel="noopener">FINN.RAD</a>, <a href="https://support.microsoft.com/nb-no/excel/copilot/get-started-with-copilot-in-excel" rel="noopener">Kom i gang med Copilot i Excel</a>. Priser og menyer endres ofte, så se der hvis noe ikke stemmer.</p>
+
+    <section class="faq" aria-label="Ofte stilte spørsmål">
+      <h2>Ofte stilte spørsmål</h2>
+      <details>
+        <summary>Hvorfor virker ikke formelen fra ChatGPT i Excel?</summary>
+        <p>Den er sannsynligvis skrevet for engelsk Excel. I norsk Excel må du bruke norske funksjonsnavn og semikolon mellom argumentene.</p>
+      </details>
+      <details>
+        <summary>Hva heter VLOOKUP på norsk?</summary>
+        <p>FINN.RAD. Den nyere XLOOKUP heter XOPPSLAG, og er enklere å bruke hvis du har Microsoft 365.</p>
+      </details>
+      <details>
+        <summary>Er KI i Excel gratis?</summary>
+        <p>Du kan få formler gratis fra ChatGPT, Claude eller Gemini og lime dem inn. Copilot inne i Excel krever et abonnement der den er med.</p>
+      </details>
+      <details>
+        <summary>Kan ChatGPT lese Excel-filen min?</summary>
+        <p>Ja, du kan laste den opp. Fjern navn, lønn og kundedata først, og kontroller alltid tallene den kommer frem til.</p>
+      </details>
+      <details>
+        <summary>Må jeg oversette formler hvis jeg åpner en engelsk fil?</summary>
+        <p>Nei. Excel oversetter formler i filen automatisk. Det er bare når du skriver eller limer inn formelen som tekst at språket må stemme.</p>
+      </details>
+    </section>
+
+    <section class="related">
+      <h2>Les også</h2>
+      <ul>
+        <li><a href="/guider/hvordan-bruke-copilot/">Hvordan bruke Copilot</a></li>
+        <li><a href="/guider/skrive-gode-prompter/">Slik skriver du gode prompter</a></li>
+        <li><a href="/guider/ki-for-sma-bedrifter/">KI for små bedrifter: dette kan automatiseres i 2026</a></li>
+        <li><a href="/guider/zapier-make-n8n/">Zapier, Make eller n8n?</a></li>
+      </ul>
+    </section>
+
+    <div class="cta-box">
+      <h2>Vil du ha KI som er laget for bedriften din?</h2>
+      <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
+      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
+    </div>
+  </article>
+</main>
+<script>(function(){var $=function(i){return document.getElementById(i)};
+var N={IF:'HVIS',IFS:'HVIS.SETT',IFERROR:'HVISFEIL',VLOOKUP:'FINN.RAD',HLOOKUP:'FINN.KOLONNE',XLOOKUP:'XOPPSLAG',INDEX:'INDEKS',MATCH:'SAMMENLIGNE',SUM:'SUMMER',SUMIF:'SUMMERHVIS',SUMIFS:'SUMMER.HVIS.SETT',SUMPRODUCT:'SUMMERPRODUKT',COUNT:'ANTALL',COUNTA:'ANTALLA',COUNTIF:'ANTALL.HVIS',COUNTIFS:'ANTALL.HVIS.SETT',AVERAGE:'GJENNOMSNITT',AVERAGEIF:'GJENNOMSNITTHVIS',AVERAGEIFS:'GJENNOMSNITT.HVIS.SETT',MIN:'MIN',ROUND:'AVRUND',ROUNDUP:'AVRUND.OPP',ROUNDDOWN:'AVRUND.NED',AND:'OG',OR:'ELLER',TODAY:'IDAG',DATE:'DATO',DATEVALUE:'DATOVERDI',YEAR:'ÅR',MONTH:'MÅNED',DAY:'DAG',DAYS:'DAGER',LEFT:'VENSTRE',RIGHT:'HØYRE',TRIM:'TRIMME',TEXT:'TEKST',SUBSTITUTE:'BYTT.UT',CONCAT:'KJED.SAMMEN',CONCATENATE:'KJEDE.SAMMEN',TEXTJOIN:'TEKST.KOMBINER',PROPER:'STOR.FORBOKSTAV',FILTER:'FILTRER',SORT:'SORTER',SORTBY:'SORTER.ETTER',UNIQUE:'UNIK',LET:'LET'};
+function norsk(f){var u=[];var ut=f.split(/("(?:[^"]|"")*"|'(?:[^']|'')*'!)/).map(function(d,i){if(i%2)return d;
+return d.replace(/([A-Z][A-Z0-9.]*)(\s*\()/gi,function(m,n,p){var k=n.toUpperCase();if(N[k])return N[k]+p;u.push(k);return m})
+.replace(/\bTRUE\b/gi,'SANN').replace(/\bFALSE\b/gi,'USANN').replace(/,/g,';').replace(/(^|[^A-Za-z0-9.])(\d+)\.(\d+)/g,'$1$2,$3')}).join('');return[ut,u]}
+function vis(){var r=norsk($('x-i').value.trim());$('x-ut').textContent=r[0];$('x-m').textContent=r[1].length?'Ikke i ordlisten vår, så sjekk navnet selv: '+r[1].filter(function(v,i,a){return a.indexOf(v)===i}).join(', ')+'.':''}
+$('x-i').addEventListener('input',vis);
+$('x-k').addEventListener('click',function(){var b=this;navigator.clipboard.writeText($('x-ut').textContent).then(function(){b.textContent='Kopiert';setTimeout(function(){b.textContent='Kopier formelen'},1800)})});vis()})();</script>
+
+<footer class="wrap">
+  <span><a href="/">fugle.no</a></span>
+  <span><a href="/guider/">Flere guider</a></span>
+</footer>
+
+</body>
+</html>

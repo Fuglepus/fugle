@@ -45,13 +45,28 @@
 .kit a.cell:hover{transform:translateY(-3px)}
 .kit a.cell b{margin-top:auto;padding-top:28px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .also{margin-top:32px;color:var(--muted);max-width:44em}
-.reads{list-style:none;border-top:1px solid var(--line)}
-.reads a{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;font:700 clamp(1.1rem,1.6vw,1.35rem)/1.25 var(--head);letter-spacing:-.015em}
-.reads a:hover{color:var(--blue)}
-.reads span{color:var(--blue)}
 @media (max-width:960px){
   .first,.three-up,.own{grid-template-columns:1fr}
   .first>div{padding:0 8px 10px}
   .rest li{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.kit a.cell{transition:none}.kit a.cell:hover{transform:none}}
+
+/* eksempler: slideshow under Hva vi kan bygge */
+.vis{margin-bottom:clamp(56px,7vw,96px)}
+.spor{position:relative;display:flex;gap:20px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(50% - 50vw);padding-inline:max(var(--pad),calc(50vw - 590px));scroll-padding-inline:max(var(--pad),calc(50vw - 590px));padding-block:6px}
+.spor::-webkit-scrollbar{display:none}
+.spor li{flex:none;width:min(86%,980px);scroll-snap-align:start}
+.spor a{display:block;text-decoration:none}
+.spor img{display:block;width:100%;height:auto;border-radius:18px;background:var(--soft)}
+.cap{display:grid;grid-template-columns:auto 1fr auto;gap:4px 20px;align-items:baseline;padding-top:18px}
+.cap strong{font:800 1.5rem/1.1 var(--head);letter-spacing:-.03em}
+.cap span{color:var(--muted)}
+.cap u{font-weight:600;color:var(--blue);text-decoration-thickness:2px;text-underline-offset:5px;white-space:nowrap}
+.styr{display:flex;align-items:center;gap:16px;margin-top:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.styr[hidden]{display:none}
+.styr button{width:52px;height:52px;border:0;border-radius:10px;background:var(--btn);color:var(--btn-ink);font:600 1.3rem/1 "Instrument Sans",system-ui,sans-serif;cursor:pointer}
+.styr button:hover:not(:disabled){background:var(--yellow);color:#17211E}
+.styr button:disabled{opacity:.25;cursor:default}
+.velg{margin-bottom:28px}
+@media (max-width:760px){.cap{grid-template-columns:1fr}.spor{gap:14px}}

@@ -181,3 +181,30 @@ html,body{overflow-x:clip}
 .guide-list li{transition:transform .2s ease}
 .guide-list li:hover{transform:translateX(4px)}
 @media (prefers-reduced-motion: reduce){ .guide-list li{transition:none} .guide-list li:hover{transform:none} }
+/* Prompter i KI-guidene er vanlig tekst og skal brytes, ikke rulles sidelengs. */
+article pre.prompt{white-space:pre-wrap;overflow-wrap:break-word}
+
+/* ===== Små verktøy i guidene ===== */
+article pre.raw{white-space:pre-wrap;overflow-wrap:break-word}
+.verktoy{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;max-width:100%}
+.verktoy label{display:block;font-size:.92rem;font-weight:600;margin-top:14px}
+.verktoy label:first-child{margin-top:0}
+.verktoy label[hidden]{display:none}
+.verktoy input,.verktoy select,.verktoy textarea{
+  display:block;width:100%;margin-top:6px;padding:10px 12px;
+  font:inherit;font-size:16px;font-weight:400;color:var(--ink);
+  background:var(--paper);border:1px solid var(--line);border-radius:8px;
+}
+.verktoy{color-scheme:light dark}
+@media (max-width:480px){article table{font-size:.84rem;hyphens:auto;-webkit-hyphens:auto}article th,article td{padding:8px 8px}}
+.verktoy textarea{resize:vertical;line-height:1.5}
+.verktoy :is(input,select,textarea,button):focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.verktoy button{
+  margin-top:16px;margin-right:8px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;
+  color:var(--paper);background:var(--blue);border:1px solid var(--blue);border-radius:8px;
+}
+.verktoy button.lett{color:var(--blue);background:none}
+.verktoy .v-tittel{font-size:.92rem;font-weight:600;margin-top:18px}
+.verktoy .v-svar{margin-top:6px;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere;max-width:none}
+.verktoy .kode{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.92rem}
+.verktoy mark{background:var(--yellow);color:#17211E;border-radius:3px;padding:0 3px}
