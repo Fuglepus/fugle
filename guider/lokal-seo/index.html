@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,29 +121,26 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lokal SEO</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lokal SEO</nav>
+  <h1>Lokal SEO: bli funnet i ditt område</h1>
+  <p class="ingress">Kort svar: lokal SEO handler om å bli valgt i Google Maps og kartet øverst i søket når folk leter etter en tjeneste i nærheten. Google vekter relevans, avstand og omdømme, og det du styrer selv er bedriftsprofilen, like opplysninger overalt, anmeldelser og en nettside som sier tydelig hva du gjør og hvor.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-lokal-seo">Hva er lokal SEO?</a></li><li><a href="#hva-avgjor-hvem-som-havner-i-kartet">Hva avgjør hvem som havner i kartet?</a></li><li><a href="#hvordan-bor-google-bedriftsprofil-settes-opp-for-lokal-seo">Hvordan bør Google Bedriftsprofil settes opp for lokal SEO?</a></li><li><a href="#hvorfor-ma-kontaktinformasjonen-vaere-lik-overalt">Hvorfor må kontaktinformasjonen være lik overalt?</a></li><li><a href="#hvor-viktige-er-anmeldelser-for-lokal-seo">Hvor viktige er anmeldelser for lokal SEO?</a></li><li><a href="#hvordan-far-en-lokal-bedrift-lenker-og-omtale">Hvordan får en lokal bedrift lenker og omtale?</a></li><li><a href="#trenger-du-egne-sider-for-hvert-sted">Trenger du egne sider for hvert sted?</a></li><li><a href="#hva-med-bedrifter-uten-fast-adresse-kunden-besoker">Hva med bedrifter uten fast adresse kunden besøker?</a></li><li><a href="#hvordan-pavirker-ki-lokale-sok">Hvordan påvirker KI lokale søk?</a></li><li><a href="#en-plan-for-de-forste-30-dagene">En plan for de første 30 dagene</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Lokal SEO: bli funnet i ditt område</h1>
-    <p class="ingress">Kort svar: lokal SEO handler om å bli valgt i Google Maps og kartet øverst i søket når folk leter etter en tjeneste i nærheten. Google vekter relevans, avstand og omdømme, og det du styrer selv er bedriftsprofilen, like opplysninger overalt, anmeldelser og en nettside som sier tydelig hva du gjør og hvor.</p>
-    <h2>Hva er lokal SEO?</h2>
+<h2 id="hva-er-lokal-seo">Hva er lokal SEO?</h2>
     <p>Lokal SEO er arbeidet med å bli valgt når noen søker etter en tjeneste i et bestemt område, enten de skriver stedsnavnet ("tannlege Sandnes") eller bare søker fra mobilen der de står ("tannlege"). Resultatet vises i Google Maps og i kartet med tre bedrifter som ligger øverst i vanlige søk, ofte over alle de organiske treffene.</p>
     <p>Det er en egen konkurranse med egne regler. En liten frisør med 150 gode anmeldelser kan slå en kjede med et stort markedsbudsjett, fordi Google her vekter nærhet og lokalt omdømme tungt. Den generelle oversikten over søkemotoroptimalisering finner du i guiden om <a href="/guider/seo-for-sma-bedrifter/">SEO for små bedrifter</a>. Her handler det bare om det lokale.</p>
 
-    <h2>Hva avgjør hvem som havner i kartet?</h2>
+    <h2 id="hva-avgjor-hvem-som-havner-i-kartet">Hva avgjør hvem som havner i kartet?</h2>
     <p>Google oppgir selv tre hovedfaktorer for lokale resultater: relevans, avstand og hvor kjent bedriften er. Google skriver også rett ut at det ikke finnes noen måte å betale seg til en bedre lokal plassering.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Faktor</th><th>Hva Google ser på</th><th>Hva du kan påvirke</th></tr></thead>
@@ -154,14 +152,14 @@
     </table></div>
     <p>Avstand er den du ikke styrer, og den forklarer hvorfor du kan ligge først når du søker fra kontoret og ikke dukker opp tre kilometer unna. Det er normalt. Det du styrer, er hvor sterk du er innenfor radiusen der du naturlig hører hjemme.</p>
 
-    <h2>Hvordan bør Google Bedriftsprofil settes opp for lokal SEO?</h2>
+    <h2 id="hvordan-bor-google-bedriftsprofil-settes-opp-for-lokal-seo">Hvordan bør Google Bedriftsprofil settes opp for lokal SEO?</h2>
     <p>Bedriftsprofilen er grunnmuren i lokal SEO, og hovedkategorien er det enkeltvalget som betyr mest. Velg den mest presise kategorien som beskriver kjernevirksomheten, legg til tilleggskategorier bare for det du faktisk gjør, og fyll ut tjenester, åpningstider, bilder og beskrivelse. Vi har en egen guide med alle stegene: <a href="/guider/google-bedriftsprofil/">Google Bedriftsprofil, slik setter du den opp riktig</a>.</p>
     <div class="tips">
       <strong>Fristelsen du må motstå</strong>
       Å legge søkeord inn i bedriftsnavnet, som "Fjordrør, rørlegger Bergen døgnvakt". Det bryter Googles retningslinjer, konkurrenter kan rapportere det, og profiler blir suspendert for det. Bruk det offisielle navnet slik det står på skiltet og i Enhetsregisteret.
     </div>
 
-    <h2>Hvorfor må kontaktinformasjonen være lik overalt?</h2>
+    <h2 id="hvorfor-ma-kontaktinformasjonen-vaere-lik-overalt">Hvorfor må kontaktinformasjonen være lik overalt?</h2>
     <p>Når navn, adresse og telefonnummer er identiske i alle kilder, blir Google tryggere på at opplysningene stemmer, og kundene ringer riktig nummer. Avvik er vanligere enn folk tror: et gammelt nummer hos én katalog, en tidligere adresse hos en annen, "AS" med og uten.</p>
     <p>I Norge vil vi sjekke disse, i denne rekkefølgen:</p>
     <ol>
@@ -173,7 +171,7 @@
     </ol>
     <p>Dette er en engangsjobb på et par timer, og så bare en sjekk når du flytter eller bytter nummer.</p>
 
-    <h2>Hvor viktige er anmeldelser for lokal SEO?</h2>
+    <h2 id="hvor-viktige-er-anmeldelser-for-lokal-seo">Hvor viktige er anmeldelser for lokal SEO?</h2>
     <p>Anmeldelser er sannsynligvis det sterkeste lokale signalet du kan påvirke selv, både for plasseringen og for om folk faktisk velger deg. Antall, hvor ferske de er, hva de sier og at du svarer, teller alt. En bedrift med 40 anmeldelser fra siste år ser mer levende ut enn en med 200 fra 2019.</p>
     <ul>
       <li><strong>Spør i riktig øyeblikk:</strong> rett etter at jobben er gjort og kunden er fornøyd, med en direkte lenke på SMS.</li>
@@ -182,7 +180,7 @@
       <li><strong>Aldri kjøp, bytt eller filtrer:</strong> Google forbyr å belønne anmeldelser eller å bare be fornøyde kunder, og falske anmeldelser er ulovlig villedende markedsføring i Norge.</li>
     </ul>
 
-    <h2>Hvordan får en lokal bedrift lenker og omtale?</h2>
+    <h2 id="hvordan-far-en-lokal-bedrift-lenker-og-omtale">Hvordan får en lokal bedrift lenker og omtale?</h2>
     <p>Lokale lenker kommer fra lokale relasjoner, og de fleste bedrifter har flere enn de tror. Gå gjennom denne listen og se hva som passer deg:</p>
     <ul>
       <li><strong>Leverandører og samarbeidspartnere:</strong> mange har sider med "forhandlere" eller "partnere". Be om å bli oppført med lenke.</li>
@@ -193,18 +191,18 @@
     </ul>
     <p>Ti slike lenker er verdt mer enn hundre fra kataloger ingen bruker. De sender også ekte besøkende, og det er tross alt poenget.</p>
 
-    <h2>Trenger du egne sider for hvert sted?</h2>
+    <h2 id="trenger-du-egne-sider-for-hvert-sted">Trenger du egne sider for hvert sted?</h2>
     <p>Bare hvis du har noe ekte å si om hvert sted. En stedsside med prosjekter du har gjort der, lokale forhold, kjøretid og egne bilder kan rangere godt. Tjue sider der bare stedsnavnet er byttet ut, kaller Google inngangssider, og de bryter retningslinjene.</p>
     <p>For de fleste lokale bedrifter holder det med én tydelig side per tjeneste, adresse og serviceområde synlig på nettsiden, og et kart på kontaktsiden. Har du flere avdelinger, skal hver avdeling ha sin egen bedriftsprofil og sin egen side på nettstedet. Bransjespesifikke råd finner du i guiden om <a href="/guider/nettside-for-handverker/">nettside for håndverkere</a>.</p>
 
-    <h2>Hva med bedrifter uten fast adresse kunden besøker?</h2>
+    <h2 id="hva-med-bedrifter-uten-fast-adresse-kunden-besoker">Hva med bedrifter uten fast adresse kunden besøker?</h2>
     <p>Kjører du ut til kunden, som rørlegger, vaskebyrå eller elektriker, skal du registrere deg som bedrift med serviceområde og skjule adressen. Du kan oppgi inntil 20 serviceområder, men Google anbefaler at de ikke strekker seg lenger enn rundt to timers kjøring fra der du holder til. Plasseringen beregnes fortsatt ut fra adressen din, så du vil stå sterkest nær base uansett hva du skriver inn.</p>
 
-    <h2>Hvordan påvirker KI lokale søk?</h2>
+    <h2 id="hvordan-pavirker-ki-lokale-sok">Hvordan påvirker KI lokale søk?</h2>
     <p>KI-tjenestene henter lokale anbefalinger fra de samme kildene som kartet: bedriftsprofilen, anmeldelsene, nettsiden og omtale andre steder. Google har erstattet de gamle spørsmål og svar-feltene i bedriftsprofilen med KI-genererte svar i Maps, og i AI-modus kan folk be om "en rørlegger i Asker som kan komme i dag og har gode anmeldelser". Svaret settes sammen av det som står om deg på nettet.</p>
     <p>Det betyr at konkrete opplysninger lønner seg mer enn før. Står det på nettsiden at du har døgnvakt, fastpris på befaring og dekker Asker og Bærum, kan en KI bruke det. Står det bare "Vi leverer kvalitet", kan den ikke det. Mer om dette i guiden om å <a href="/guider/bli-anbefalt-av-chatgpt/">bli anbefalt av ChatGPT og andre KI-er</a>.</p>
 
-    <h2>En plan for de første 30 dagene</h2>
+    <h2 id="en-plan-for-de-forste-30-dagene">En plan for de første 30 dagene</h2>
     <p>Har du ikke gjort noe lokalt arbeid før, er dette rekkefølgen vi ville fulgt:</p>
     <ol>
       <li><strong>Uke 1:</strong> opprett eller gjør krav på bedriftsprofilen, velg riktig kategori, verifiser.</li>
@@ -215,7 +213,7 @@
     <p>Etter det er lokal SEO en vane mer enn et prosjekt: nye bilder jevnlig, svar på anmeldelser samme uke, og oppdaterte åpningstider før jul, påske og fellesferien. Vil du få en enkeltside til å rangere i de vanlige resultatene under kartet også, viser guiden om <a href="/guider/komme-hoyt-pa-google/">hvordan du kommer høyt på Google</a> metoden.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva er lokal SEO?</summary>
         <p>Lokal SEO er arbeidet med å bli funnet når folk søker etter en tjeneste i et bestemt område, særlig i Google Maps og kartet med tre bedrifter øverst i søkeresultatet. Det viktigste er en utfylt Google Bedriftsprofil, like kontaktopplysninger overalt, jevnlige anmeldelser og en nettside med tydelige tjenestesider.</p>
@@ -239,7 +237,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/google-bedriftsprofil/">Google Bedriftsprofil: slik setter du den opp riktig</a></li>
         <li><a href="/guider/seo-for-sma-bedrifter/">SEO for små bedrifter: komplett nybegynnerguide</a></li>
@@ -247,19 +245,18 @@
         <li><a href="/guider/nettside-for-restaurant/">Nettside for restaurant: hva den må ha</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du bli bedriften folk finner i ditt område?</h2>
-      <p>Vi bygger raske nettsider for lokale bedrifter med moderne KI-verktøy, med tjenestesider, kontaktinformasjon og strukturerte data som spiller på lag med bedriftsprofilen din. Fortell oss hvor du holder til og hva du vil bli funnet for, så får du et konkret forslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du bli bedriften folk finner i ditt område?</h2>
+  <p>Vi bygger raske nettsider for lokale bedrifter med moderne KI-verktøy, med tjenestesider, kontaktinformasjon og strukturerte data som spiller på lag med bedriftsprofilen din. Fortell oss hvor du holder til og hva du vil bli funnet for, så får du et konkret forslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

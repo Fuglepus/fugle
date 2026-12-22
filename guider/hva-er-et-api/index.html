@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,30 +121,27 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hva er et API?</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hva er et API?</nav>
+  <h1>Hva er et API?</h1>
+  <p class="ingress">Kort svar: et API (Application Programming Interface) er en avtalt måte for to dataprogrammer å snakke sammen på. Når nettbutikken viser fraktpris fra Posten, når du betaler med Vipps på en nettside, eller når en app viser været fra Yr, er det et API som henter informasjonen fra et annet system.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-et-api-forklart-enkelt">Hva er et API, forklart enkelt?</a></li><li><a href="#hvordan-fungerer-et-api">Hvordan fungerer et API?</a></li><li><a href="#hvilke-api-er-bruker-norske-bedrifter">Hvilke API-er bruker norske bedrifter?</a></li><li><a href="#hvorfor-betyr-api-er-noe-for-bedriften-din">Hvorfor betyr API-er noe for bedriften din?</a></li><li><a href="#hva-er-en-api-nokkel">Hva er en API-nøkkel?</a></li><li><a href="#hva-er-forskjellen-pa-et-api-og-en-webhook">Hva er forskjellen på et API og en webhook?</a></li><li><a href="#andre-begreper-du-vil-mote">Andre begreper du vil møte</a></li><li><a href="#ma-du-kunne-programmere-for-a-bruke-et-api">Må du kunne programmere for å bruke et API?</a></li><li><a href="#hva-koster-det-a-lage-en-api-integrasjon">Hva koster det å lage en API-integrasjon?</a></li><li><a href="#hvordan-vi-bruker-api-er">Hvordan vi bruker API-er</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Hva er et API?</h1>
-    <p class="ingress">Kort svar: et API (Application Programming Interface) er en avtalt måte for to dataprogrammer å snakke sammen på. Når nettbutikken viser fraktpris fra Posten, når du betaler med Vipps på en nettside, eller når en app viser været fra Yr, er det et API som henter informasjonen fra et annet system.</p>
-    <h2>Hva er et API, forklart enkelt?</h2>
+<h2 id="hva-er-et-api-forklart-enkelt">Hva er et API, forklart enkelt?</h2>
     <p>Et API er en meny med ting et system kan gjøre for andre programmer, og en fast regel for hvordan man bestiller. Den vanligste forklaringen er servitøren på en restaurant. Du går ikke inn på kjøkkenet og lager maten selv. Du bestiller fra menyen, servitøren tar bestillingen med inn, og kommer tilbake med retten. Du trenger ikke vite hvordan kjøkkenet fungerer, bare hva som står på menyen.</p>
     <p>På samme måte trenger ikke nettsiden din å vite hvordan Vipps fungerer på innsiden. Den sender en bestilling til Vipps sitt API: "start en betaling på 349 kr for ordre 1043". Vipps gjør jobben og sender svar tilbake: "betalt" eller "avbrutt".</p>
     <p>Navnet er mindre skummelt enn det høres ut. Application Programming Interface betyr omtrent "grensesnitt for programmer". Et skjermbilde er et grensesnitt for mennesker. Et API er det samme for maskiner.</p>
 
-    <h2>Hvordan fungerer et API?</h2>
+    <h2 id="hvordan-fungerer-et-api">Hvordan fungerer et API?</h2>
     <p>De fleste API-er på nettet fungerer med en forespørsel og et svar over internett, på samme måte som når nettleseren din henter en nettside. Forskjellen er at svaret ikke er en pen side, men rene data, nesten alltid i formatet JSON.</p>
     <p>En forespørsel består av fire deler:</p>
     <ul>
@@ -156,7 +154,7 @@
     <pre><code>https://data.brreg.no/enhetsregisteret/api/enheter/923609016</code></pre>
     <p>Du får tilbake data om bedriften i JSON: navn, adresse, organisasjonsform, næringskode og mer. Ingen nettside, bare data som et annet program kan bruke. Det er slik et regnskapsprogram fyller inn firmaadressen automatisk når du skriver inn organisasjonsnummeret.</p>
 
-    <h2>Hvilke API-er bruker norske bedrifter?</h2>
+    <h2 id="hvilke-api-er-bruker-norske-bedrifter">Hvilke API-er bruker norske bedrifter?</h2>
     <p>Norske bedrifter bruker API-er hele tiden, ofte uten å vite det. Noen av de vanligste:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>API</th><th>Hva det brukes til</th><th>Pris</th></tr></thead>
@@ -173,7 +171,7 @@
     </table></div>
     <p>Prismodellene endres, så sjekk alltid vilkårene hos leverandøren. Poenget er at mange av de nyttigste norske API-ene er gratis, og at betalings-API-er tar betalt per transaksjon, ikke for tilgangen.</p>
 
-    <h2>Hvorfor betyr API-er noe for bedriften din?</h2>
+    <h2 id="hvorfor-betyr-api-er-noe-for-bedriften-din">Hvorfor betyr API-er noe for bedriften din?</h2>
     <p>API-er betyr noe fordi de lar systemene dine jobbe sammen, så folk slipper å kopiere data for hånd. Hver gang en ansatt skriver av en bestilling fra e-post til regnskapet, eller fra bookingsystemet til kalenderen, er det en jobb et API kunne gjort.</p>
     <ul>
       <li><strong>Mindre manuelt arbeid:</strong> ordren går rett fra nettbutikken til regnskap og lager.</li>
@@ -186,14 +184,14 @@
       "Har dere et åpent API, og er det inkludert i prisen?" Et nei er et varseltegn. Da blir det dyrt eller umulig å koble systemet til noe annet senere.
     </div>
 
-    <h2>Hva er en API-nøkkel?</h2>
+    <h2 id="hva-er-en-api-nokkel">Hva er en API-nøkkel?</h2>
     <p>En API-nøkkel er et hemmelig passord som gir et program tilgang til et API på dine vegne. Den skal behandles som et bankkort med PIN-kode. Den som har nøkkelen, kan bruke tjenesten som om de var deg, og i verste fall bruke opp kreditten din eller lese kundedata.</p>
     <p>Den vanligste feilen vi ser, er nøkler som havner i koden på nettsiden, i et offentlig GitHub-repo eller i en delt fil. Nøkler skal ligge på serveren, aldri i koden som sendes til nettleseren. Har det skjedd, har vi en egen guide: <a href="/guider/lekket-api-nokkel/">Lekket API-nøkkel: dette gjør du</a>. Flere klassiske feil finner du i <a href="/guider/vanlige-sikkerhetsfeil/">Vanlige sikkerhetsfeil</a>.</p>
 
-    <h2>Hva er forskjellen på et API og en webhook?</h2>
+    <h2 id="hva-er-forskjellen-pa-et-api-og-en-webhook">Hva er forskjellen på et API og en webhook?</h2>
     <p>Med et API spør du et system om noe, med en webhook sier systemet ifra til deg av seg selv. Hvis nettsiden din vil vite om en Vipps-betaling er fullført, kan den spørre Vipps igjen og igjen via API-et. Det er tungvint. Med en webhook ringer Vipps tilbake til en adresse du har oppgitt i det øyeblikket betalingen er gjennomført. De fleste moderne integrasjoner bruker begge: API for å gjøre ting, webhook for å få beskjed. En webhook-adresse bør alltid sjekke at meldingen faktisk kommer fra riktig avsender, ellers kan hvem som helst late som en betaling er gjennomført.</p>
 
-    <h2>Andre begreper du vil møte</h2>
+    <h2 id="andre-begreper-du-vil-mote">Andre begreper du vil møte</h2>
     <ul>
       <li><strong>REST:</strong> den vanligste stilen for API-er på nettet, med adresser og metodene GET, POST og så videre.</li>
       <li><strong>JSON:</strong> tekstformatet dataene sendes i. Lesbart for både mennesker og maskiner.</li>
@@ -202,11 +200,11 @@
       <li><strong>SDK:</strong> ferdig kode fra leverandøren som gjør det enklere å bruke API-et i et bestemt programmeringsspråk.</li>
     </ul>
 
-    <h2>Må du kunne programmere for å bruke et API?</h2>
+    <h2 id="ma-du-kunne-programmere-for-a-bruke-et-api">Må du kunne programmere for å bruke et API?</h2>
     <p>Nei, ikke lenger. Automatiseringsverktøy som Zapier, Make og n8n lar deg bruke tusenvis av API-er ved å klikke sammen flyter, se <a href="/guider/zapier-make-n8n/">Zapier, Make eller n8n?</a> Og med KI-verktøy kan du beskrive hva du vil på vanlig norsk og få koden skrevet for deg. Les mer i <a href="/guider/bygge-med-ki-uten-a-kode/">Bygge med KI uten å kode</a>.</p>
     <p>Det du fortsatt bør forstå, er det grunnleggende på denne siden: hva som sendes hvor, hvem som har nøkkelen, og hva som skjer når noe feiler. Det er der de fleste problemene oppstår.</p>
 
-    <h2>Hva koster det å lage en API-integrasjon?</h2>
+    <h2 id="hva-koster-det-a-lage-en-api-integrasjon">Hva koster det å lage en API-integrasjon?</h2>
     <p>En enkel integrasjon mellom to systemer med gode API-er er ofte en jobb på timer eller noen få dager, mens kompliserte integrasjoner med gamle systemer kan ta uker. Det som driver prisen, er sjelden selve koden. Det er hvor godt API-ene er dokumentert, hvor mange felter som må oversettes mellom systemene, og hva som skal skje når noe feiler.</p>
     <ul>
       <li><strong>Via automatiseringsverktøy:</strong> fra 0 til noen hundrelapper i måneden, pluss oppsettstid. Raskest når begge systemene har ferdige koblinger.</li>
@@ -214,11 +212,11 @@
       <li><strong>Vedlikehold:</strong> API-er endres. Leverandører fjerner gamle versjoner, ofte med noen måneders varsel. Sett av litt tid i året til å holde integrasjonene oppdatert.</li>
     </ul>
 
-    <h2>Hvordan vi bruker API-er</h2>
+    <h2 id="hvordan-vi-bruker-api-er">Hvordan vi bruker API-er</h2>
     <p>Nesten alt vi bygger, er API-er som snakker sammen. Et bookingsystem henter betaling via Vipps eller Stripe, sender bekreftelse på e-post og legger timen i kalenderen. KI-tjenestene vi har lansert, som WatchScanning og WorthPic, sender bilder til KI-modeller via API og får tilbake en vurdering på sekunder. Når vi lager integrasjoner for kunder, er de viktigste spørsmålene alltid de samme: Hvilke systemer har du, har de API, og hvor skal dataene flyte?</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva er et API på enkel norsk?</summary>
         <p>Et API er en avtalt måte for to dataprogrammer å snakke sammen på. Det fungerer som en meny: et program sender en bestilling, for eksempel hent værdata eller start en betaling, og får et svar tilbake uten å trenge å vite hvordan det andre systemet fungerer på innsiden.</p>
@@ -242,7 +240,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hva-er-mcp/">Hva er MCP?</a></li>
         <li><a href="/guider/zapier-make-n8n/">Zapier, Make eller n8n?</a></li>
@@ -250,19 +248,18 @@
         <li><a href="/guider/betaling-pa-nettsiden/">Betaling på nettsiden</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du få systemene dine til å snakke sammen?</h2>
-      <p>Vi bygger integrasjoner mellom nettside, booking, betaling, regnskap og KI, så du slipper å kopiere data for hånd. Fortell oss hvilke systemer du bruker, så sier vi hva som lar seg koble og hva det koster.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du få systemene dine til å snakke sammen?</h2>
+  <p>Vi bygger integrasjoner mellom nettside, booking, betaling, regnskap og KI, så du slipper å kopiere data for hånd. Fortell oss hvilke systemer du bruker, så sier vi hva som lar seg koble og hva det koster.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

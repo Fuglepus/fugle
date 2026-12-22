@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,25 +130,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Skru av Gemini</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Skru av Gemini</nav>
+  <h1>Skru av Gemini på Samsung, Android, Gmail og Chrome</h1>
+  <p class="ingress">Kort svar: på Samsung går du til Innstillinger, Avanserte funksjoner og Sideknapp, og bytter det lange trykket fra Gemini til menyen for å slå av telefonen. Vil du ikke ha noen assistent i det hele tatt, velger du Ingen som standard digital assistent. Gmail, Chrome og Google-søk har hver sin innstilling.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hvor-kommer-gemini-fra-og-hva-skrur-du-av">Hvor kommer Gemini fra, og hva skrur du av?</a></li><li><a href="#hvordan-far-du-av-knappen-tilbake-pa-samsung">Hvordan får du av-knappen tilbake på Samsung?</a></li><li><a href="#hvordan-skrur-du-av-gemini-helt-pa-telefonen">Hvordan skrur du av Gemini helt på telefonen?</a></li><li><a href="#kan-du-fa-tilbake-google-assistent">Kan du få tilbake Google Assistent?</a></li><li><a href="#hvordan-skrur-du-av-gemini-i-gmail">Hvordan skrur du av Gemini i Gmail?</a></li><li><a href="#hvordan-fjerner-du-gemini-fra-chrome">Hvordan fjerner du Gemini fra Chrome?</a></li><li><a href="#kan-du-sla-av-ki-svarene-i-google-sok">Kan du slå av KI-svarene i Google-søk?</a></li><li><a href="#hva-med-det-gemini-allerede-har-lagret">Hva med det Gemini allerede har lagret?</a></li><li><a href="#kilder">Kilder</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Skru av Gemini på Samsung, Android, Gmail og Chrome</h1>
-    <p class="ingress">Kort svar: på Samsung går du til Innstillinger, Avanserte funksjoner og Sideknapp, og bytter det lange trykket fra Gemini til menyen for å slå av telefonen. Vil du ikke ha noen assistent i det hele tatt, velger du Ingen som standard digital assistent. Gmail, Chrome og Google-søk har hver sin innstilling.</p>
-<h2>Hvor kommer Gemini fra, og hva skrur du av?</h2>
+<h2 id="hvor-kommer-gemini-fra-og-hva-skrur-du-av">Hvor kommer Gemini fra, og hva skrur du av?</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Det som plager deg</th><th>Løsningen</th></tr></thead>
 <tbody>
@@ -160,7 +158,7 @@
 <tr><td>KI-svar øverst i Google-søk</td><td>Kan ikke slås av, men du kan velge Nett-filteret</td></tr>
 </tbody></table></div>
 
-<h2>Hvordan får du av-knappen tilbake på Samsung?</h2>
+<h2 id="hvordan-far-du-av-knappen-tilbake-pa-samsung">Hvordan får du av-knappen tilbake på Samsung?</h2>
 <p>På nyere Galaxy-telefoner åpner et langt trykk på sideknappen Gemini i stedet for menyen for å slå av. Slik endrer du det:</p>
 <ol>
 <li>Åpne <strong>Innstillinger</strong>, og velg <strong>Avanserte funksjoner</strong> (Advanced features på engelsk).</li>
@@ -172,7 +170,7 @@
 <h3>På andre Android-telefoner</h3>
 <p>Google beskriver denne veien: Innstillinger, System, Bevegelser og <strong>Trykk og hold på/av-knappen</strong>. Søk etter "strøm" eller "bevegelse" hvis den ligger et annet sted hos deg.</p>
 
-<h2>Hvordan skrur du av Gemini helt på telefonen?</h2>
+<h2 id="hvordan-skrur-du-av-gemini-helt-pa-telefonen">Hvordan skrur du av Gemini helt på telefonen?</h2>
 <ol>
 <li><strong>Fjern den som assistent.</strong> Gå til Innstillinger, Apper, Standardapper og Digital assistent-app. Trykk på Standard digital assistent-app, og velg <strong>Ingen</strong>.</li>
 <li><strong>Slå av stemmen.</strong> Åpne Gemini-appen, trykk på Meny, profilbildet ditt og Innstillinger. Velg Snakk med Gemini med stemmen, og slå av "Hey Google".</li>
@@ -182,10 +180,10 @@
 </ol>
 <p>Velger du Ingen, mister du også talestyring av alarmer, anrop og navigasjon. Mange er fornøyde med bare å endre knappen.</p>
 
-<h2>Kan du få tilbake Google Assistent?</h2>
+<h2 id="kan-du-fa-tilbake-google-assistent">Kan du få tilbake Google Assistent?</h2>
 <p>Trolig ikke på mobilen. Googles side om å administrere Gemini sier at du ikke lenger kan bytte tilbake på telefoner og nettbrett. En annen hjelpeside beskriver fortsatt et bytte i Gemini-appen, så du kan se om valget finnes hos deg. På Samsung er Bixby et alternativ.</p>
 
-<h2>Hvordan skrur du av Gemini i Gmail?</h2>
+<h2 id="hvordan-skrur-du-av-gemini-i-gmail">Hvordan skrur du av Gemini i Gmail?</h2>
 <p>Smartfunksjoner er av som standard i EØS. Ser du likevel forslag og oppsummeringer, har du trolig sagt ja en gang. Slik skrur du dem av på PC:</p>
 <ol>
 <li>Åpne Gmail, trykk på tannhjulet, og velg <strong>Se alle innstillinger</strong>.</li>
@@ -194,20 +192,20 @@
 </ol>
 <p>Vær forsiktig med den andre haken på samme side, Smartfunksjoner i Gmail, Chat og Meet. Slår du av den, forsvinner også fanene Primær, Sosialt og Reklame. Mange får plutselig hundrevis av reklamemeldinger i innboksen og lurer på hvorfor.</p>
 
-<h2>Hvordan fjerner du Gemini fra Chrome?</h2>
+<h2 id="hvordan-fjerner-du-gemini-fra-chrome">Hvordan fjerner du Gemini fra Chrome?</h2>
 <p>På PC og Mac åpner du Innstillinger i Chrome, velger <strong>AI-innovasjoner</strong> og så <strong>Gemini i Chrome</strong>. Der slår du av at Gemini vises øverst i nettleseren og nede i systemfeltet eller på menylinjen.</p>
 
-<h2>Kan du slå av KI-svarene i Google-søk?</h2>
+<h2 id="kan-du-sla-av-ki-svarene-i-google-sok">Kan du slå av KI-svarene i Google-søk?</h2>
 <p>Nei. Google skriver at AI-oversikter ikke kan slås av. Du kan velge filteret <strong>Nett</strong> under søkefeltet etter at du har søkt. Da får du vanlige lenker uten KI-svar, men du må velge det for hvert søk. Vil du slippe helt, må du bruke en annen søkemotor.</p>
 
-<h2>Hva med det Gemini allerede har lagret?</h2>
+<h2 id="hva-med-det-gemini-allerede-har-lagret">Hva med det Gemini allerede har lagret?</h2>
 <p>Å skru av assistenten sletter ikke samtalene. Gå til gemini.google.com på PC, åpne Gemini-logg, og velg <strong>Slå av og slett loggen</strong>. Google skriver at samtalene likevel blir lagret i omtrent to måneder, også når loggen er av.</p>
 
-    <h2>Kilder</h2>
+    <h2 id="kilder">Kilder</h2>
     <p>Sjekket 22. desember 2026: <a href="https://support.google.com/gemini/answer/16938321?hl=no" rel="noopener">Administrere Gemini på Android</a>, <a href="https://www.samsung.com/uk/support/mobile-devices/how-to-customise-the-side-button-with-new-features-on-your-galaxy-phone-and-tablet/" rel="noopener">Samsung om sideknappen</a>, <a href="https://support.google.com/mail/answer/15604322?hl=no" rel="noopener">Smartfunksjoner i Gmail</a>, <a href="https://support.google.com/gemini/answer/16283624?hl=no" rel="noopener">Gemini i Chrome</a>, <a href="https://support.google.com/websearch/answer/14901683?hl=no" rel="noopener">AI-oversikter i søk</a>, <a href="https://support.google.com/gemini/answer/13278892?hl=no" rel="noopener">Gemini-logg</a>. Priser og menyer endres ofte, så se der hvis noe ikke stemmer.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hvordan slår jeg av Samsung-telefonen når Gemini kommer opp?</summary>
         <p>Hold inne sideknappen og volum ned samtidig, eller dra ned hurtigpanelet og trykk på av-ikonet. Under Innstillinger, Avanserte funksjoner og Sideknapp endrer du det for godt.</p>
@@ -231,7 +229,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hvordan-bruke-gemini/">Hvordan bruke Gemini</a></li>
         <li><a href="/guider/sla-av-copilot/">Slå av Copilot</a></li>
@@ -239,19 +237,18 @@
         <li><a href="/guider/ki-og-personvern/">KI og personvern: GDPR-regler for bedrifter</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha KI som er laget for bedriften din?</h2>
-      <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha KI som er laget for bedriften din?</h2>
+  <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

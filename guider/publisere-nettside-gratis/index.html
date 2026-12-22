@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,26 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Publisere nettside gratis</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Publisere nettside gratis</nav>
+  <h1>Slik publiserer du nettsiden gratis</h1>
+  <p class="ingress">Kort svar: legg filene i et GitHub-repo, logg inn på Vercel med GitHub-kontoen, importer repoet og trykk Deploy. Etter et minutt eller to ligger siden ute med HTTPS, og du kan koble på eget domene. For en privat side betaler du bare for domenet. Men Vercels gratisplan Hobby er kun for personlig, ikke-kommersiell bruk. Er siden for en bedrift, må den ligge på Vercel Pro til 20 dollar i måneden, eller på Cloudflare Pages, som er gratis også for bedrifter.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-trenger-du-for-du-starter">Hva trenger du før du starter?</a></li><li><a href="#steg-for-steg-fra-filer-til-nettside-pa-nett">Steg for steg: fra filer til nettside på nett</a></li><li><a href="#er-det-virkelig-gratis">Er det virkelig gratis?</a></li><li><a href="#hvilke-gratis-alternativer-finnes">Hvilke gratis alternativer finnes?</a></li><li><a href="#hvilke-feil-gjor-folk-oftest">Hvilke feil gjør folk oftest?</a></li><li><a href="#hva-med-https-og-sikkerhet">Hva med HTTPS og sikkerhet?</a></li><li><a href="#hva-ville-vi-gjort">Hva ville vi gjort?</a></li><li><a href="#hvordan-oppdaterer-du-siden-etterpa">Hvordan oppdaterer du siden etterpå?</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Slik publiserer du nettsiden gratis</h1>
-    <p class="ingress">Kort svar: legg filene i et GitHub-repo, logg inn på Vercel med GitHub-kontoen, importer repoet og trykk Deploy. Etter et minutt eller to ligger siden ute med HTTPS, og du kan koble på eget domene. For en privat side betaler du bare for domenet. Men Vercels gratisplan Hobby er kun for personlig, ikke-kommersiell bruk. Er siden for en bedrift, må den ligge på Vercel Pro til 20 dollar i måneden, eller på Cloudflare Pages, som er gratis også for bedrifter.</p>
-
-    <h2>Hva trenger du før du starter?</h2>
+<h2 id="hva-trenger-du-for-du-starter">Hva trenger du før du starter?</h2>
     <p>Du trenger tre ting: filene til nettsiden, en gratis GitHub-konto og en gratis Vercel-konto. Eget domene er valgfritt, men anbefalt.</p>
     <ul>
       <li><strong>Filene til nettsiden.</strong> Minst en <code>index.html</code>. Det kan være en side du har skrevet selv, eller noe du har laget med et KI-verktøy. Guiden om å <a href="/guider/lag-nettside-med-claude-code/">lage nettside med Claude Code</a> viser hvordan du lager en fra bunnen av.</li>
@@ -148,7 +145,7 @@
       <li><strong>Et domene (valgfritt).</strong> Et .no-domene koster typisk 100 til 250 kroner i året. Se guiden om å <a href="/guider/kjope-domene/">kjøpe domene</a>.</li>
     </ul>
 
-    <h2>Steg for steg: fra filer til nettside på nett</h2>
+    <h2 id="steg-for-steg-fra-filer-til-nettside-pa-nett">Steg for steg: fra filer til nettside på nett</h2>
     <p>Hele prosessen tar 10 til 15 minutter første gang, og etterpå oppdateres siden automatisk hver gang du lagrer en endring på GitHub.</p>
     <ol>
       <li><strong>Opprett et repo på GitHub.</strong> Logg inn på github.com, trykk New repository, gi det et navn som <code>min-nettside</code> og velg Public eller Private. Begge fungerer med Vercel.</li>
@@ -164,7 +161,7 @@
       Bruker du Claude Code eller et lignende verktøy, kan du be agenten opprette repoet, pushe koden og koble til Vercel via kommandolinjen. Da gjøres steg 1 til 5 med én instruks.
     </div>
 
-    <h2>Er det virkelig gratis?</h2>
+    <h2 id="er-det-virkelig-gratis">Er det virkelig gratis?</h2>
     <p>Ja, selve publiseringen er gratis, men gratisplanene har grenser, og Vercels Hobby-plan er forbeholdt personlig og ikke-kommersiell bruk.</p>
     <p>Det siste er det mange norske guider glemmer. Vercels retningslinjer for rimelig bruk sier rett ut at Hobby er begrenset til personlig bruk, og at all kommersiell bruk krever Pro eller Enterprise. Kommersiell betyr at noen som er involvert i siden, har økonomisk vinning av den. Vercel nevner blant annet disse eksemplene:</p>
     <ul>
@@ -188,7 +185,7 @@
     </table></div>
     <p>For en vanlig hobbyside eller portefølje er dette langt mer enn nok. Går du over grensene, stopper Vercel funksjonen til det har gått 30 dager, i stedet for å sende deg en regning.</p>
 
-    <h2>Hvilke gratis alternativer finnes?</h2>
+    <h2 id="hvilke-gratis-alternativer-finnes">Hvilke gratis alternativer finnes?</h2>
     <p>De beste gratis alternativene til Vercel er Cloudflare Pages, GitHub Pages og Netlify, og de har litt ulike regler.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Tjeneste</th><th>Gratis grenser</th><th>Bedriftsside?</th></tr></thead>
@@ -201,7 +198,7 @@
     </table></div>
     <p>Skal du publisere en bedriftsside helt gratis, er Cloudflare Pages det tryggeste valget i dag. Fremgangsmåten er nesten lik: koble til GitHub, velg repoet, og trykk deploy. GitHub Pages er perfekt for dokumentasjon, porteføljer og hobbyprosjekter, men GitHub sier selv at tjenesten ikke er ment som gratis hosting for nettbutikker eller kommersielle tjenester. Vil du sammenligne flere alternativer, inkludert vanlige webhotell, se guiden om <a href="/guider/hvor-hoste-nettside/">hvor du bør hoste nettsiden</a>.</p>
 
-    <h2>Hvilke feil gjør folk oftest?</h2>
+    <h2 id="hvilke-feil-gjor-folk-oftest">Hvilke feil gjør folk oftest?</h2>
     <p>Den vanligste feilen er at siden viser 404 fordi <code>index.html</code> ligger i feil mappe. De andre er nesten like vanlige:</p>
     <ul>
       <li><strong>API-nøkler i repoet.</strong> Et offentlig repo kan leses av alle, og roboter skanner GitHub etter nøkler hele døgnet. Legg hemmeligheter i miljøvariabler i Vercel, aldri i koden. Les mer om hva du gjør hvis det skjer, i guiden om <a href="/guider/lekket-api-nokkel/">lekket API-nøkkel</a>.</li>
@@ -211,20 +208,20 @@
       <li><strong>Ingen kontaktskjema som virker.</strong> En statisk side kan ikke sende e-post på egen hånd. Du trenger en skjematjeneste eller en liten serverfunksjon.</li>
     </ul>
 
-    <h2>Hva med HTTPS og sikkerhet?</h2>
+    <h2 id="hva-med-https-og-sikkerhet">Hva med HTTPS og sikkerhet?</h2>
     <p>HTTPS er inkludert automatisk på Vercel, Cloudflare Pages, GitHub Pages og Netlify, både på standardadressen og på eget domene.</p>
     <p>Sertifikatet fornyes av seg selv, så du trenger ikke tenke på det. Vil du forstå hva som faktisk skjer, har vi skrevet om <a href="/guider/https-og-ssl/">HTTPS og SSL-sertifikat</a>. En statisk side uten database og innlogging har dessuten svært lite angrepsflate. Det er en av grunnene til at vi anbefaler statiske sider for de fleste små bedrifter.</p>
 
-    <h2>Hva ville vi gjort?</h2>
+    <h2 id="hva-ville-vi-gjort">Hva ville vi gjort?</h2>
     <p>For en hobbyside eller portefølje: GitHub og Vercel Hobby, helt gratis. For en bedriftsside: GitHub og Cloudflare Pages gratis, eller Vercel Pro hvis du trenger serverfunksjoner og vil ha det enkleste oppsettet.</p>
     <p>Denne nettsiden ligger selv på GitHub og Vercel, og det er samme oppsett vi bruker for kundene våre. Fordi bedriftssider er kommersielle, anbefaler vi en betalt Vercel-plan eller Cloudflare Pages til dem, ikke Hobby. Det er raskt, trygt og koster lite å drifte, og du eier alt selv.</p>
-    <h2>Hvordan oppdaterer du siden etterpå?</h2>
+    <h2 id="hvordan-oppdaterer-du-siden-etterpa">Hvordan oppdaterer du siden etterpå?</h2>
     <p>Du oppdaterer siden ved å endre filene på GitHub, og Vercel publiserer den nye versjonen automatisk i løpet av sekunder.</p>
     <p>For små endringer kan du åpne filen direkte på github.com, trykke på blyantikonet, gjøre endringen og trykke Commit changes. For større jobber er det enklere å jobbe lokalt på maskinen med GitHub Desktop eller et KI-verktøy, og så sende endringene opp. Hver versjon lagres i historikken, så gjør du en feil, kan du gå tilbake til forrige versjon med noen klikk i Vercel under Deployments, eller ved å angre committen på GitHub.</p>
     <p>Et tips mange ikke kjenner til: lag en egen grein for større endringer. Vercel gir hver grein sin egen forhåndsvisningsadresse, så du kan sende lenken til en kollega eller kunde og få godkjenning før noe går ut på hovedsiden. Det er samme arbeidsflyt som profesjonelle utviklingsteam bruker, og den er gratis.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Kan jeg publisere en nettside helt gratis?</summary>
         <p>Ja. Med GitHub og Vercel, Cloudflare Pages, GitHub Pages eller Netlify kan du publisere en nettside uten å betale noe, inkludert HTTPS. Er siden for en bedrift, kan du ikke bruke Vercels gratisplan, men Cloudflare Pages er gratis også for kommersiell bruk. Det eneste som koster penger, er eget domene, typisk 100 til 250 kroner i året for et .no-domene.</p>
@@ -248,7 +245,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hvor-hoste-nettside/">Hvor bør du hoste nettsiden?</a></li>
         <li><a href="/guider/kjope-domene/">Slik kjøper du et .no-domene</a></li>
@@ -256,19 +253,18 @@
         <li><a href="/guider/lag-nettside-med-claude-code/">Lag nettside med Claude Code</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha nettsiden bygget og publisert for deg?</h2>
-      <p>Vi lager nettsiden, legger den på GitHub og publiserer den med eget domene og HTTPS, og du eier alt selv etterpå. Fortell oss hva bedriften trenger, så får du et uforpliktende prisforslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha nettsiden bygget og publisert for deg?</h2>
+  <p>Vi lager nettsiden, legger den på GitHub og publiserer den med eget domene og HTTPS, og du eier alt selv etterpå. Fortell oss hva bedriften trenger, så får du et uforpliktende prisforslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,25 +129,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Kjøpe domene</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Kjøpe domene</nav>
+  <h1>Slik kjøper du et .no-domene</h1>
+  <p class="ingress">Kort svar: sjekk at navnet er ledig, velg en norsk registrar, registrer domenet på bedriftens organisasjonsnummer og slå på automatisk fornyelse. Et .no-domene koster fra rundt 100 kr det første året og typisk 150 til 250 kr i året ved fornyelse, et .com rundt 200 til 300 kr. Hele jobben tar ti minutter, og domenet virker som regel i løpet av kort tid etter registrering.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hvem-kan-kjope-et-no-domene">Hvem kan kjøpe et .no-domene?</a></li><li><a href="#hva-koster-et-domene">Hva koster et domene?</a></li><li><a href="#steg-for-steg-slik-kjoper-du-domenet">Steg for steg: slik kjøper du domenet</a></li><li><a href="#hva-kjennetegner-et-godt-domenenavn">Hva kjennetegner et godt domenenavn?</a></li><li><a href="#bor-du-velge-no-eller-com">Bør du velge .no eller .com?</a></li><li><a href="#kan-domenet-ha-ae-o-og-a">Kan domenet ha æ, ø og å?</a></li><li><a href="#hva-gjor-du-hvis-navnet-er-tatt">Hva gjør du hvis navnet er tatt?</a></li><li><a href="#fallgruvene-som-koster-bedrifter-adressen">Fallgruvene som koster bedrifter adressen</a></li><li><a href="#hvordan-flytter-du-domenet-til-en-annen-registrar">Hvordan flytter du domenet til en annen registrar?</a></li><li><a href="#hva-skjer-etter-at-du-har-kjopt-domenet">Hva skjer etter at du har kjøpt domenet?</a></li><li><a href="#hva-vi-anbefaler">Hva vi anbefaler</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Slik kjøper du et .no-domene</h1>
-    <p class="ingress">Kort svar: sjekk at navnet er ledig, velg en norsk registrar, registrer domenet på bedriftens organisasjonsnummer og slå på automatisk fornyelse. Et .no-domene koster fra rundt 100 kr det første året og typisk 150 til 250 kr i året ved fornyelse, et .com rundt 200 til 300 kr. Hele jobben tar ti minutter, og domenet virker som regel i løpet av kort tid etter registrering.</p>
-    <h2>Hvem kan kjøpe et .no-domene?</h2>
+<h2 id="hvem-kan-kjope-et-no-domene">Hvem kan kjøpe et .no-domene?</h2>
     <p>Et .no-domene kan registreres av norske organisasjoner i Enhetsregisteret og av privatpersoner over 18 år som er registrert med fødselsnummer i Folkeregisteret. Reglene settes av Norid, som driver .no. Alle innehavere må ha norsk postadresse, og organisasjonen må ha en av organisasjonsformene regelverket godtar, noe vanlige selskaper, enkeltpersonforetak og foreninger har.</p>
     <div class="table-wrap"><table>
       <thead><tr><th></th><th>Organisasjon</th><th>Privatperson</th></tr></thead>
@@ -158,7 +156,7 @@
     </table></div>
     <p>Utenlandske selskaper uten norsk organisasjonsnummer kan ikke registrere .no direkte. Enkeltpersonforetak har organisasjonsnummer og registrerer på det, ikke på eierens fødselsnummer.</p>
 
-    <h2>Hva koster et domene?</h2>
+    <h2 id="hva-koster-et-domene">Hva koster et domene?</h2>
     <p>Et .no-domene koster typisk 150 til 250 kr i året ved fornyelse hos norske registrarer, selv om det første året ofte er billigere. Et .com koster rundt 200 til 300 kr. Prisforskjellen mellom registrarene er liten, men forskjellen på registreringspris og fornyelsespris kan være stor. Som et konkret eksempel er dette Domeneshops priser fra august 2026, inkludert mva.:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Domene</th><th>Første år</th><th>Fornyelse per år</th><th>Kommentar</th></tr></thead>
@@ -176,7 +174,7 @@
       Domeneshop solgte for eksempel .no for 30 kr i september 2026, og andre har lignende tilbud. Det er helt greit, men fornyelsen koster det samme som før. Endingene .shop og .online er de groveste eksemplene: under hundrelappen første år, rundt 600 til 700 kr hvert år etterpå.
     </div>
 
-    <h2>Steg for steg: slik kjøper du domenet</h2>
+    <h2 id="steg-for-steg-slik-kjoper-du-domenet">Steg for steg: slik kjøper du domenet</h2>
     <ol>
       <li><strong>Finn navnet.</strong> Kort, lett å si høyt, lett å stave. Bedriftsnavnet er nesten alltid best. Legg til sted eller bransje bare hvis navnet er tatt, for eksempel rorleggerbergen.no.</li>
       <li><strong>Sjekk om det er ledig.</strong> Søk hos en registrar eller på norid.no. Er det tatt, viser Norids søk hvem som har det hvis det er en organisasjon.</li>
@@ -187,7 +185,7 @@
       <li><strong>Pek domenet</strong> til nettsiden og e-posten. Det gjøres med DNS-innstillinger hos registraren, eller ved at du lar vertskapet styre DNS.</li>
     </ol>
 
-    <h2>Hva kjennetegner et godt domenenavn?</h2>
+    <h2 id="hva-kjennetegner-et-godt-domenenavn">Hva kjennetegner et godt domenenavn?</h2>
     <p>Et godt domenenavn er et du kan si høyt i telefonen uten å måtte stave det. Test det: ring en venn, si adressen én gang, og be dem skrive den. Kommer den riktig frem, er den god.</p>
     <ul>
       <li><strong>Kort:</strong> under 15 tegn før .no er et godt mål.</li>
@@ -197,13 +195,13 @@
       <li><strong>Søkeord i domenet</strong> gir lite eller ingen SEO-gevinst i dag. Velg merkevare foran søkeord.</li>
     </ul>
 
-    <h2>Bør du velge .no eller .com?</h2>
+    <h2 id="bor-du-velge-no-eller-com">Bør du velge .no eller .com?</h2>
     <p>For en bedrift med norske kunder er .no nesten alltid riktig, fordi det signaliserer at dere er norske og er det folk gjetter på først. Velg .com hvis dere selger internasjonalt eller merkevaren skal fungere utenfor Norge. Har dere råd, kjøp begge og la det ene videresende til det andre, så ingen andre kan ta det.</p>
 
-    <h2>Kan domenet ha æ, ø og å?</h2>
+    <h2 id="kan-domenet-ha-ae-o-og-a">Kan domenet ha æ, ø og å?</h2>
     <p>Ja, .no-domener kan inneholde æ, ø og å, i tillegg til a til z, tall og bindestrek, og må være mellom 2 og 63 tegn. Vi anbefaler likevel å bruke en variant uten særnorske bokstaver som hovedadresse, fordi den fungerer best i e-postadresser, på utenlandske tastaturer og i alle systemer. Kjøp gjerne æøå-varianten i tillegg og send den videre. Et domene kan ikke starte eller slutte med bindestrek.</p>
 
-    <h2>Hva gjør du hvis navnet er tatt?</h2>
+    <h2 id="hva-gjor-du-hvis-navnet-er-tatt">Hva gjør du hvis navnet er tatt?</h2>
     <p>Er domenet tatt, har du tre realistiske valg: velg en variant, kjøp det av innehaveren, eller klag hvis du har bedre rett til navnet. Domener tildeles etter prinsippet om at den som kommer først, får det, så en ledig variant er nesten alltid raskest og billigst.</p>
     <ul>
       <li><strong>Variant:</strong> legg til sted eller bransje, eller bruk .com hvis .no er tatt. Unngå varianter som ligner så mye at kundene havner hos en konkurrent.</li>
@@ -211,7 +209,7 @@
       <li><strong>Klage:</strong> mener du at noen har registrert navnet ditt urettmessig, for eksempel et varemerke dere har innarbeidet, kan saken prøves for Domeneklagenemnda. Det er ingen snarvei for å få et navn du bare har lyst på.</li>
     </ul>
 
-    <h2>Fallgruvene som koster bedrifter adressen</h2>
+    <h2 id="fallgruvene-som-koster-bedrifter-adressen">Fallgruvene som koster bedrifter adressen</h2>
     <p>Den vanligste og dyreste feilen er at domenet ikke står registrert på bedriften selv. Her er listen vi går gjennom med alle nye kunder:</p>
     <ul>
       <li><strong>Feil eier.</strong> Domenet er registrert på byrået, en tidligere ansatt eller en privatperson. Da eier ikke bedriften adressen sin. Sjekk og rett opp nå.</li>
@@ -221,10 +219,10 @@
       <li><strong>Varemerke.</strong> Ligner navnet på et kjent varemerke, kan du miste domenet i en tvist. Klager på .no-domener behandles av Domeneklagenemnda.</li>
     </ul>
 
-    <h2>Hvordan flytter du domenet til en annen registrar?</h2>
+    <h2 id="hvordan-flytter-du-domenet-til-en-annen-registrar">Hvordan flytter du domenet til en annen registrar?</h2>
     <p>Du flytter et domene ved å bestille flytting hos den nye registraren og bekrefte som innehaver; nettsiden og e-posten trenger ikke å gå ned så lenge DNS-innstillingene tas med. For .com bruker du en autorisasjonskode fra den gamle registraren, og domenet kan normalt ikke flyttes de første 60 dagene etter registrering eller forrige flytting. Noter alle DNS-oppføringer før du flytter, særlig MX-oppføringene for e-post. Har du byttet leverandør før og noe forsvant, les <a href="/guider/bytte-nettsideleverandor/">Slik bytter du nettsideleverandør uten å miste noe</a>.</p>
 
-    <h2>Hva skjer etter at du har kjøpt domenet?</h2>
+    <h2 id="hva-skjer-etter-at-du-har-kjopt-domenet">Hva skjer etter at du har kjøpt domenet?</h2>
     <p>Et domene alene viser ingenting; du må koble det til en nettside og eventuelt e-post. Disse tre tingene er separate, og det er nyttig å holde dem fra hverandre:</p>
     <ul>
       <li><strong>Domenet</strong> er adressen. Kjøpes hos registrar.</li>
@@ -233,11 +231,11 @@
     </ul>
     <p>Sørg også for at nettsiden får HTTPS, som er gratis hos alle seriøse vertskap. Mer i <a href="/guider/https-og-ssl/">Hva er HTTPS og SSL-sertifikat?</a>.</p>
 
-    <h2>Hva vi anbefaler</h2>
+    <h2 id="hva-vi-anbefaler">Hva vi anbefaler</h2>
     <p>Kjøp .no-domenet hos en norsk registrar med ryddig fornyelsespris, på bedriftens organisasjonsnummer, med automatisk fornyelse, tofaktor og en felles e-postadresse som kontakt. Kjøp .com i tillegg hvis navnet er ledig og dere tenker utover Norge. Hold domenet hos en annen leverandør enn den som lager nettsiden, så kan du alltid bytte uten å be noen om lov.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva koster et .no-domene?</summary>
         <p>Et .no-domene koster typisk 150 til 250 kr i året ved fornyelse hos norske registrarer. Det første året er ofte billigere, hos Domeneshop 99 kr mot 209 kr ved fornyelse. Selve registreringen gir ingen nettside, den kommer i tillegg.</p>
@@ -265,7 +263,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/epost-pa-eget-domene/">Slik får du e-post på eget domene</a></li>
         <li><a href="/guider/hvor-hoste-nettside/">Hvor bør du hoste nettsiden?</a></li>
@@ -273,19 +271,18 @@
         <li><a href="/guider/https-og-ssl/">Hva er HTTPS og SSL-sertifikat?</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Har du domenet, men ingen nettside?</h2>
-      <p>Vi kobler domenet ditt til en rask, skreddersydd nettside bygget med moderne KI-verktøy, og vi rydder gjerne i DNS, e-post og eierskap underveis. Send oss domenenavnet, så ser vi på det og gir deg et prisforslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Har du domenet, men ingen nettside?</h2>
+  <p>Vi kobler domenet ditt til en rask, skreddersydd nettside bygget med moderne KI-verktøy, og vi rydder gjerne i DNS, e-post og eierskap underveis. Send oss domenenavnet, så ser vi på det og gir deg et prisforslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

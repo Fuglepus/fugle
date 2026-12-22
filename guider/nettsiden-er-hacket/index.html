@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,26 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Nettsiden er hacket</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Nettsiden er hacket</nav>
+  <h1>Nettsiden er hacket: dette gjør du nå</h1>
+  <p class="ingress">Kort svar: ta siden ned eller sett den i vedlikeholdsmodus, bytt alle passord fra en ren maskin og slå på tofaktor, ta en kopi av den hackede siden som bevis, og gjenopprett fra en ren sikkerhetskopi eller rens siden. Er personopplysninger kommet på avveie, må du som regel melde fra til Datatilsynet innen 72 timer. Ikke slett noe før du har sikret bevis og forstått hvordan angriperen kom inn.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hvordan-vet-du-at-nettsiden-er-hacket">Hvordan vet du at nettsiden er hacket?</a></li><li><a href="#steg-1-stopp-skaden-de-forste-timene">Steg 1: stopp skaden de første timene</a></li><li><a href="#steg-2-finn-ut-hvordan-angriperen-kom-inn">Steg 2: finn ut hvordan angriperen kom inn</a></li><li><a href="#steg-3-rens-eller-gjenopprett-siden">Steg 3: rens eller gjenopprett siden</a></li><li><a href="#ma-du-varsle-datatilsynet">Må du varsle Datatilsynet?</a></li><li><a href="#hvem-andre-bor-du-varsle">Hvem andre bør du varsle?</a></li><li><a href="#hvordan-hindrer-du-at-det-skjer-igjen">Hvordan hindrer du at det skjer igjen?</a></li><li><a href="#hva-koster-det-a-fikse-en-hacket-nettside">Hva koster det å fikse en hacket nettside?</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Nettsiden er hacket: dette gjør du nå</h1>
-    <p class="ingress">Kort svar: ta siden ned eller sett den i vedlikeholdsmodus, bytt alle passord fra en ren maskin og slå på tofaktor, ta en kopi av den hackede siden som bevis, og gjenopprett fra en ren sikkerhetskopi eller rens siden. Er personopplysninger kommet på avveie, må du som regel melde fra til Datatilsynet innen 72 timer. Ikke slett noe før du har sikret bevis og forstått hvordan angriperen kom inn.</p>
-
-    <h2>Hvordan vet du at nettsiden er hacket?</h2>
+<h2 id="hvordan-vet-du-at-nettsiden-er-hacket">Hvordan vet du at nettsiden er hacket?</h2>
     <p>De vanligste tegnene er at Google eller nettleseren viser en advarsel, at siden sender besøkende videre til spam eller svindel, eller at det dukker opp sider og brukere du ikke har laget.</p>
     <ul>
       <li>Chrome viser en rød advarsel om at siden er farlig eller villedende.</li>
@@ -151,7 +148,7 @@
       <li>Google Search Console varsler om sikkerhetsproblemer.</li>
     </ul>
 
-    <h2>Steg 1: stopp skaden de første timene</h2>
+    <h2 id="steg-1-stopp-skaden-de-forste-timene">Steg 1: stopp skaden de første timene</h2>
     <p>Det første du skal gjøre, er å hindre at angrepet rammer flere besøkende, og sikre at angriperen mister tilgangen.</p>
     <ol>
       <li><strong>Sett siden i vedlikeholdsmodus eller ta den ned.</strong> Hos de fleste webhotell kan du midlertidig stenge siden fra kontrollpanelet. Det er bedre å være nede noen timer enn å spre skadevare til kundene dine.</li>
@@ -166,7 +163,7 @@
       Ikke slett de mistenkelige filene og håp det går over. Uten å finne hullet angriperen brukte, er det svært vanlig at siden blir hacket på nytt innen dager.
     </div>
 
-    <h2>Steg 2: finn ut hvordan angriperen kom inn</h2>
+    <h2 id="steg-2-finn-ut-hvordan-angriperen-kom-inn">Steg 2: finn ut hvordan angriperen kom inn</h2>
     <p>De fleste angrep på små bedriftssider skjer gjennom utdaterte utvidelser, svake eller gjenbrukte passord, eller lekkede nøkler. Det er sjelden noe avansert.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Vanlig årsak</th><th>Hvor du ser etter spor</th></tr></thead>
@@ -181,7 +178,7 @@
     </table></div>
     <p>Sjekk tilgangsloggene hos webhotellet for rare forespørsler rundt tidspunktet angrepet startet, og se etter filer med nylig endringsdato. Har siden blitt laget med KI-verktøy, er lekkede nøkler og manglende tilgangsregler i databasen de vanligste synderne. Les guiden om <a href="/guider/lekket-api-nokkel/">lekket API-nøkkel</a> og <a href="/guider/vanlige-sikkerhetsfeil/">vanlige sikkerhetsfeil</a>.</p>
 
-    <h2>Steg 3: rens eller gjenopprett siden</h2>
+    <h2 id="steg-3-rens-eller-gjenopprett-siden">Steg 3: rens eller gjenopprett siden</h2>
     <p>Den sikreste løsningen er å gjenopprette fra en sikkerhetskopi tatt før angrepet, og deretter tette hullet før siden går live igjen.</p>
     <ol>
       <li><strong>Finn en ren sikkerhetskopi.</strong> Gå tilbake til en dato du vet var før angrepet. Mange angrep ligger skjult i uker før de oppdages, så velg heller for gammel enn for ny.</li>
@@ -192,12 +189,12 @@
     </ol>
     <p>Er siden bygget som en statisk side på GitHub og Vercel eller lignende, er jobben ofte enklere: rull tilbake til en tidligere commit, bytt tilgangsnøkler og publiser på nytt. Det er en av grunnene til at vi anbefaler statiske sider, se guiden om å <a href="/guider/publisere-nettside-gratis/">publisere nettside gratis</a>.</p>
 
-    <h2>Må du varsle Datatilsynet?</h2>
+    <h2 id="ma-du-varsle-datatilsynet">Må du varsle Datatilsynet?</h2>
     <p>Ja, hvis angrepet har ført til at personopplysninger er kommet på avveie, endret eller blitt utilgjengelige, må du som hovedregel melde avviket til Datatilsynet innen 72 timer etter at du ble klar over det.</p>
     <p>Dette følger av GDPR artikkel 33. Unntaket er hvis det er usannsynlig at bruddet medfører risiko for personene det gjelder. Er risikoen høy, for eksempel hvis passord, helseopplysninger eller betalingsinformasjon er lekket, må du også varsle de berørte selv etter artikkel 34. Avviksmelding sendes via skjemaet på datatilsynet.no. Du kan sende en foreløpig melding og fylle på senere, så vent ikke på at alt er avklart. Du skal også dokumentere avviket internt, også når du ikke melder det.</p>
     <p>Typiske personopplysninger på en nettside er kontaktskjemaer, kundekontoer, bestillinger, nyhetsbrevlister og bookinger. Har siden bare vært en ren informasjonsside uten skjemaer eller brukere, er det mindre sannsynlig at du har meldeplikt, men vurder det konkret. Mer om reglene finner du i guiden om <a href="/guider/ki-og-personvern/">KI og personvern</a>.</p>
 
-    <h2>Hvem andre bør du varsle?</h2>
+    <h2 id="hvem-andre-bor-du-varsle">Hvem andre bør du varsle?</h2>
     <p>I tillegg til Datatilsynet bør du vurdere å varsle politiet, webhotellet, kundene dine og Google.</p>
     <ul>
       <li><strong>Politiet:</strong> datainnbrudd er straffbart, og en anmeldelse kan være nødvendig for forsikringen. Anmeld via politiet.no.</li>
@@ -207,7 +204,7 @@
       <li><strong>Google:</strong> når siden er ren, ber du om ny vurdering under Sikkerhetsproblemer i Google Search Console. Advarselen forsvinner vanligvis i løpet av noen dager. Se guiden om <a href="/guider/google-search-console/">Google Search Console</a>.</li>
     </ul>
 
-    <h2>Hvordan hindrer du at det skjer igjen?</h2>
+    <h2 id="hvordan-hindrer-du-at-det-skjer-igjen">Hvordan hindrer du at det skjer igjen?</h2>
     <p>De fleste angrep stoppes av tre enkle tiltak: automatiske oppdateringer, tofaktor på alle kontoer og jevnlige sikkerhetskopier som lagres et annet sted enn selve siden.</p>
     <ul>
       <li>Slå på automatiske oppdateringer for publiseringsløsning og utvidelser, eller ha en avtale med noen som gjør det jevnlig.</li>
@@ -218,12 +215,12 @@
       <li>Vurder om du trenger en tung publiseringsløsning i det hele tatt. En statisk side har svært lite å angripe.</li>
     </ul>
     <p>Vil du lese mer om hvordan du bygger trygt fra starten, har vi skrevet om <a href="/guider/sikkerhet-nar-du-bygger-med-ki/">sikkerhet når du bygger med KI</a>.</p>
-    <h2>Hva koster det å fikse en hacket nettside?</h2>
+    <h2 id="hva-koster-det-a-fikse-en-hacket-nettside">Hva koster det å fikse en hacket nettside?</h2>
     <p>Prisen varierer fra noen timers arbeid til en helt ny nettside, avhengig av hvor dypt angrepet sitter og om du har en ren sikkerhetskopi.</p>
     <p>Med en fersk og ren sikkerhetskopi kan jobben være gjort på et par timer. Uten kopi, og med et angrep som har spredd seg til databasen og flere filer, kan opprydding bli både dyrt og usikkert. Da er det ofte bedre å bygge siden på nytt på en tryggere plattform enn å betale for å lappe den gamle, særlig hvis den bygger på en utdatert WordPress-installasjon med mange utvidelser. En enkel, statisk bedriftsside er i dag ofte rimeligere å bygge på nytt enn mange tror.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva gjør jeg først hvis nettsiden er hacket?</summary>
         <p>Ta siden ned eller sett den i vedlikeholdsmodus, bytt alle passord fra en ren maskin og slå på tofaktorautentisering. Ta en kopi av den hackede siden med filer og logger før du rydder, slik at du kan finne ut hvordan angriperen kom inn.</p>
@@ -247,7 +244,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/vanlige-sikkerhetsfeil/">Vanlige sikkerhetsfeil</a></li>
         <li><a href="/guider/lekket-api-nokkel/">Lekket API-nøkkel: dette gjør du</a></li>
@@ -255,19 +252,18 @@
         <li><a href="/guider/https-og-ssl/">Hva er HTTPS og SSL-sertifikat?</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Trenger du hjelp med en hacket nettside?</h2>
-      <p>Vi hjelper med å rydde opp, finne hullet og bygge siden på nytt på en tryggere plattform hvis det trengs. Send oss adressen og hva du ser, så svarer vi så raskt vi kan med en ærlig vurdering.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Trenger du hjelp med en hacket nettside?</h2>
+  <p>Vi hjelper med å rydde opp, finne hullet og bygge siden på nytt på en tryggere plattform hvis det trengs. Send oss adressen og hva du ser, så svarer vi så raskt vi kan med en ærlig vurdering.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

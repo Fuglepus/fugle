@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,26 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Egen nettbestilling for restaurant</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Egen nettbestilling for restaurant</nav>
+  <h1>Egen nettbestilling for restaurant eller Wolt og Foodora?</h1>
+  <p class="ingress">Kort svar: Wolt og Foodora er gode til å skaffe nye kunder, men dyre for kunder du allerede har. Grunnsatsen ligger typisk på rundt 25 til 30 prosent per ordre når plattformen leverer, og kampanjer og abonnementsrabatter kommer på toppen. En egen nettbestilling med Vipps og kort koster 2 til 3 prosent i betalingsgebyr pluss drift. De fleste restauranter tjener mest på å bruke begge: plattformene for synlighet, og egen bestilling for stamkundene.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hvor-mye-tar-wolt-og-foodora-i-provisjon">Hvor mye tar Wolt og Foodora i provisjon?</a></li><li><a href="#hva-koster-egen-nettbestilling-sammenlignet-med-wolt">Hva koster egen nettbestilling sammenlignet med Wolt?</a></li><li><a href="#hva-er-fordelene-med-wolt-og-foodora">Hva er fordelene med Wolt og Foodora?</a></li><li><a href="#slik-flytter-du-faste-kunder-over-til-egen-bestilling">Slik flytter du faste kunder over til egen bestilling</a></li><li><a href="#hvor-raskt-tjener-en-egen-losning-seg-inn">Hvor raskt tjener en egen løsning seg inn?</a></li><li><a href="#hva-ma-en-egen-nettbestilling-ha">Hva må en egen nettbestilling ha?</a></li><li><a href="#hvilke-typer-egen-bestillingslosning-finnes">Hvilke typer egen bestillingsløsning finnes?</a></li><li><a href="#hva-vi-ville-gjort-som-restauranteier">Hva vi ville gjort som restauranteier</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Egen nettbestilling for restaurant eller Wolt og Foodora?</h1>
-    <p class="ingress">Kort svar: Wolt og Foodora er gode til å skaffe nye kunder, men dyre for kunder du allerede har. Grunnsatsen ligger typisk på rundt 25 til 30 prosent per ordre når plattformen leverer, og kampanjer og abonnementsrabatter kommer på toppen. En egen nettbestilling med Vipps og kort koster 2 til 3 prosent i betalingsgebyr pluss drift. De fleste restauranter tjener mest på å bruke begge: plattformene for synlighet, og egen bestilling for stamkundene.</p>
-
-    <h2>Hvor mye tar Wolt og Foodora i provisjon?</h2>
+<h2 id="hvor-mye-tar-wolt-og-foodora-i-provisjon">Hvor mye tar Wolt og Foodora i provisjon?</h2>
     <p>Wolt og Foodora tar typisk rundt 25 til 30 prosent av ordreverdien når de også leverer maten. Ingen av dem publiserer en fast sats. Wolt skriver på sidene for restauranter bare at provisjonen beregnes av bestillingene du får gjennom plattformen, og satsen står i den enkelte avtalen.</p>
     <p>Tallene som finnes offentlig, kommer fra restauranteiere og forskning:</p>
     <ul>
@@ -155,7 +152,7 @@
       Ta frem månedsoppgjøret fra plattformen og del totalt trekk på total omsetning. Det tallet, ikke den avtalte grunnsatsen, er det du skal sammenligne med.
     </div>
 
-    <h2>Hva koster egen nettbestilling sammenlignet med Wolt?</h2>
+    <h2 id="hva-koster-egen-nettbestilling-sammenlignet-med-wolt">Hva koster egen nettbestilling sammenlignet med Wolt?</h2>
     <p>En egen nettbestilling koster deg i hovedsak betalingsgebyr på 2 til 3 prosent per ordre, pluss en fast månedskostnad for systemet. Regnestykket under bruker en snittordre på 400 kr og 300 ordre i måneden, altså 120 000 kr i omsetning.</p>
     <div class="table-wrap"><table>
       <thead><tr><th></th><th>Wolt eller Foodora (30 %)</th><th>Egen bestilling, henting</th></tr></thead>
@@ -170,12 +167,12 @@
     <p>Betalingsgebyret er regnet ut fra listeprisene: Vipps MobilePay oppgir standardpriser fra 2,49 % + 1 kr til 2,99 % + 1 kr for nettbetaling, og Stripe tar 2,4 % + 2 kr for norske og europeiske kort. Større volum kan gi bedre satser.</p>
     <p>Tabellen er urettferdig mot plattformene på ett punkt: de leverer maten. Har du ikke egne sjåfører, må du enten tilby henting, ansette bud eller bruke en leveringstjeneste. Wolt tilbyr for eksempel Wolt Drive, der Wolt-bud leverer bestillinger fra din egen nettbutikk. Prisen avtales direkte med Wolt, så be om et tilbud og regn det mot provisjonen du betaler i dag. Begge plattformene har også modeller der du leverer selv eller kunden henter. Spør hva satsen blir da, for det endrer regnestykket.</p>
 
-    <h2>Hva er fordelene med Wolt og Foodora?</h2>
+    <h2 id="hva-er-fordelene-med-wolt-og-foodora">Hva er fordelene med Wolt og Foodora?</h2>
     <p>Den store fordelen er at plattformene gir deg kunder du ellers aldri ville fått.</p>
     <p>Folk som åpner Wolt en fredag kveld, har ikke bestemt seg for hvor de skal spise. De blar. Er du ikke der, finnes du ikke for dem. Plattformene tar seg også av bud, kundeservice ved forsinkelser og betaling. For en ny restaurant uten etablert kundebase kan det være verdt hver krone.</p>
     <p>Derfor anbefaler vi sjelden å melde seg ut. Det som er dyrt, er når de faste kundene dine, de som uansett ville bestilt fra deg, også går via plattformen. Da betaler du 30 prosent for en kunde du allerede hadde.</p>
 
-    <h2>Slik flytter du faste kunder over til egen bestilling</h2>
+    <h2 id="slik-flytter-du-faste-kunder-over-til-egen-bestilling">Slik flytter du faste kunder over til egen bestilling</h2>
     <p>Den mest effektive strategien er å gjøre egen bestilling litt bedre for kunden enn plattformen, og så fortelle om den overalt.</p>
     <ol>
       <li><strong>Gi en grunn til å bestille direkte.</strong> En liten rabatt på henting, en gratis drikke, raskere hentetid eller stempelkort. Du har god margin å gi av når alternativet er 30 prosent.</li>
@@ -186,13 +183,13 @@
     </ol>
     <p>Flytter du bare 100 av 300 månedlige ordre over til egen bestilling, med tallene fra tabellen over, sparer du rundt 10 000 kr i måneden.</p>
 
-    <h2>Hvor raskt tjener en egen løsning seg inn?</h2>
+    <h2 id="hvor-raskt-tjener-en-egen-losning-seg-inn">Hvor raskt tjener en egen løsning seg inn?</h2>
     <p>En egen nettbestilling tjener seg inn raskt hvis du klarer å flytte en del av de faste kundene, og nesten aldri hvis ingen får vite om den.</p>
     <p>Regn slik: ta antall ordre du realistisk kan flytte i måneden, gang med snittordren, og gang med forskjellen mellom plattformens sats og betalingsgebyret. Med 100 ordre à 400 kr og 30 prosent mot 3 prosent blir det rundt 10 800 kr i måneden. Trekk fra månedskostnaden for systemet og eventuell rabatt du gir for å bestille direkte. Det som er igjen, er det du faktisk sparer, og det beløpet skal betale ned løsningen.</p>
     <p>Vær ærlig med deg selv om tallet du setter inn. En pizzarestaurant med mange stamkunder i nabolaget kan flytte mye. En sushirestaurant i sentrum med mange engangskunder fra appen flytter mindre. Begynn med å telle hvor mange av Wolt-ordrene som kommer fra kunder som har bestilt før, hvis plattformen gir deg det tallet. Det er den beste indikatoren du har.</p>
     <p>Husk også verdien som ikke står i tabellen: når kunden bestiller hos deg, får du e-post eller telefonnummer med samtykke, og kan sende et tilbud en stille tirsdag. Det kan du ikke med kunder som tilhører plattformen.</p>
 
-    <h2>Hva må en egen nettbestilling ha?</h2>
+    <h2 id="hva-ma-en-egen-nettbestilling-ha">Hva må en egen nettbestilling ha?</h2>
     <p>En egen nettbestilling må være minst like rask å bruke som Wolt, ellers velger kunden appen de kjenner.</p>
     <ul>
       <li><strong>Vipps og kort.</strong> Vipps er det mange nordmenn forventer, og kort med Apple Pay og Google Pay bør også være med. Se guiden om <a href="/guider/betaling-pa-nettsiden/">betaling på nettsiden</a>.</li>
@@ -204,7 +201,7 @@
     </ul>
     <p>Spør også regnskapsføreren hvordan nettsalget skal bokføres sammen med kassesystemet ditt, så du ikke får to adskilte verdener i regnskapet.</p>
 
-    <h2>Hvilke typer egen bestillingsløsning finnes?</h2>
+    <h2 id="hvilke-typer-egen-bestillingslosning-finnes">Hvilke typer egen bestillingsløsning finnes?</h2>
     <p>Du har tre hovedvalg: modulen i kassesystemet, en ferdig bestillingsplattform eller en skreddersydd løsning.</p>
     <ul>
       <li><strong>Modul i kassesystemet.</strong> Mange av kassesystemene norske restauranter bruker, har egen nettbestilling som tillegg. Fordelen er at ordrene havner rett i kassen. Ulempen er ofte et standard utseende og begrenset kontroll.</li>
@@ -212,13 +209,13 @@
       <li><strong>Skreddersydd.</strong> En bestillingsside bygget for akkurat din meny, dine hentetider og din profil, koblet til Vipps og kjøkkenet. Gir mest kontroll og ingen løpende provisjon utover betalingsgebyret.</li>
     </ul>
 
-    <h2>Hva vi ville gjort som restauranteier</h2>
+    <h2 id="hva-vi-ville-gjort-som-restauranteier">Hva vi ville gjort som restauranteier</h2>
     <p>Vi ville beholdt Wolt eller Foodora som markedsføringskanal og bygget egen bestilling for stamkundene ved siden av.</p>
     <p>Start med henting, som er enklest og har høyest margin. Mål hvor mange som bestiller direkte de første tre månedene. Går det bra, kan du vurdere egen levering i nærområdet eller en leveringspartner. Vi har skrevet mer om helheten i <a href="/guider/nettside-for-restaurant/">nettside for restaurant</a>, og om du selger mer enn mat, se <a href="/guider/lage-nettbutikk/">slik lager du nettbutikk</a>.</p>
     <p>Vi bygger raske bestillingsløsninger med Vipps for restauranter, og fordi vi jobber med moderne KI-verktøy, blir det en engangskostnad som for mange tjenes inn på noen måneder med spart provisjon. Les mer på <a href="/tjenester/">tjenestesiden</a>.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hvor mye tar Wolt i provisjon fra restauranter?</summary>
         <p>Wolt og Foodora publiserer ikke faste satser, men restauranteiere og forskning peker på rundt 25 til 30 prosent av ordreverdien når plattformen leverer. Kampanjer, betalt synlighet og høyere trekk på ordre fra abonnenter kan gjøre det reelle trekket større. Den eksakte satsen står i din avtale.</p>
@@ -242,7 +239,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/nettside-for-restaurant/">Nettside for restaurant: hva den må ha</a></li>
         <li><a href="/guider/betaling-pa-nettsiden/">Betaling på nettsiden: Vipps, Stripe, Klarna og Nets</a></li>
@@ -250,19 +247,18 @@
         <li><a href="/guider/lokal-seo/">Lokal SEO: bli funnet i ditt område</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ta tilbake stamkundene fra plattformene?</h2>
-      <p>Vi bygger egen nettbestilling for restauranter, med Vipps, kort og ordrer rett til kjøkkenet. Send oss menyen og hvor mange ordre dere har i måneden, så regner vi på hva dere kan spare.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ta tilbake stamkundene fra plattformene?</h2>
+  <p>Vi bygger egen nettbestilling for restauranter, med Vipps, kort og ordrer rett til kjøkkenet. Send oss menyen og hvor mange ordre dere har i måneden, så regner vi på hva dere kan spare.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

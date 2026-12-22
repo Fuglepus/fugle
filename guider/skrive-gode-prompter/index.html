@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,29 +121,26 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Slik skriver du gode prompter</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Slik skriver du gode prompter</nav>
+  <h1>Slik skriver du gode prompter</h1>
+  <p class="ingress">Kort svar: en god prompt forteller KI-en det samme som du ville fortalt en flink ny kollega: hva oppgaven er, hvorfor den skal gjøres, hvem resultatet er for, hvilken informasjon den skal bygge på, og hvordan svaret skal se ut. Jo mer relevant kontekst du gir, jo mindre må modellen gjette, og det er gjettingen som gir de generiske svarene.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-en-prompt">Hva er en prompt?</a></li><li><a href="#malen-vi-bruker-for-gode-prompter">Malen vi bruker for gode prompter</a></li><li><a href="#for-og-etter-eksempler-som-viser-forskjellen">Før og etter: eksempler som viser forskjellen</a></li><li><a href="#teknikker-som-faktisk-virker">Teknikker som faktisk virker</a></li><li><a href="#vanlige-feil-som-gir-darlige-svar">Vanlige feil som gir dårlige svar</a></li><li><a href="#lag-gjenbrukbare-prompter-for-jobben">Lag gjenbrukbare prompter for jobben</a></li><li><a href="#er-prompting-forskjellig-for-chatgpt-claude-og-gemini">Er prompting forskjellig for ChatGPT, Claude og Gemini?</a></li><li><a href="#hva-vi-anbefaler">Hva vi anbefaler</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Slik skriver du gode prompter</h1>
-    <p class="ingress">Kort svar: en god prompt forteller KI-en det samme som du ville fortalt en flink ny kollega: hva oppgaven er, hvorfor den skal gjøres, hvem resultatet er for, hvilken informasjon den skal bygge på, og hvordan svaret skal se ut. Jo mer relevant kontekst du gir, jo mindre må modellen gjette, og det er gjettingen som gir de generiske svarene.</p>
-    <h2>Hva er en prompt?</h2>
+<h2 id="hva-er-en-prompt">Hva er en prompt?</h2>
     <p>En prompt er instruksjonen du gir en KI-modell, alt fra et kort spørsmål til en side med bakgrunn, eksempler og krav. Modeller som ChatGPT, Claude og Gemini har ikke tilgang til tankene dine. De vet ikke hvem kundene dine er, hvilken tone bedriften har, eller hva du prøvde i går. Alt de ikke får vite, fyller de inn med det mest gjennomsnittlige svaret. Det er derfor KI-tekst så ofte føles generisk.</p>
     <p>Den gode nyheten er at moderne modeller er svært flinke til å følge instruksjoner. Du trenger ingen magiske formuleringer eller triks. Du trenger å være tydelig.</p>
 
-    <h2>Malen vi bruker for gode prompter</h2>
+    <h2 id="malen-vi-bruker-for-gode-prompter">Malen vi bruker for gode prompter</h2>
     <p>En god prompt har fem deler: oppgave, kontekst, materiale, format og grenser. Ikke alle trengs hver gang, men tenk gjennom dem før du skriver noe viktig.</p>
     <ol>
       <li><strong>Oppgaven:</strong> hva skal gjøres, med et tydelig verb. Skriv, oppsummer, sammenlign, finn feil i, foreslå.</li>
@@ -166,7 +164,7 @@ Si unnskyld én gang, forklar hva som har skjedd, og tilby gratis frakt
 på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
     <p>Sammenlign med "skriv et svar til en sur kunde". Den første gir et svar du kan sende nesten uendret. Den andre gir en mal du må skrive om.</p>
 
-    <h2>Før og etter: eksempler som viser forskjellen</h2>
+    <h2 id="for-og-etter-eksempler-som-viser-forskjellen">Før og etter: eksempler som viser forskjellen</h2>
     <p>Den raskeste måten å lære prompting på er å se hvor lite som skal til. Her er typiske prompter fra småbedrifter, og hvordan vi ville skrevet dem:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Svak prompt</th><th>Sterk prompt</th></tr></thead>
@@ -179,7 +177,7 @@ på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
     </table></div>
     <p>Legg merke til at de sterke promptene ikke er smartere formulert. De inneholder bare mer av det modellen trenger å vite.</p>
 
-    <h2>Teknikker som faktisk virker</h2>
+    <h2 id="teknikker-som-faktisk-virker">Teknikker som faktisk virker</h2>
     <p>De teknikkene som gir mest effekt i 2026, er enkle: gi eksempler, forklar hvorfor, del opp store oppgaver og be modellen stille spørsmål.</p>
     <ul>
       <li><strong>Vis et eksempel.</strong> Lim inn en tekst du liker og skriv "i samme stil som dette". Ett godt eksempel slår et avsnitt med beskrivelser av tone. Er du redd for at den kopierer for mye, gi to eller tre ulike eksempler.</li>
@@ -195,7 +193,7 @@ på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
       Les prompten din som om du var en ny ansatt uten noen bakgrunn. Hadde du skjønt hva som skulle gjøres, og hvordan et godt resultat ser ut? Hvis ikke, mangler det kontekst.
     </div>
 
-    <h2>Vanlige feil som gir dårlige svar</h2>
+    <h2 id="vanlige-feil-som-gir-darlige-svar">Vanlige feil som gir dårlige svar</h2>
     <p>Den vanligste feilen er for lite kontekst, men det finnes flere gjengangere:</p>
     <ul>
       <li><strong>Å godta første svar.</strong> Prompting er en samtale. Si hva som var bra og hva som må endres: "kortere, mer konkret, fjern andre avsnitt".</li>
@@ -205,20 +203,20 @@ på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
       <li><strong>Én enorm prompt for alt.</strong> Lange prompter er ikke et problem i seg selv, men en prompt med ti ulike oppgaver gir ti halvgode svar.</li>
     </ul>
 
-    <h2>Lag gjenbrukbare prompter for jobben</h2>
+    <h2 id="lag-gjenbrukbare-prompter-for-jobben">Lag gjenbrukbare prompter for jobben</h2>
     <p>Når du har en prompt som fungerer, lagre den. De fleste KI-tjenester lar deg i dag lage egne instruksjoner eller prosjekter, som Prosjekter i ChatGPT og Claude eller Gems i Gemini, der du legger inn fast bakgrunn om bedriften, tonen og målgruppen én gang. Da slipper du å gjenta konteksten hver gang, og alle i bedriften får likere resultater.</p>
     <p>En god fast instruks for en liten bedrift kan inneholde: hva bedriften gjør, hvem kundene er, tre til fem ord om tonen, ord og uttrykk dere bruker og ikke bruker, og en kort tekst som viser stilen. Det tar en halvtime å skrive og sparer timer hver uke.</p>
     <p>Det samme prinsippet ligger bak alt vi bygger med KI. En <a href="/guider/chatbot-pa-nettsiden/">chatbot på nettsiden</a> er i bunn og grunn en svært godt gjennomarbeidet prompt pluss en kunnskapsbase. Når vi bygger med kodeverktøy som <a href="/guider/hva-er-claude-code/">Claude Code</a>, er prompten i praksis kravspesifikasjonen.</p>
 
-    <h2>Er prompting forskjellig for ChatGPT, Claude og Gemini?</h2>
+    <h2 id="er-prompting-forskjellig-for-chatgpt-claude-og-gemini">Er prompting forskjellig for ChatGPT, Claude og Gemini?</h2>
     <p>Grunnprinsippene er de samme for alle de store modellene: tydelig oppgave, god kontekst, eksempler og et klart format. Forskjellene sitter mer i personligheten enn i hvordan du bør skrive. Noen modeller er ordrike av natur og trenger beskjed om å være korte, andre følger instruksjoner svært bokstavelig og gjør akkurat det du ber om, verken mer eller mindre. Vil du ha ekstra innsats, si det. Vil du at den bare skal foreslå og ikke endre noe, si det også. Les mer om forskjellene i <a href="/guider/claude-vs-chatgpt/">Claude vs ChatGPT</a>.</p>
     <p>For oppgaver som krever resonnering, som analyse, planlegging og matematikk, har de nyeste modellene innebygd tenking. Der trenger du ikke lenger skrive "tenk steg for steg". Det hjelper mer å gi dem god kontekst og et tydelig mål.</p>
 
-    <h2>Hva vi anbefaler</h2>
+    <h2 id="hva-vi-anbefaler">Hva vi anbefaler</h2>
     <p>Bruk malen med oppgave, kontekst, materiale, format og grenser i en uke på ekte arbeidsoppgaver. Lagre de promptene som fungerer. Etter en uke har du et lite bibliotek som gjør KI til et verktøy du stoler på, ikke et lotteri. Vil du vite hvor KI gir mest nytte i en liten bedrift, les <a href="/guider/ki-for-sma-bedrifter/">KI for små bedrifter</a>.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva er en god prompt?</summary>
         <p>En god prompt forteller KI-modellen hva oppgaven er, hvorfor den skal gjøres, hvem resultatet er for, hvilket materiale den skal bygge på og hvordan svaret skal se ut. Jo mer relevant kontekst, jo mindre må modellen gjette.</p>
@@ -242,7 +240,7 @@ på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/ki-for-sma-bedrifter/">KI for små bedrifter</a></li>
         <li><a href="/guider/claude-vs-chatgpt/">Claude vs ChatGPT</a></li>
@@ -253,19 +251,18 @@ på neste ordre. Ikke lov en leveringsdato vi ikke vet.</code></pre>
         <li><a href="/guider/jobbsoknad-med-ki/">Skrive jobbsøknad med KI</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du få mer ut av KI i bedriften?</h2>
-      <p>Vi bygger KI-løsninger med gjennomarbeidede instruksjoner og kunnskapsbaser, og hjelper bedrifter å sette opp faste prompter som gir like gode resultater for alle ansatte. Fortell oss hva dere bruker KI til i dag, så foreslår vi hva som kan bli bedre.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du få mer ut av KI i bedriften?</h2>
+  <p>Vi bygger KI-løsninger med gjennomarbeidede instruksjoner og kunnskapsbaser, og hjelper bedrifter å sette opp faste prompter som gir like gode resultater for alle ansatte. Fortell oss hva dere bruker KI til i dag, så foreslår vi hva som kan bli bedre.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

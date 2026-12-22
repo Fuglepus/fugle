@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,25 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lage nettside for bedrift</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lage nettside for bedrift</nav>
+  <h1>Slik lager du nettside for bedriften</h1>
+  <p class="ingress">Kort svar: bestem hva siden skal få kunden til å gjøre, kjøp et .no-domene i bedriftens navn, skriv tekstene før du tenker på design, velg om du bygger selv eller får hjelp, og publiser med Google Bedriftsprofil på plass samme dag. En enkel bedriftsside på fem sider kan være oppe på én til to uker og koste fra et par hundrelapper i året til noen titusen, avhengig av hvem som bygger.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-ma-en-bedriftsnettside-inneholde">Hva må en bedriftsnettside inneholde?</a></li><li><a href="#steg-1-bestem-hva-siden-skal-fa-folk-til-a-gjore">Steg 1: Bestem hva siden skal få folk til å gjøre</a></li><li><a href="#steg-2-kjop-domenet-i-bedriftens-navn">Steg 2: Kjøp domenet i bedriftens navn</a></li><li><a href="#steg-3-velg-hvordan-siden-skal-bygges">Steg 3: Velg hvordan siden skal bygges</a></li><li><a href="#steg-4-skriv-tekstene-for-designet">Steg 4: Skriv tekstene før designet</a></li><li><a href="#steg-5-skaff-egne-bilder">Steg 5: Skaff egne bilder</a></li><li><a href="#steg-6-fa-lovkravene-pa-plass">Steg 6: Få lovkravene på plass</a></li><li><a href="#steg-7-publiser-og-koble-til-domenet">Steg 7: Publiser og koble til domenet</a></li><li><a href="#steg-8-sorg-for-at-kundene-finner-dere">Steg 8: Sørg for at kundene finner dere</a></li><li><a href="#hva-bor-sta-i-avtalen-med-den-som-bygger-siden">Hva bør stå i avtalen med den som bygger siden?</a></li><li><a href="#hvor-lang-tid-tar-det-a-lage-en-bedriftsnettside">Hvor lang tid tar det å lage en bedriftsnettside?</a></li><li><a href="#vanlige-feil-vi-ser-igjen-og-igjen">Vanlige feil vi ser igjen og igjen</a></li><li><a href="#hva-vi-selv-ville-gjort">Hva vi selv ville gjort</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Slik lager du nettside for bedriften</h1>
-    <p class="ingress">Kort svar: bestem hva siden skal få kunden til å gjøre, kjøp et .no-domene i bedriftens navn, skriv tekstene før du tenker på design, velg om du bygger selv eller får hjelp, og publiser med Google Bedriftsprofil på plass samme dag. En enkel bedriftsside på fem sider kan være oppe på én til to uker og koste fra et par hundrelapper i året til noen titusen, avhengig av hvem som bygger.</p>
-    <h2>Hva må en bedriftsnettside inneholde?</h2>
+<h2 id="hva-ma-en-bedriftsnettside-inneholde">Hva må en bedriftsnettside inneholde?</h2>
     <p>En god bedriftsnettside trenger bare fem ting: hva dere gjør, hvem det er for, hva det koster eller hvordan man får pris, hvorfor kunden skal velge dere, og en enkel måte å ta kontakt på. Alt utover det er bonus. De fleste små bedrifter klarer seg utmerket med disse sidene:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Side</th><th>Hva den skal gjøre</th><th>Må ha?</th></tr></thead>
@@ -154,18 +152,18 @@
     </table></div>
     <p>Merk at ehandelsloven krever at næringsdrivende som tilbyr tjenester på nett, oppgir navn, adresse, e-post og organisasjonsnummer på en lett tilgjengelig måte. Bunnteksten er det naturlige stedet.</p>
 
-    <h2>Steg 1: Bestem hva siden skal få folk til å gjøre</h2>
+    <h2 id="steg-1-bestem-hva-siden-skal-fa-folk-til-a-gjore">Steg 1: Bestem hva siden skal få folk til å gjøre</h2>
     <p>Det første du må avgjøre, er én hovedhandling: ringe, sende forespørsel, bestille time eller kjøpe. Alt på siden skal lede dit. En rørlegger vil ha telefoner, en frisør vil ha bookinger, et regnskapsbyrå vil ha utfylte skjema. Skriv handlingen ned før du gjør noe annet.</p>
     <p>Skriv også ned de tre spørsmålene kundene oftest stiller dere på telefon. Svarene på dem er det viktigste innholdet nettsiden kan ha, både for kundene og for Google.</p>
 
-    <h2>Steg 2: Kjøp domenet i bedriftens navn</h2>
+    <h2 id="steg-2-kjop-domenet-i-bedriftens-navn">Steg 2: Kjøp domenet i bedriftens navn</h2>
     <p>Domenet skal registreres på bedriftens organisasjonsnummer, ikke på leverandøren eller nevøen som hjelper deg. Et .no-domene koster fra rundt 100 kr det første året, men fornyelsen er det som teller: hos Domeneshop koster .no 99 kr å registrere og 209 kr i året å fornye, inkludert mva. En organisasjon kan ha opptil 100 .no-domener. Velg et kort navn uten bindestreker hvis du kan, og kjøp gjerne stavevarianter du vet folk vil skrive feil. Vi går gjennom alt i guiden om å <a href="/guider/kjope-domene/">kjøpe domene</a>.</p>
     <div class="tips">
       <strong>Den dyreste feilen vi ser</strong>
       Bedrifter som oppdager at domenet står registrert på et byrå de ikke lenger samarbeider med. Sjekk hvem som står som innehaver i Norids søk på norid.no. Står det ikke bedriftens navn, få det flyttet nå.
     </div>
 
-    <h2>Steg 3: Velg hvordan siden skal bygges</h2>
+    <h2 id="steg-3-velg-hvordan-siden-skal-bygges">Steg 3: Velg hvordan siden skal bygges</h2>
     <p>Du har i praksis fire veier, og riktig valg avhenger mer av hvor mye tid du har enn av hvor mye penger du har. Her er de ærlig sammenlignet:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Måte</th><th>Typisk pris</th><th>Tid fra start til publisert</th><th>Passer for</th></tr></thead>
@@ -178,14 +176,14 @@
     </table></div>
     <p>Usikker mellom plattformene? Vi har egne sammenligninger av <a href="/guider/wordpress-eller-egen-nettside/">WordPress mot skreddersydd</a> og <a href="/guider/wix-eller-egen-nettside/">Wix, Squarespace eller egen nettside</a>.</p>
 
-    <h2>Steg 4: Skriv tekstene før designet</h2>
+    <h2 id="steg-4-skriv-tekstene-for-designet">Steg 4: Skriv tekstene før designet</h2>
     <p>Tekstene bør være ferdige før noen begynner på design, fordi design uten innhold nesten alltid må gjøres om. Dette er punktet der flest prosjekter stopper opp: siden er pen, men ingen har skrevet hva som skal stå på den.</p>
     <p>Skriv slik du snakker til en kunde. Start hver side med det kunden lurer på, ikke med historien om bedriften. "Vi fikser lekkasjer i Bergen samme dag" slår "Velkommen til vår nettside" hver eneste gang. Nevn sted, pris eller prisnivå og hva som skjer når noen tar kontakt.</p>
 
-    <h2>Steg 5: Skaff egne bilder</h2>
+    <h2 id="steg-5-skaff-egne-bilder">Steg 5: Skaff egne bilder</h2>
     <p>Egne bilder av folk, lokaler og arbeid gjør mer for tilliten enn noe annet visuelt grep. Et halvt dagsverk med en lokal fotograf koster gjerne noen få tusenlapper og kan brukes i årevis. Har du ikke budsjett, holder en nyere mobil i dagslys langt. Unngå generiske bildebankbilder av smilende folk i møterom; kundene ser rett gjennom dem.</p>
 
-    <h2>Steg 6: Få lovkravene på plass</h2>
+    <h2 id="steg-6-fa-lovkravene-pa-plass">Steg 6: Få lovkravene på plass</h2>
     <p>En norsk bedriftsnettside må i praksis oppfylle fire krav: kontaktinformasjon med organisasjonsnummer, personvernerklæring, lovlig bruk av informasjonskapsler og universell utforming.</p>
     <ul>
       <li><strong>Personvernerklæring:</strong> nødvendig så snart dere har kontaktskjema, nyhetsbrev eller analyse. Den skal si hva dere samler inn, hvorfor, hvor lenge og hvem dere deler med.</li>
@@ -194,7 +192,7 @@
       <li><strong>HTTPS:</strong> ikke et lovkrav i seg selv, men nettlesere merker sider uten HTTPS som usikre. Det er gratis hos alle seriøse vertskap.</li>
     </ul>
 
-    <h2>Steg 7: Publiser og koble til domenet</h2>
+    <h2 id="steg-7-publiser-og-koble-til-domenet">Steg 7: Publiser og koble til domenet</h2>
     <p>Når siden er ferdig, legges den på et vertskap og domenet pekes dit via DNS. Hos nettsidebyggere skjer hosting automatisk. Bygger dere selv eller får noen til å bygge en egen side, kan den ligge gratis eller nesten gratis på moderne plattformer. Vi forklarer forskjellene i <a href="/guider/hvor-hoste-nettside/">hvor du bør hoste nettsiden</a>.</p>
     <p>Sjekk dette før du sier at siden er ferdig:</p>
     <ol>
@@ -205,10 +203,10 @@
       <li>Kjør siden gjennom PageSpeed Insights. Hovedinnholdet bør vises innen 2,5 sekunder på mobil, som er Googles grense for god Largest Contentful Paint. Mer i <a href="/guider/treg-nettside/">Hvorfor er nettsiden treg?</a>.</li>
     </ol>
 
-    <h2>Steg 8: Sørg for at kundene finner dere</h2>
+    <h2 id="steg-8-sorg-for-at-kundene-finner-dere">Steg 8: Sørg for at kundene finner dere</h2>
     <p>En ny nettside får nesten ingen besøk av seg selv; det er Google Bedriftsprofil og Search Console som setter den på kartet. For lokale bedrifter er bedriftsprofilen ofte viktigere enn selve nettsiden, fordi det er den som vises i kartet når noen søker "elektriker i nærheten". Sett den opp med samme navn, adresse og telefon som på nettsiden. Steg for steg står i guiden om <a href="/guider/google-bedriftsprofil/">Google Bedriftsprofil</a>.</p>
 
-    <h2>Hva bør stå i avtalen med den som bygger siden?</h2>
+    <h2 id="hva-bor-sta-i-avtalen-med-den-som-bygger-siden">Hva bør stå i avtalen med den som bygger siden?</h2>
     <p>Avtalen bør slå fast at bedriften eier domenet, tekstene, bildene og koden, og hva det koster å få gjort endringer etterpå. Det høres byråkratisk ut, men det er her de dyre konfliktene oppstår to år senere. Be om dette skriftlig før dere sier ja:</p>
     <ul>
       <li>Fast pris eller et tak på timer, og hva som regnes som tillegg.</li>
@@ -218,10 +216,10 @@
       <li>Hvordan dere får med dere siden hvis dere vil bytte leverandør. Se <a href="/guider/bytte-nettsideleverandor/">Slik bytter du nettsideleverandør</a>.</li>
     </ul>
 
-    <h2>Hvor lang tid tar det å lage en bedriftsnettside?</h2>
+    <h2 id="hvor-lang-tid-tar-det-a-lage-en-bedriftsnettside">Hvor lang tid tar det å lage en bedriftsnettside?</h2>
     <p>En enkel bedriftsnettside tar realistisk én til fire uker fra start til publisert, og det er nesten alltid innholdet som tar tid, ikke teknikken. Selve byggingen kan i dag gjøres på dager. Tekst, bilder og godkjenning fra alle som skal ha en mening, tar resten.</p>
 
-    <h2>Vanlige feil vi ser igjen og igjen</h2>
+    <h2 id="vanlige-feil-vi-ser-igjen-og-igjen">Vanlige feil vi ser igjen og igjen</h2>
     <ul>
       <li><strong>For mange sider for tidlig.</strong> Fem gode sider slår femten halvferdige.</li>
       <li><strong>Ingen priser.</strong> Selv et prisnivå ("fra 1 200 kr") gir flere henvendelser enn "ta kontakt for pris".</li>
@@ -230,11 +228,11 @@
       <li><strong>Siden blir aldri oppdatert.</strong> Gamle åpningstider og en nyhet fra 2021 forteller kunden at dere kanskje har lagt ned.</li>
     </ul>
 
-    <h2>Hva vi selv ville gjort</h2>
+    <h2 id="hva-vi-selv-ville-gjort">Hva vi selv ville gjort</h2>
     <p>For en typisk liten bedrift ville vi kjøpt .no-domenet i dag, skrevet tekstene til fem sider på en kveld, tatt bilder på mobilen en lys formiddag, og fått siden bygget som en rask, statisk side uten tunge systemer å vedlikeholde. Så ville vi brukt mer tid på Google Bedriftsprofil og på å samle anmeldelser enn på design. Det er der kundene kommer fra.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Kan jeg lage nettside for bedriften selv?</summary>
         <p>Ja. Med en nettsidebygger som Wix eller Squarespace kan de fleste lage en enkel side på noen helger. Det krevende er sjelden teknikken, men å skrive gode tekster og ta gode bilder. Vil du ha eget design og raskere side, lønner det seg ofte å få hjelp.</p>
@@ -258,7 +256,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hva-koster-en-nettside/">Hva koster en nettside i 2026?</a></li>
         <li><a href="/guider/seo-for-sma-bedrifter/">SEO for små bedrifter: komplett nybegynnerguide</a></li>
@@ -266,19 +264,18 @@
         <li><a href="/guider/skrive-tekster-til-nettside/">Slik skriver du nettsidetekster som selger</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du heller at vi bygger den?</h2>
-      <p>Vi lager raske, skreddersydde bedriftsnettsider med moderne KI-verktøy, og du eier domene, innhold og kode selv. Fortell oss litt om bedriften, så får du et konkret prisforslag. Se også hva vi tilbyr på <a href="/tjenester/">tjenestesiden</a>.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du heller at vi bygger den?</h2>
+  <p>Vi lager raske, skreddersydde bedriftsnettsider med moderne KI-verktøy, og du eier domene, innhold og kode selv. Fortell oss litt om bedriften, så får du et konkret prisforslag. Se også hva vi tilbyr på <a href="/tjenester/">tjenestesiden</a>.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

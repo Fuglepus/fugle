@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,26 +78,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lage app uten å kode</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Lage app uten å kode</nav>
+  <h1>Hvordan lage en app uten å kunne kode</h1>
+  <p class="ingress">Kort svar: ja, det går, og det har aldri vært enklere. I 2026 kan du beskrive appen din på vanlig norsk og få den bygget av KI. Her er de reelle alternativene, hva de koster, og hvor grensene faktisk går.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#de-tre-veiene-til-en-app-uten-koding">De tre veiene til en app uten koding</a></li><li><a href="#start-med-nettapp-ikke-app-store">Start med nettapp, ikke App Store</a></li><li><a href="#slik-kommer-du-i-gang-konkret">Slik kommer du i gang, konkret</a></li><li><a href="#hvor-grensene-gar">Hvor grensene går</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Hvordan lage en app uten å kunne kode</h1>
-    <p class="ingress">Kort svar: ja, det går, og det har aldri vært enklere. I 2026 kan du beskrive appen din på vanlig norsk og få den bygget av KI. Her er de reelle alternativene, hva de koster, og hvor grensene faktisk går.</p>
-
-    <h2>De tre veiene til en app uten koding</h2>
+<h2 id="de-tre-veiene-til-en-app-uten-koding">De tre veiene til en app uten koding</h2>
 
     <h3>1. KI-verktøy som skriver koden for deg</h3>
     <p>Verktøy som Claude Code lar deg bygge ekte programvare ved å beskrive hva du vil ha. Du skriver "lag en app der brukere kan registrere treningsøktene sine og se statistikk", og verktøyet lager filene, retter feil og legger appen ut på nett. Dette kalles ofte "vibe coding", og du kan lese mer i guiden vår <a href="/guider/hva-er-vibe-coding/">Hva er vibe coding?</a></p>
@@ -108,14 +105,14 @@
     <h3>3. Betale noen for å bygge den</h3>
     <p>Den klassiske veien, men også her har KI endret prisbildet. Det som før kostet flere hundre tusen hos et apputviklingsbyrå, kan i dag ofte leveres til en brøkdel av noen som behersker KI-verktøyene. Se vår <a href="/guider/hva-koster-en-nettside/">prisguide</a> for hvordan du bør tenke rundt pris.</p>
 
-    <h2>Start med nettapp, ikke App Store</h2>
+    <h2 id="start-med-nettapp-ikke-app-store">Start med nettapp, ikke App Store</h2>
     <p>Mange tror en app må ligge i App Store eller Google Play. For de fleste idéer er en nettapp et bedre førstevalg: den fungerer på alle enheter via nettleseren, kan legges til på hjemskjermen med eget ikon, og du slipper app-butikkenes godkjenningsprosesser og avgifter. Når nettappen har bevist at folk vil bruke den, kan du vurdere en ekte mobilapp etterpå.</p>
     <div class="tips">
       <strong>Vår erfaring</strong>
       Flere av produktene våre, som klokkeautentiseringen på WatchScanning og boligstylingen på AiStil, er nettopp nettapper. Brukerne bryr seg ikke om hvor appen bor, bare om at den løser problemet deres.
     </div>
 
-    <h2>Slik kommer du i gang, konkret</h2>
+    <h2 id="slik-kommer-du-i-gang-konkret">Slik kommer du i gang, konkret</h2>
     <ol>
       <li><strong>Beskriv appen i én setning.</strong> Klarer du ikke det, er idéen ikke klar ennå. "En app der borettslaget kan booke fellesvaskeriet" er en god setning.</li>
       <li><strong>Kutt til beinet.</strong> Første versjon skal bare gjøre den ene tingen. Innlogging, profiler og innstillinger kan vente.</li>
@@ -124,11 +121,11 @@
       <li><strong>Tenk sikkerhet før lansering.</strong> Skal appen lagre persondata eller ta betalt, les <a href="/guider/sikkerhet-nar-du-bygger-med-ki/">Sikkerhet når du bygger med KI</a> først. Det kapittelet er ikke valgfritt.</li>
     </ol>
 
-    <h2>Hvor grensene går</h2>
+    <h2 id="hvor-grensene-gar">Hvor grensene går</h2>
     <p>Uten kodekunnskap kommer du overraskende langt, men vær ærlig med deg selv på tre punkter: apper som håndterer betaling eller sensitive data trenger noen som kan sikkerhet, apper med mange brukere trenger noen som kan drift, og kompliserte systemer med mange sammenkoblede deler blir fort uhåndterlige uten erfaring. Da er det billigere å hente hjelp tidlig enn å rydde opp sent.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Kan jeg lage en app helt uten programmeringskunnskap?</summary>
         <p>Ja. Med KI-verktøy som Claude Code beskriver du appen på vanlig norsk, og verktøyet skriver koden. Alternativt finnes no-code-plattformer med ferdige byggeklosser. Du trenger ingen bakgrunn, men du må være villig til å lære litt underveis.</p>
@@ -146,19 +143,18 @@
         <p>En enkel nettapp med ett hovedformål kan være ferdig på en helg med KI-verktøy. Regn med mer tid til finpuss, testing på mobil og det å faktisk bestemme deg for hvordan ting skal fungere. Det er som regel beslutningene som tar tid, ikke byggingen.</p>
       </details>
     </section>
-
-    <div class="cta-box">
-      <h2>Har du en appidé?</h2>
-      <p>Vi har tatt flere apper fra idé til lansert produkt, og bygger gjerne din også, eller hjelper deg i gang så du kan bygge selv. Send oss en melding om hva du vil lage.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Har du en appidé?</h2>
+  <p>Vi har tatt flere apper fra idé til lansert produkt, og bygger gjerne din også, eller hjelper deg i gang så du kan bygge selv. Send oss en melding om hva du vil lage.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

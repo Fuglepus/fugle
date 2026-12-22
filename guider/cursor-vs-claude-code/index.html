@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,31 +121,27 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Cursor vs Claude Code</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Cursor vs Claude Code</nav>
+  <h1>Cursor vs Claude Code</h1>
+  <p class="ingress">Kort svar: velg Claude Code hvis du vil gi KI-en en oppgave og la den jobbe selvstendig gjennom hele prosjektet, og velg Cursor hvis du vil sitte i en editor og se hver endring mens den skjer. Claude Code starter på 20 dollar i måneden. Cursor la om hele prismodellen 12. oktober 2026, med planer fra 8 dollar for bare Grok-modeller og 30 dollar for Premium, og det endrer regnestykket for mange.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-forskjellen-pa-cursor-og-claude-code">Hva er forskjellen på Cursor og Claude Code?</a></li><li><a href="#sammenligning-side-om-side">Sammenligning side om side</a></li><li><a href="#hva-skjedde-med-cursors-priser-i-oktober-2026">Hva skjedde med Cursors priser i oktober 2026?</a></li><li><a href="#hva-koster-claude-code">Hva koster Claude Code?</a></li><li><a href="#nar-er-cursor-det-beste-valget">Når er Cursor det beste valget?</a></li><li><a href="#nar-er-claude-code-det-beste-valget">Når er Claude Code det beste valget?</a></li><li><a href="#hva-bruker-vi-selv">Hva bruker vi selv?</a></li><li><a href="#fallgruver-uansett-hvilket-verktoy-du-velger">Fallgruver uansett hvilket verktøy du velger</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/claude.png" alt="Claude-ikon" width="60" height="60">
-    <h1>Cursor vs Claude Code</h1>
-    <p class="ingress">Kort svar: velg Claude Code hvis du vil gi KI-en en oppgave og la den jobbe selvstendig gjennom hele prosjektet, og velg Cursor hvis du vil sitte i en editor og se hver endring mens den skjer. Claude Code starter på 20 dollar i måneden. Cursor la om hele prismodellen 12. oktober 2026, med planer fra 8 dollar for bare Grok-modeller og 30 dollar for Premium, og det endrer regnestykket for mange.</p>
-
-    <h2>Hva er forskjellen på Cursor og Claude Code?</h2>
+<h2 id="hva-er-forskjellen-pa-cursor-og-claude-code">Hva er forskjellen på Cursor og Claude Code?</h2>
     <p>Cursor er en kodeeditor med innebygd KI, mens Claude Code er en KI-agent som leser, skriver og kjører kode i prosjektet ditt på egen hånd. Det høres ut som en liten forskjell, men den styrer hele arbeidsflyten.</p>
     <p>Cursor er bygget på samme grunnmur som VS Code. Du åpner filene dine, ser koden, og KI-en foreslår fullføringer mens du skriver, svarer i et chatvindu eller gjør større endringer i agentmodus. Du er hele tiden i førersetet og godkjenner det du ser.</p>
     <p>Claude Code er laget av Anthropic, selskapet bak Claude. Det startet i terminalen, men finnes nå også som utvidelse til VS Code og JetBrains, i en egen skrivebordsapp og i nettleseren. Poenget er det samme overalt: du beskriver hva du vil ha, og agenten planlegger, åpner filene den trenger, kjører tester og kommandoer, og retter feilene sine selv. Vil du forstå verktøyet grundigere, har vi skrevet en egen guide om <a href="/guider/hva-er-claude-code/">hva Claude Code er</a>.</p>
 
-    <h2>Sammenligning side om side</h2>
+    <h2 id="sammenligning-side-om-side">Sammenligning side om side</h2>
     <p>Tabellen viser de viktigste forskjellene per oktober 2026. Prisene er i dollar uten mva, slik leverandørene oppgir dem.</p>
     <div class="table-wrap"><table>
       <thead><tr><th></th><th>Cursor</th><th>Claude Code</th></tr></thead>
@@ -159,7 +156,7 @@
       </tbody>
     </table></div>
 
-    <h2>Hva skjedde med Cursors priser i oktober 2026?</h2>
+    <h2 id="hva-skjedde-med-cursors-priser-i-oktober-2026">Hva skjedde med Cursors priser i oktober 2026?</h2>
     <p>Fra 12. oktober 2026 er Cursor en del av et felles abonnement med xAIs Grok, med nivåene Free, Plus, Premium, Super og Ultra. Dette er den største endringen i Cursor siden lanseringen, og mange norske sammenligninger er allerede utdaterte.</p>
     <ul>
       <li><strong>Plus (8 dollar):</strong> gir tilgang til Cursor, men bare med Grok-modeller.</li>
@@ -174,7 +171,7 @@
       Vil du bruke Claude-modellene i Cursor på de nye planene, betaler du abonnementet og i tillegg full API-pris for hver forespørsel. Da blir det ofte både enklere og billigere å bruke Claude Code direkte.
     </div>
 
-    <h2>Hva koster Claude Code?</h2>
+    <h2 id="hva-koster-claude-code">Hva koster Claude Code?</h2>
     <p>Claude Code følger med i alle betalte Claude-abonnementer, fra Pro til 20 dollar i måneden og oppover. Gratisplanen har ikke Claude Code.</p>
     <ul>
       <li><strong>Pro:</strong> 20 dollar i måneden, eller 17 dollar i måneden ved årlig betaling. Holder fint for hobbyprosjekter og en vanlig nettside.</li>
@@ -184,7 +181,7 @@
     </ul>
     <p>Prisene er uten mva. Som norsk privatperson betaler du 25 prosent mva på toppen, så Pro ender et sted rundt 250 til 280 kroner i måneden avhengig av dollarkursen.</p>
 
-    <h2>Når er Cursor det beste valget?</h2>
+    <h2 id="nar-er-cursor-det-beste-valget">Når er Cursor det beste valget?</h2>
     <p>Cursor er best når du kan litt kode, vil se hver linje som endres, og jobber med mange små justeringer i et eksisterende prosjekt.</p>
     <ul>
       <li><strong>Du er utvikler og liker kontroll.</strong> Tab-fullføringen i Cursor er fortsatt blant de raskeste som finnes, og du ser endringene direkte i koden.</li>
@@ -192,7 +189,7 @@
       <li><strong>Du er vant til VS Code.</strong> Innstillinger, utvidelser og hurtigtaster følger med, så overgangen tar minutter.</li>
     </ul>
 
-    <h2>Når er Claude Code det beste valget?</h2>
+    <h2 id="nar-er-claude-code-det-beste-valget">Når er Claude Code det beste valget?</h2>
     <p>Claude Code er best når oppgaven er stor, når du ikke vil sitte og godkjenne hver fil, eller når du ikke er utvikler i det hele tatt.</p>
     <ul>
       <li><strong>Hele funksjoner og nye prosjekter.</strong> Be om et bookingskjema med e-postvarsling, så planlegger agenten, skriver koden i flere filer, kjører den og retter feil. Det er her forskjellen merkes mest.</li>
@@ -201,11 +198,11 @@
       <li><strong>Forutsigbar pris.</strong> Med et fast abonnement vet du hva måneden koster, uten tilleggsregninger per modellkall.</li>
     </ul>
 
-    <h2>Hva bruker vi selv?</h2>
+    <h2 id="hva-bruker-vi-selv">Hva bruker vi selv?</h2>
     <p>Vi bygger nesten alt med Claude Code, og har gjort det på prosjekter som WatchScanning.com, WorthPic.com og AiStil.no. Grunnen er enkel: en agent som tar en hel oppgave og jobber seg gjennom den, sparer mer tid enn en editor som hjelper deg linje for linje. Det er også derfor vi kan holde prisene på <a href="/tjenester/">tjenestene våre</a> lavere enn tradisjonelle byråer.</p>
     <p>Det betyr ikke at Cursor er dårlig. Mange dyktige utviklere bruker begge: Claude Code til de store løftene, og en editor til å lese gjennom og pusse på resultatet. Det fungerer godt, og det er ingen grunn til å være religiøs om verktøyvalg. Skal du velge ett verktøy i dag, og spesielt hvis du vil bruke Claude-modellene, er Claude Code det tryggeste kjøpet etter Cursors prisomlegging.</p>
 
-    <h2>Fallgruver uansett hvilket verktøy du velger</h2>
+    <h2 id="fallgruver-uansett-hvilket-verktoy-du-velger">Fallgruver uansett hvilket verktøy du velger</h2>
     <p>Den største risikoen er ikke verktøyet, men at du stoler blindt på det som kommer ut.</p>
     <ol>
       <li><strong>Hemmeligheter i koden.</strong> Begge verktøyene kan finne på å legge API-nøkler rett i filer som havner på GitHub. Les guiden om <a href="/guider/lekket-api-nokkel/">lekket API-nøkkel</a> før det skjer deg.</li>
@@ -216,7 +213,7 @@
     </ol>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Er Claude Code bedre enn Cursor?</summary>
         <p>For store oppgaver og for deg som ikke koder selv, ja. Claude Code jobber selvstendig gjennom hele oppgaven, mens Cursor er en editor der du styrer endringene. Erfarne utviklere som vil se hver linje, foretrekker ofte Cursor, og mange bruker begge.</p>
@@ -240,7 +237,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hva-er-claude-code/">Hva er Claude Code?</a></li>
         <li><a href="/guider/lovable-bolt-v0/">Lovable, Bolt eller v0?</a></li>
@@ -248,19 +245,18 @@
         <li><a href="/guider/hva-er-vibe-coding/">Hva er vibe coding?</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du heller at noen bygger det for deg?</h2>
-      <p>Vi bruker Claude Code hver dag til nettsider, bookingløsninger og KI-tjenester for norske bedrifter. Fortell oss hva du trenger, så får du et konkret prisforslag og en ærlig vurdering av om du like gjerne kan bygge det selv.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du heller at noen bygger det for deg?</h2>
+  <p>Vi bruker Claude Code hver dag til nettsider, bookingløsninger og KI-tjenester for norske bedrifter. Fortell oss hva du trenger, så får du et konkret prisforslag og en ærlig vurdering av om du like gjerne kan bygge det selv.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

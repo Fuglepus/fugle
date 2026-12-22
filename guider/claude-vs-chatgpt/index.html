@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,54 +78,50 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Claude vs ChatGPT</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Claude vs ChatGPT</nav>
+  <h1>Claude vs ChatGPT: hva er forskjellen?</h1>
+  <p class="ingress">Kort svar: begge er svært gode KI-assistenter, og til vanlig hverdagsbruk merker du liten forskjell. Valget handler om hva du skal bruke dem til. Her er forskjellene som faktisk betyr noe, forklart på norsk.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hvem-star-bak">Hvem står bak?</a></li><li><a href="#der-claude-er-sterkest">Der Claude er sterkest</a></li><li><a href="#der-chatgpt-er-sterkest">Der ChatGPT er sterkest</a></li><li><a href="#pris">Pris</a></li><li><a href="#hva-med-norsk">Hva med norsk?</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/claude.png" alt="Claude-logoen" width="60" height="60">
-    <h1>Claude vs ChatGPT: hva er forskjellen?</h1>
-    <p class="ingress">Kort svar: begge er svært gode KI-assistenter, og til vanlig hverdagsbruk merker du liten forskjell. Valget handler om hva du skal bruke dem til. Her er forskjellene som faktisk betyr noe, forklart på norsk.</p>
-
-    <h2>Hvem står bak?</h2>
+<h2 id="hvem-star-bak">Hvem står bak?</h2>
     <p>ChatGPT lages av OpenAI og var tjenesten som startet hele KI-bølgen i 2022. Claude lages av Anthropic, et selskap grunnlagt av tidligere OpenAI-folk med ekstra vekt på sikkerhet og pålitelighet. Begge selskapene ligger helt i front, og modellene deres bytter på å være best etter hvert som nye versjoner slippes. Å velge "den beste" én gang for alle er derfor umulig, men styrkeprofilene deres har vært ganske stabile.</p>
 
-    <h2>Der Claude er sterkest</h2>
+    <h2 id="der-claude-er-sterkest">Der Claude er sterkest</h2>
     <ul>
       <li><strong>Skriving:</strong> Claude er kjent for naturlig og gjennomarbeidet tekst, også på norsk, med mindre av det stive "KI-språket".</li>
       <li><strong>Lange dokumenter:</strong> Claude håndterer store mengder tekst i én samtale, som hele rapporter og kontrakter, og holder oversikten godt.</li>
       <li><strong>Koding og bygging:</strong> her er forskjellen tydeligst. Med <a href="/guider/hva-er-claude-code/">Claude Code</a> kan Claude jobbe direkte med filene på maskinen din, skrive kode, rette feil og kjøre programmer. Det er blitt standardverktøyet for <a href="/guider/hva-er-vibe-coding/">vibe coding</a>, og er slik vi bygger alle prosjektene våre.</li>
     </ul>
 
-    <h2>Der ChatGPT er sterkest</h2>
+    <h2 id="der-chatgpt-er-sterkest">Der ChatGPT er sterkest</h2>
     <ul>
       <li><strong>Bredde i funksjoner:</strong> ChatGPT har pakket mye inn i én app: bildegenerering, stemmesamtaler og et stort utvalg spesialtilpassede assistenter.</li>
       <li><strong>Utbredelse:</strong> flest brukere og størst økosystem, så det finnes veiledninger og integrasjoner for det meste.</li>
       <li><strong>Alt-i-ett for privatbruk:</strong> for den som vil ha én app til litt av hvert, er ChatGPT et trygt valg.</li>
     </ul>
 
-    <h2>Pris</h2>
+    <h2 id="pris">Pris</h2>
     <p>Prismodellene er like: begge har en gratisversjon som holder til vanlig bruk, og abonnementer med høyere grenser og kraftigere modeller i samme prisleie. Prisene justeres jevnlig, så sjekk claude.ai og chatgpt.com for gjeldende satser fremfor å stole på tall fra artikler. Vi har også samlet <a href="/guider/chatgpt-pris/">prisene i Norge</a>, og skrevet egne guider om <a href="/guider/hvordan-bruke-claude/">hvordan du bruker Claude</a> og <a href="/guider/hvordan-bruke-chatgpt/">hvordan du bruker ChatGPT</a>.</p>
     <div class="tips">
       <strong>Vårt råd</strong>
       Skal du chatte, skrive og tenke, prøv begge gratis en uke og velg den du trives med. Skal du bygge nettsider, apper eller automatisering, velg Claude, det er Claude Code som gjør den jobben best. Det er den kombinasjonen vi selv jobber med daglig.
     </div>
 
-    <h2>Hva med norsk?</h2>
+    <h2 id="hva-med-norsk">Hva med norsk?</h2>
     <p>Begge behersker norsk godt, og du kan føre hele samtalen på norsk selv om deler av grensesnittet er engelsk. Til norske brukstilfeller, som å skrive en jobbsøknad, oppsummere et årsmøtereferat eller lage tekster til nettsiden, leverer begge på et nivå som var utenkelig for få år siden.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva er hovedforskjellen på Claude og ChatGPT?</summary>
         <p>Begge er KI-assistenter du chatter med, men de lages av ulike selskaper: Claude av Anthropic og ChatGPT av OpenAI. Claude er særlig kjent for skrivekvalitet, lange dokumenter og koding, mens ChatGPT er kjent for bredden av funksjoner. I praksis er begge svært kapable til hverdagsbruk.</p>
@@ -142,19 +139,18 @@
         <p>Ja, begge forstår og skriver norsk godt, både bokmål og i stor grad nynorsk. Du kan snakke norsk til dem selv om grensesnittet delvis er på engelsk, og be om svar på norsk.</p>
       </details>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ta KI i bruk, uten å bli ekspert først?</h2>
-      <p>Vi bygger nettsider, automatisering og KI-løsninger med disse verktøyene hver dag, og hjelper deg å velge riktig for din bruk. Send oss en melding om hva du vil få til.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ta KI i bruk, uten å bli ekspert først?</h2>
+  <p>Vi bygger nettsider, automatisering og KI-løsninger med disse verktøyene hver dag, og hjelper deg å velge riktig for din bruk. Send oss en melding om hva du vil få til.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,25 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Nettside for restaurant</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Nettside for restaurant</nav>
+  <h1>Nettside for restaurant: hva den må ha</h1>
+  <p class="ingress">Kort svar: en restaurantnettside må vise menyen som vanlig tekst med priser og allergener, åpningstider som alltid stemmer, adresse med kart, og en knapp for å bestille bord eller mat som virker på mobil. Alt annet er pynt. Vær også forsiktig med drikkekartet: alkoholloven setter strenge grenser for hva du kan vise av alkohol på nett.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-leter-gjestene-etter-pa-en-restaurantside">Hva leter gjestene etter på en restaurantside?</a></li><li><a href="#hvorfor-menyen-ikke-bor-vaere-en-pdf">Hvorfor menyen ikke bør være en PDF</a></li><li><a href="#hva-sier-reglene-om-allergener-pa-nettsiden">Hva sier reglene om allergener på nettsiden?</a></li><li><a href="#kan-restauranten-vise-drikkekart-og-vinliste-pa-nettsiden">Kan restauranten vise drikkekart og vinliste på nettsiden?</a></li><li><a href="#hvordan-bor-bordbestillingen-fungere">Hvordan bør bordbestillingen fungere?</a></li><li><a href="#egen-nettbestilling-eller-wolt-og-foodora">Egen nettbestilling eller Wolt og Foodora?</a></li><li><a href="#hva-gjor-bildene-pa-en-restaurantside">Hva gjør bildene på en restaurantside?</a></li><li><a href="#det-google-og-ki-assistenter-trenger">Det Google og KI-assistenter trenger</a></li><li><a href="#sjekkliste-dette-ma-en-restaurantnettside-ha">Sjekkliste: dette må en restaurantnettside ha</a></li><li><a href="#hva-koster-en-nettside-for-restaurant">Hva koster en nettside for restaurant?</a></li><li><a href="#hva-vi-ville-gjort-for-en-restaurant">Hva vi ville gjort for en restaurant</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Nettside for restaurant: hva den må ha</h1>
-    <p class="ingress">Kort svar: en restaurantnettside må vise menyen som vanlig tekst med priser og allergener, åpningstider som alltid stemmer, adresse med kart, og en knapp for å bestille bord eller mat som virker på mobil. Alt annet er pynt. Vær også forsiktig med drikkekartet: alkoholloven setter strenge grenser for hva du kan vise av alkohol på nett.</p>
-    <h2>Hva leter gjestene etter på en restaurantside?</h2>
+<h2 id="hva-leter-gjestene-etter-pa-en-restaurantside">Hva leter gjestene etter på en restaurantside?</h2>
     <p>Gjestene leter etter fire ting, nesten alltid i denne rekkefølgen: menyen, åpningstidene, hvor dere ligger og hvordan de bestiller bord. De fleste kommer fra Google eller kart på mobilen, ofte samme dag de skal spise, og de vil ha svar på sekunder. Det gjør en restaurantside ganske annerledes enn andre bedriftssider. Ingen leser "Om oss" før de har sett menyen.</p>
     <p>Derfor bør forsiden ha disse elementene synlige uten å scrolle på mobil:</p>
     <ul>
@@ -148,7 +146,7 @@
       <li>Adresse som åpner kart, og telefonnummer som ringer når man trykker.</li>
     </ul>
 
-    <h2>Hvorfor menyen ikke bør være en PDF</h2>
+    <h2 id="hvorfor-menyen-ikke-bor-vaere-en-pdf">Hvorfor menyen ikke bør være en PDF</h2>
     <p>Menyen bør ligge som vanlig tekst på nettsiden, fordi en PDF er treg på mobil, vanskelig å lese, usynlig for mange søk og et problem for universell utforming. Når menyen er tekst, kan Google vise retter i søkeresultatene, KI-assistenter kan svare på "hvor får jeg god ramen i Trondheim", og gjestene kan zoome og søke.</p>
     <p>Bygg menyen slik at den er lett å oppdatere. Lunsjmenyen som endres hver uke, er grunnen til at mange restauranter slutter å oppdatere nettsiden. Løsningen er et enkelt felt dere fyller inn selv, eller at menyen hentes fra kassesystemet hvis det har den muligheten.</p>
     <div class="tips">
@@ -156,7 +154,7 @@
       Menyen på nettsiden har fjorårets priser. Gjesten blir irritert ved bordet, og noen skriver det i anmeldelsen. Ha én fast rutine: når prisene endres i kassen, endres de på nettsiden samme dag.
     </div>
 
-    <h2>Hva sier reglene om allergener på nettsiden?</h2>
+    <h2 id="hva-sier-reglene-om-allergener-pa-nettsiden">Hva sier reglene om allergener på nettsiden?</h2>
     <p>Serveringssteder skal gi skriftlig informasjon om de 14 merkepliktige allergenene i maten de serverer, og muntlig informasjon eller andre hjelpemidler kan bare komme i tillegg, ikke erstatte den skriftlige. Det sier Mattilsynets veiledning om merking av mat som ikke er ferdigpakket. Gjesten skal kunne finne informasjonen uten å måtte spørre de ansatte, og allergenene skal oppgis etter ordet «Inneholder». Selger dere mat på nett med levering eller henting, skal kunden få allergeninformasjon før bestillingen, ikke først når maten er levert.</p>
     <p>For nettsiden betyr det i praksis:</p>
     <ul>
@@ -167,11 +165,11 @@
     </ul>
     <p>Dette er ikke juridisk rådgivning. Sjekk Mattilsynets sider om allergenmerking hvis dere er usikre på deres egen situasjon.</p>
 
-    <h2>Kan restauranten vise drikkekart og vinliste på nettsiden?</h2>
+    <h2 id="kan-restauranten-vise-drikkekart-og-vinliste-pa-nettsiden">Kan restauranten vise drikkekart og vinliste på nettsiden?</h2>
     <p>Vær forsiktig: alkoholloven § 9-2 forbyr reklame for alkohol, og forbudet gjelder også restaurantens egen nettside. Helsedirektoratets kommentarer til alkoholforskriften kapittel 14 sier at et skjenkested på egne nettsider kan informere om navn, adresse, åpningstider og hvilke bevillingsrettigheter det har. Nøkterne fakta som ikke handler om bestemte produkter, er også innenfor. Bilder av glass med vin eller øl, omtale av konkrete merker og drikkekart med priser er derimot i faresonen.</p>
     <p>To ting overrasker mange: dere kan ha happy hour, men dere kan ikke reklamere for den, og et bilde der flasken er sladdet regnes fortsatt som reklame. Vi anbefaler å holde drikkekartet på stedet og nøye seg med en nøktern setning på nettet, for eksempel "Vi har full skjenkebevilling". Usikker? Spør Helsedirektoratet direkte. Det samme gjelder Instagram og annen markedsføring.</p>
 
-    <h2>Hvordan bør bordbestillingen fungere?</h2>
+    <h2 id="hvordan-bor-bordbestillingen-fungere">Hvordan bør bordbestillingen fungere?</h2>
     <p>Bordbestillingen bør skje direkte på nettsiden i et reservasjonssystem som viser ledige tider, slik at gjesten slipper å ringe i rushet. Et godt system sender bekreftelse og påminnelse på SMS eller e-post, lar gjesten avbestille selv og samler gjestedata dere kan bruke senere. Det finnes flere skandinaviske og internasjonale systemer, og mange kassesystemer har det innebygd.</p>
     <p>Dette bør du tenke gjennom før du velger:</p>
     <ul>
@@ -182,13 +180,13 @@
     </ul>
     <p>Vil du sammenligne alternativer og priser, se <a href="/guider/bookingsystem-for-sma-bedrifter/">Bookingsystem for små bedrifter</a>.</p>
 
-    <h2>Egen nettbestilling eller Wolt og Foodora?</h2>
+    <h2 id="egen-nettbestilling-eller-wolt-og-foodora">Egen nettbestilling eller Wolt og Foodora?</h2>
     <p>De fleste restauranter tjener på å ha begge deler: plattformene for nye gjester, og egen bestilling på nettsiden for faste gjester. Leveringsplattformene tar en betydelig provisjon av hver ordre, typisk rundt 25 til 30 prosent når plattformen også leverer, og mer med kampanjer og abonnementskunder. Avtalene varierer og forhandles individuelt. Hver faste gjest som bestiller via deres egen side i stedet, gir dermed tydelig bedre margin. Vi har regnet på det i <a href="/guider/egen-bestillingslosning-restaurant/">Egen nettbestilling for restaurant vs Wolt og Foodora</a>.</p>
 
-    <h2>Hva gjør bildene på en restaurantside?</h2>
+    <h2 id="hva-gjor-bildene-pa-en-restaurantside">Hva gjør bildene på en restaurantside?</h2>
     <p>Bildene skal få folk sultne og vise stemningen i lokalet, og egne bilder slår bildebank hver gang. Ta bilder av de ti mest solgte rettene i dagslys, av lokalet når det er folk der, og av kjøkkenet i arbeid. Ett godt bilde per rett i menyen øker lysten mer enn noe annet grep. Komprimer bildene; en restaurantside med ti tunge bilder blir treg på mobilnett, og det er nettopp der gjestene er.</p>
 
-    <h2>Det Google og KI-assistenter trenger</h2>
+    <h2 id="det-google-og-ki-assistenter-trenger">Det Google og KI-assistenter trenger</h2>
     <p>For å bli funnet trenger restauranten en komplett Google Bedriftsprofil og en nettside med strukturerte data som forteller maskiner hva dere er. Konkret:</p>
     <ol>
       <li>Fyll ut Google Bedriftsprofil med kategori, meny, bilder og bestillingslenke. Se <a href="/guider/google-bedriftsprofil/">Google Bedriftsprofil</a>.</li>
@@ -199,7 +197,7 @@
     </ol>
     <p>Ligger dere i et turiststrøk, lag en enkel engelsk versjon av meny og praktisk info. Det er ofte mer verdt enn en ny forside.</p>
 
-    <h2>Sjekkliste: dette må en restaurantnettside ha</h2>
+    <h2 id="sjekkliste-dette-ma-en-restaurantnettside-ha">Sjekkliste: dette må en restaurantnettside ha</h2>
     <div class="table-wrap"><table>
       <thead><tr><th>Element</th><th>Prioritet</th><th>Kommentar</th></tr></thead>
       <tbody>
@@ -216,14 +214,14 @@
       </tbody>
     </table></div>
 
-    <h2>Hva koster en nettside for restaurant?</h2>
+    <h2 id="hva-koster-en-nettside-for-restaurant">Hva koster en nettside for restaurant?</h2>
     <p>En god restaurantnettside med meny, bordbestilling og åpningstider koster typisk fra noen tusen til rundt 40 000 kr å få laget, pluss abonnement på reservasjonssystem. Bygger du selv i en nettsidebygger, betaler du noen hundrelapper i måneden. Egen nettbestilling med betaling er mer arbeid og koster mer, men tjenes ofte inn raskt på sparte provisjoner. Generelle priser finner du i <a href="/guider/hva-koster-en-nettside/">Hva koster en nettside</a>.</p>
 
-    <h2>Hva vi ville gjort for en restaurant</h2>
+    <h2 id="hva-vi-ville-gjort-for-en-restaurant">Hva vi ville gjort for en restaurant</h2>
     <p>Vi ville startet med en rask side på én til tre skjermer: meny som tekst, åpningstider, kart og en stor bestillingsknapp. Så ville vi gjort menyen så enkel å oppdatere at den faktisk blir oppdatert, koblet bordbestillingen til Google, og lagt inn egen takeaway-bestilling når det første var på plass. Drikkekartet ville vi holdt på stedet.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Må restauranten ha menyen på nettsiden?</summary>
         <p>Det er ikke et lovkrav, men det er det gjestene leter etter først. Legg menyen ut som vanlig tekst, ikke PDF, med priser og allergener. Da fungerer den på mobil og kan vises i Google.</p>
@@ -247,7 +245,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/egen-bestillingslosning-restaurant/">Egen nettbestilling for restaurant vs Wolt og Foodora</a></li>
         <li><a href="/guider/bookingsystem-for-sma-bedrifter/">Bookingsystem for små bedrifter</a></li>
@@ -255,19 +253,18 @@
         <li><a href="/guider/universell-utforming-nettside/">Universell utforming: lovkravene for nettsider i Norge</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha en restaurantside gjestene faktisk bruker?</h2>
-      <p>Vi bygger raske restaurantsider med meny som er lett å oppdatere, bordbestilling og egen nettbestilling, laget med moderne KI-verktøy til en pris som passer en restaurantmargin. Send oss navnet på restauranten, så kommer vi med et konkret forslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha en restaurantside gjestene faktisk bruker?</h2>
+  <p>Vi bygger raske restaurantsider med meny som er lett å oppdatere, bordbestilling og egen nettbestilling, laget med moderne KI-verktøy til en pris som passer en restaurantmargin. Send oss navnet på restauranten, så kommer vi med et konkret forslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

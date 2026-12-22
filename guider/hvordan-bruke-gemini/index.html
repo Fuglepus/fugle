@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,25 +128,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hvordan bruke Gemini</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hvordan bruke Gemini</nav>
+  <h1>Hvordan bruke Google Gemini på norsk: guide og pris</h1>
+  <p class="ingress">Kort svar: gå til gemini.google.com, logg inn med Google-kontoen din og skriv på norsk. Gratisversjonen har blant annet bilder, filer og Deep Research. Gemini er mest nyttig hvis du allerede bruker Gmail og Google Disk, fordi den kan hente svar derfra når du kobler dem til.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#slik-kommer-du-i-gang-med-gemini">Slik kommer du i gang med Gemini</a></li><li><a href="#hva-kan-du-bruke-gemini-til">Hva kan du bruke Gemini til?</a></li><li><a href="#hva-koster-gemini">Hva koster Gemini?</a></li><li><a href="#hvordan-sla-av-historikk-og-trening">Hvordan slå av historikk og trening?</a></li><li><a href="#gemini-chatgpt-eller-copilot">Gemini, ChatGPT eller Copilot?</a></li><li><a href="#kilder">Kilder</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Hvordan bruke Google Gemini på norsk: guide og pris</h1>
-    <p class="ingress">Kort svar: gå til gemini.google.com, logg inn med Google-kontoen din og skriv på norsk. Gratisversjonen har blant annet bilder, filer og Deep Research. Gemini er mest nyttig hvis du allerede bruker Gmail og Google Disk, fordi den kan hente svar derfra når du kobler dem til.</p>
-<h2>Slik kommer du i gang med Gemini</h2>
+<h2 id="slik-kommer-du-i-gang-med-gemini">Slik kommer du i gang med Gemini</h2>
 <ol>
 <li>Gå til <strong>gemini.google.com</strong> på PC-en, eller åpne Gemini-appen på mobilen.</li>
 <li>Logg inn med Google-kontoen din. Uten innlogging mangler blant annet bilder og filopplasting.</li>
@@ -154,7 +152,7 @@
 </ol>
 <p>Du kan legge ved opptil ti filer om gangen. Vanlige filer kan være på 100 MB. Videoer kan være på 2 GB, men gratisversjonen ser bare på videoer på opptil fem minutter.</p>
 
-<h2>Hva kan du bruke Gemini til?</h2>
+<h2 id="hva-kan-du-bruke-gemini-til">Hva kan du bruke Gemini til?</h2>
 <h3>Undersøke noe grundig med Deep Research</h3>
 <p>Velg Deep Research i skrivefeltet når du trenger mer enn et kjapt svar. Gemini leser mange nettsider og skriver en rapport med kilder. Det tar litt tid, og du bør åpne kildene som betyr mest.</p>
 <pre class="prompt"><code>Sammenlign varmepumpe luft til luft og luft til vann for en enebolig på 160 kvm i Trondheim. Se på pris med montering, forventet strømsparing og støtteordninger i Norge nå. Oppgi kilde for hvert tall.</code></pre>
@@ -165,7 +163,7 @@
 <pre class="prompt"><code>Finn e-posten fra regnskapsføreren om årsoppgjøret, og list opp hva jeg må sende inn og når.</code></pre>
 <p>Tenk over om du vil gi den tilgang til hele innboksen. Du kan koble fra igjen på samme sted.</p>
 
-<h2>Hva koster Gemini?</h2>
+<h2 id="hva-koster-gemini">Hva koster Gemini?</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Abonnement</th><th>Pris per måned</th><th>Lagring</th><th>Bruksgrense</th></tr></thead>
 <tbody>
@@ -176,18 +174,18 @@
 </tbody></table></div>
 <p>Prisene er fra Googles norske side 22. desember 2026. Betaler du allerede for mer lagring hos Google, er det verdt å sammenligne med Plus eller Pro, siden lagringen følger med der.</p>
 
-<h2>Hvordan slå av historikk og trening?</h2>
+<h2 id="hvordan-sla-av-historikk-og-trening">Hvordan slå av historikk og trening?</h2>
 <p>Historikken er på som standard for voksne. På gemini.google.com åpner du Gemini History og velger On øverst, så Turn off. Du kan også velge å slette det som ligger der. I samme innstilling fjerner du krysset for at innholdet i samtalene brukes til å forbedre tjenestene.</p>
 <p>To ting er greit å vite. Google sier at mennesker kan lese et utvalg av samtalene, og de som er lest, kan lagres i opptil tre år. Selv med historikken av blir samtaler lagret i en periode. Skriv derfor aldri noe du ikke ville vist til en fremmed. En <strong>midlertidig chat</strong> brukes ikke til trening.</p>
 
-<h2>Gemini, ChatGPT eller Copilot?</h2>
+<h2 id="gemini-chatgpt-eller-copilot">Gemini, ChatGPT eller Copilot?</h2>
 <p>Velg den som sitter nærmest det du allerede bruker. Gmail og Google Disk peker mot Gemini. Word, Outlook og Teams peker mot <a href="/guider/hvordan-bruke-copilot/">Copilot</a>. Bruker du ingen av delene fast, er <a href="/guider/hvordan-bruke-chatgpt/">ChatGPT</a> et greit sted å starte. Alle tre har en gratisversjon, så gi dem den samme oppgaven og se hvem som svarer best for deg.</p>
 
-    <h2>Kilder</h2>
+    <h2 id="kilder">Kilder</h2>
     <p>Sjekket 22. desember 2026: <a href="https://gemini.google/no/subscriptions/" rel="noopener">Abonnementer og priser</a>, <a href="https://support.google.com/gemini/answer/13275745?hl=no" rel="noopener">Bruke Gemini</a>, <a href="https://support.google.com/gemini/answer/14903178" rel="noopener">Laste opp filer</a>, <a href="https://support.google.com/gemini/answer/13594961" rel="noopener">Personvern i Gemini</a>. Priser og menyer endres ofte, så se der hvis noe ikke stemmer.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Er Google Gemini gratis?</summary>
         <p>Ja. Med en Google-konto får du gratis chat, bilder, filopplasting og Deep Research, men med grenser for hvor mye du kan bruke det. Betalt abonnement koster fra 64 kroner i måneden.</p>
@@ -211,7 +209,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/hvordan-bruke-notebooklm/">Hvordan bruke NotebookLM</a></li>
         <li><a href="/guider/lage-bilder-med-ki/">Lage bilder med KI</a></li>
@@ -221,19 +219,18 @@
         <li><a href="/guider/skru-av-gemini/">Skru av Gemini</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha KI som er laget for bedriften din?</h2>
-      <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha KI som er laget for bedriften din?</h2>
+  <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

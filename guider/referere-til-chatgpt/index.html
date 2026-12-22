@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,25 +128,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Referere til ChatGPT</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Referere til ChatGPT</nav>
+  <h1>Hvordan referere til ChatGPT og KI i APA 7</h1>
+  <p class="ingress">Kort svar: i teksten skriver du (OpenAI, 2026). I litteraturlisten skriver du: OpenAI. (2026). ChatGPT [Stor språkmodell]. https://chatgpt.com. Men ofte skal KI ikke stå i litteraturlisten i det hele tatt. Har du brukt den til språkvask eller ideer, holder det vanligvis å opplyse om det i oppgaven.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#lag-referansen-her">Lag referansen her</a></li><li><a href="#nar-skal-du-referere-til-ki-og-nar-holder-det-a-opplyse">Når skal du referere til KI, og når holder det å opplyse?</a></li><li><a href="#slik-ser-det-ut-i-en-oppgave">Slik ser det ut i en oppgave</a></li><li><a href="#skal-du-bruke-personlig-kommunikasjon">Skal du bruke personlig kommunikasjon?</a></li><li><a href="#tre-feil-som-er-lette-a-gjore">Tre feil som er lette å gjøre</a></li><li><a href="#kilder">Kilder</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Hvordan referere til ChatGPT og KI i APA 7</h1>
-    <p class="ingress">Kort svar: i teksten skriver du (OpenAI, 2026). I litteraturlisten skriver du: OpenAI. (2026). ChatGPT [Stor språkmodell]. https://chatgpt.com. Men ofte skal KI ikke stå i litteraturlisten i det hele tatt. Har du brukt den til språkvask eller ideer, holder det vanligvis å opplyse om det i oppgaven.</p>
-<h2>Lag referansen her</h2>
+<h2 id="lag-referansen-her">Lag referansen her</h2>
 <p>Velg verktøy, og kopier resultatet. Alt skjer i nettleseren din, og ingenting blir sendt til oss.</p>
 <div class="verktoy" id="ref">
   <label>Verktøy
@@ -174,7 +172,7 @@
 </div>
 <p>Formatet følger malen til Kildekompasset, som mange norske studiesteder viser til. Har studiestedet ditt en egen mal, er det den som gjelder.</p>
 
-<h2>Når skal du referere til KI, og når holder det å opplyse?</h2>
+<h2 id="nar-skal-du-referere-til-ki-og-nar-holder-det-a-opplyse">Når skal du referere til KI, og når holder det å opplyse?</h2>
 <p>Her går mange i fella. Søk &amp; Skriv, som er laget av norske universitetsbiblioteker, regner KI som programvare. De mener den bare skal i litteraturlisten i særskilte tilfeller, og at tekst fra KI ikke er en faglig kilde.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Slik brukte du KI</th><th>Gjør dette</th></tr></thead>
@@ -186,7 +184,7 @@
 <tr><td>Siterer eller drøfter det KI-en svarte</td><td>Ta med referanse, helst til den bestemte samtalen.</td></tr>
 </tbody></table></div>
 
-<h2>Slik ser det ut i en oppgave</h2>
+<h2 id="slik-ser-det-ut-i-en-oppgave">Slik ser det ut i en oppgave</h2>
 <h3>Når oppgaven handler om svaret fra KI-en</h3>
 <pre class="raw"><code>Da vi ba om tre argumenter mot havvind, nevnte ingen av dem
 fiskeri (OpenAI, 2026).
@@ -198,21 +196,21 @@ OpenAI. (2026, 14. november). Argumenter mot havvind
 <pre class="prompt"><code>Jeg har brukt ChatGPT (OpenAI, desember 2026) til å foreslå disposisjon og til å finne skrivefeil i kapittel 2 og 3. Forslagene er vurdert og omarbeidet av meg. KI er ikke brukt til å skrive drøfting eller konklusjon.</code></pre>
 <p>Universitetet i Oslo ber deg opplyse om tre ting når du leverer innhold som er laget med KI: at du har brukt det, hvordan, og hvilke tjenester. Det er en god huskeliste uansett hvor du studerer.</p>
 
-<h2>Skal du bruke personlig kommunikasjon?</h2>
+<h2 id="skal-du-bruke-personlig-kommunikasjon">Skal du bruke personlig kommunikasjon?</h2>
 <p>Nei, ikke etter dagens mal. Personlig kommunikasjon er for samtaler, e-poster og forelesninger med mennesker, der leseren ikke kan finne kilden igjen. Kildekompasset har en egen mal for KI, og den bruker firmaet bak verktøyet som forfatter.</p>
 
-<h2>Tre feil som er lette å gjøre</h2>
+<h2 id="tre-feil-som-er-lette-a-gjore">Tre feil som er lette å gjøre</h2>
 <ul>
 <li><strong>Du skriver ChatGPT som forfatter.</strong> Forfatteren er firmaet, altså OpenAI. ChatGPT er tittelen.</li>
 <li><strong>Du bruker kilder KI-en har foreslått uten å åpne dem.</strong> Den kan finne på titler, forfattere og sidetall som ser helt ekte ut. Søk opp hver kilde i Oria eller Google Scholar, og les den før du bruker den.</li>
 <li><strong>Du tror referansen gjør bruken lovlig.</strong> Er KI forbudt på eksamen, hjelper det ikke å oppgi den som kilde. Sjekk reglene for emnet først.</li>
 </ul>
 
-    <h2>Kilder</h2>
+    <h2 id="kilder">Kilder</h2>
     <p>Sjekket 22. desember 2026: <a href="https://www.kildekompasset.no/references/kunstig-intelligens-chatgpt-writesonic-mfl/" rel="noopener">Kildekompasset om KI i APA 7</a>, <a href="https://www.sokogskriv.no/kunstig-intelligens" rel="noopener">Søk & Skriv om kunstig intelligens</a>, <a href="https://www.uio.no/tjenester/ki/retningslinjer/index.html" rel="noopener">Retningslinjer for KI ved UiO</a>, <a href="https://www.kildekompasset.no/references/personlig-kommunikasjon-forelesningsnotater-epost-o-l-3/" rel="noopener">Kildekompasset om personlig kommunikasjon</a>. Priser og menyer endres ofte, så se der hvis noe ikke stemmer.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hvordan refererer jeg til ChatGPT i teksten?</summary>
         <p>Skriv firmaet og årstallet i parentes: (OpenAI, 2026). For Copilot skriver du (Microsoft, 2026), for Gemini (Google, 2026) og for Claude (Anthropic, 2026).</p>
@@ -236,7 +234,7 @@ OpenAI. (2026, 14. november). Argumenter mot havvind
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/ki-detektor/">KI-detektor: virker den?</a></li>
         <li><a href="/guider/hvordan-bruke-chatgpt/">Hvordan bruke ChatGPT</a></li>
@@ -244,14 +242,16 @@ OpenAI. (2026, 14. november). Argumenter mot havvind
         <li><a href="/guider/hvordan-bruke-notebooklm/">Hvordan bruke NotebookLM</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha KI som er laget for bedriften din?</h2>
-      <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
+</div></section>
+
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha KI som er laget for bedriften din?</h2>
+  <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
 </main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
 <script>(function(){var $=function(i){return document.getElementById(i)},M=['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
 function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
 var n=new Date();$('r-d').value=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
@@ -262,10 +262,7 @@ $('r-in').textContent='('+v[0]+', '+y+')'}
 ['r-v','r-t','r-d','r-n','r-u'].forEach(function(i){$(i).addEventListener('input',vis)});
 $('r-k').addEventListener('click',function(){var b=this;navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([$('r-ut').textContent],{type:'text/plain'}),'text/html':new Blob([$('r-ut').innerHTML],{type:'text/html'})})]).then(function(){b.textContent='Kopiert';setTimeout(function(){b.textContent='Kopier referansen'},1800)})});vis()})();</script>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

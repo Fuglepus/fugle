@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,27 +128,24 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hvordan bruke Claude</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hvordan bruke Claude</nav>
+  <h1>Hvordan bruke Claude AI: guide på norsk</h1>
+  <p class="ingress">Kort svar: gå til claude.ai, lag en konto og skriv på norsk. Gratisversjonen har chat, nettsøk, opplasting av filer og opptil fem prosjekter. Claude er særlig god på lange dokumenter, tekst og kode. Vil du bruke Claude Code, Cowork eller Claude i Excel, trenger du et betalt abonnement fra 20 dollar i måneden.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#slik-kommer-du-i-gang-med-claude">Slik kommer du i gang med Claude</a></li><li><a href="#hva-er-claude-best-pa">Hva er Claude best på?</a></li><li><a href="#hvordan-bruke-claude-best-mulig">Hvordan bruke Claude best mulig?</a></li><li><a href="#hvordan-bruke-claude-cowork">Hvordan bruke Claude Cowork?</a></li><li><a href="#claude-i-excel-powerpoint-og-word">Claude i Excel, PowerPoint og Word</a></li><li><a href="#hva-koster-claude">Hva koster Claude?</a></li><li><a href="#bruker-claude-samtalene-mine-til-trening">Bruker Claude samtalene mine til trening?</a></li><li><a href="#hvor-gar-du-videre">Hvor går du videre?</a></li><li><a href="#kilder">Kilder</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/claude.png" alt="Claude-logo" width="60" height="60">
-    <h1>Hvordan bruke Claude AI: guide på norsk</h1>
-    <p class="ingress">Kort svar: gå til claude.ai, lag en konto og skriv på norsk. Gratisversjonen har chat, nettsøk, opplasting av filer og opptil fem prosjekter. Claude er særlig god på lange dokumenter, tekst og kode. Vil du bruke Claude Code, Cowork eller Claude i Excel, trenger du et betalt abonnement fra 20 dollar i måneden.</p>
 <p>Vi sier det rett ut: vi bruker Claude hver dag og er med i startup-programmet til Anthropic, som lager den. Derfor har vi også tatt med det den ikke er god på.</p>
 
-<h2>Slik kommer du i gang med Claude</h2>
+<h2 id="slik-kommer-du-i-gang-med-claude">Slik kommer du i gang med Claude</h2>
 <ol>
 <li>Gå til <strong>claude.ai</strong>, eller last ned appen Claude fra Anthropic.</li>
 <li>Lag en konto. Du må være 18 år, og tjenesten er tilgjengelig i Norge.</li>
@@ -156,7 +154,7 @@
 </ol>
 <p>Claude svarer på norsk når du skriver norsk. Selve menyene finnes ikke på norsk per desember 2026, så knappene er på engelsk.</p>
 
-<h2>Hva er Claude best på?</h2>
+<h2 id="hva-er-claude-best-pa">Hva er Claude best på?</h2>
 <ul>
 <li><strong>Lange dokumenter.</strong> Last opp en kontrakt eller rapport, og spør om det du lurer på. PDF-er kan være på opptil 1000 sider, men bilder og figurer leses bare på de første 100 sidene.</li>
 <li><strong>Tekst.</strong> Den treffer ofte tonen godt når du limer inn et eksempel på hvordan du selv skriver.</li>
@@ -164,7 +162,7 @@
 </ul>
 <p>Den lager derimot ikke fotografier eller illustrasjoner slik ChatGPT og Gemini gjør. Diagrammer og enkle figurer går fint. Trenger du bilder, se <a href="/guider/lage-bilder-med-ki/">lage bilder med KI</a>.</p>
 
-<h2>Hvordan bruke Claude best mulig?</h2>
+<h2 id="hvordan-bruke-claude-best-mulig">Hvordan bruke Claude best mulig?</h2>
 <p>Bruk prosjekter. Et prosjekt er en mappe der du legger faste dokumenter og instrukser, så du slipper å forklare alt på nytt. Vi ville startet med ett for hver type arbeid:</p>
 <pre class="prompt"><code>Du hjelper oss med tilbud til kunder.
 
@@ -174,15 +172,15 @@ Bruk alltid prislisten i prosjektet. Mangler en pris, spør meg.
 Avslutt med hva kunden må gjøre for å takke ja.</code></pre>
 <p>Legg ved prislisten og to gamle tilbud du er fornøyd med. Da trenger du bare å lime inn kundens e-post neste gang.</p>
 
-<h2>Hvordan bruke Claude Cowork?</h2>
+<h2 id="hvordan-bruke-claude-cowork">Hvordan bruke Claude Cowork?</h2>
 <p>Cowork er for oppgaver med flere steg, der Claude jobber med filene dine og ikke bare svarer i en chat. Du trenger betalt abonnement. Installer appen fra claude.com/download, velg Cowork i meldingsfeltet og beskriv målet.</p>
 <pre class="prompt"><code>I denne mappen ligger 40 kvitteringer. Lag et regneark med dato, butikk, beløp og mva. Merk dem du er usikker på. Ikke slett noe.</code></pre>
 <p>Gi den tilgang til én mappe, ikke hele maskinen, og ha en kopi av viktige filer.</p>
 
-<h2>Claude i Excel, PowerPoint og Word</h2>
+<h2 id="claude-i-excel-powerpoint-og-word">Claude i Excel, PowerPoint og Word</h2>
 <p>Claude finnes som tillegg til Excel, PowerPoint, Word og Outlook på alle betalte abonnementer. Du installerer det fra Microsofts tilleggsbutikk og logger inn med Claude-kontoen. I Excel kan du spørre om en bestemt celle, finne feil i formler og endre forutsetninger uten å ødelegge resten av arket.</p>
 
-<h2>Hva koster Claude?</h2>
+<h2 id="hva-koster-claude">Hva koster Claude?</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Abonnement</th><th>Pris per måned</th><th>Passer for</th></tr></thead>
 <tbody>
@@ -194,17 +192,17 @@ Avslutt med hva kunden må gjøre for å takke ja.</code></pre>
 </tbody></table></div>
 <p>Prisene er uten avgifter og sjekket 22. desember 2026. Anthropic oppgir dem i dollar, så beløpet i kroner følger kursen.</p>
 
-<h2>Bruker Claude samtalene mine til trening?</h2>
+<h2 id="bruker-claude-samtalene-mine-til-trening">Bruker Claude samtalene mine til trening?</h2>
 <p>På private kontoer velger du selv. Trykk på navnet ditt, gå til Settings og Privacy, og slå av valget under "Help improve our AI models". På Team og Enterprise brukes ikke innholdet til trening som standard. Kundedata bør uansett ikke ligge i en privat konto.</p>
 
-<h2>Hvor går du videre?</h2>
+<h2 id="hvor-gar-du-videre">Hvor går du videre?</h2>
 <p>Vil du bygge nettsider eller apper, les <a href="/guider/hva-er-claude-code/">hva er Claude Code</a>. Er du usikker på om du skal velge Claude eller ChatGPT, har vi <a href="/guider/claude-vs-chatgpt/">sammenlignet dem</a>.</p>
 
-    <h2>Kilder</h2>
+    <h2 id="kilder">Kilder</h2>
     <p>Sjekket 22. desember 2026: <a href="https://claude.com/pricing" rel="noopener">Priser hos Anthropic</a>, <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" rel="noopener">Filer du kan laste opp</a>, <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" rel="noopener">Kom i gang med Cowork</a>, <a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" rel="noopener">Personverninnstillinger</a>. Priser og menyer endres ofte, så se der hvis noe ikke stemmer.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Er Claude gratis?</summary>
         <p>Ja. Gratisversjonen har chat, nettsøk, filer og opptil fem prosjekter, men med grenser for hvor mye du kan bruke den. Claude Code, Cowork og Claude i Excel krever betalt abonnement.</p>
@@ -228,7 +226,7 @@ Avslutt med hva kunden må gjøre for å takke ja.</code></pre>
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/claude-vs-chatgpt/">Claude vs ChatGPT: hva er forskjellen?</a></li>
         <li><a href="/guider/hva-er-claude-code/">Hva er Claude Code?</a></li>
@@ -236,19 +234,18 @@ Avslutt med hva kunden må gjøre for å takke ja.</code></pre>
         <li><a href="/guider/lag-nettside-med-claude-code/">Slik lager du en nettside med Claude Code</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha KI som er laget for bedriften din?</h2>
-      <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha KI som er laget for bedriften din?</h2>
+  <p>Vi bygger nettsider, automatisering og KI-løsninger. Fortell oss hva dere bruker mest tid på, så sier vi ærlig om KI kan hjelpe, eller om et vanlig abonnement holder.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

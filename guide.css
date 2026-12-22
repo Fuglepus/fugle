@@ -1,0 +1,82 @@
+/* Enkeltguidene. Lastes etter tjeneste.css. */
+.gtopp{padding-top:clamp(28px,3vw,40px);padding-bottom:clamp(32px,4vw,56px)}
+.gtopp h1{font-size:clamp(2.3rem,5.4vw,4.6rem);line-height:1;max-width:14em;overflow-wrap:break-word;hyphens:manual}
+.gtopp .ingress{margin-top:clamp(18px,2.2vw,28px);font-size:clamp(1.12rem,1.5vw,1.32rem);line-height:1.5;color:var(--muted);max-width:42em;text-wrap:pretty}
+.crumb{font-size:.95rem;color:var(--muted);margin-bottom:clamp(22px,3vw,36px)}
+.crumb a{text-underline-offset:4px}
+.crumb a:hover{color:var(--blue)}
+.gdel{padding-top:0;padding-bottom:clamp(64px,8vw,112px)}
+.gdel .in{display:grid;grid-template-columns:minmax(0,250px) minmax(0,720px);gap:clamp(40px,7vw,104px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(32px,4vw,52px)}
+.innhold{position:sticky;top:28px;max-height:calc(100vh - 56px);overflow-y:auto;font-size:.98rem;line-height:1.35}
+.innhold summary{font:700 1.15rem var(--head);letter-spacing:-.015em;list-style:none;padding-bottom:10px}
+.innhold summary::-webkit-details-marker{display:none}
+.innhold ol{list-style:none}
+.innhold a{display:block;padding:8px 0;color:var(--muted);text-decoration:none}
+.innhold a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+article{font-size:1.09rem;line-height:1.65;min-width:0}
+article h2{font-size:clamp(1.65rem,2.7vw,2.25rem);line-height:1.08;letter-spacing:-.032em;margin-top:clamp(48px,5vw,68px);scroll-margin-top:24px}
+article>h2:first-child{margin-top:0}
+article h3{font-size:1.3rem;margin-top:34px}
+article p{margin-top:16px;text-wrap:pretty}
+article ul,article ol{margin-top:16px;padding-left:1.35em}
+article li{margin-top:10px;padding-left:.2em}
+article li::marker{color:var(--blue);font-weight:600}
+article a{color:var(--blue);text-underline-offset:4px;overflow-wrap:break-word}
+article code{font:.88em ui-monospace,"SF Mono",Menlo,monospace;background:var(--soft);border-radius:6px;padding:3px 7px;overflow-wrap:break-word}
+article pre{margin-top:18px;background:var(--dark);color:#E9ECE7;border-radius:16px;padding:20px 22px;overflow-x:auto;line-height:1.55}
+article pre code{background:none;padding:0;overflow-wrap:normal}
+article pre.prompt,article pre.raw{white-space:pre-wrap;overflow-wrap:break-word}
+article pre.prompt code,article pre.raw code{overflow-wrap:break-word}
+article pre.prompt{background:var(--soft);color:var(--ink)}
+article pre.prompt code{font:500 1rem/1.6 "Instrument Sans","Avenir Next",system-ui,sans-serif}
+.tips{margin-top:28px;background:var(--yellow);color:#17211E;border-radius:18px;padding:22px 26px}
+.tips strong:first-child{display:block;font:700 1.25rem/1.2 var(--head);letter-spacing:-.02em;margin-bottom:8px}
+.tips a{color:inherit;font-weight:600}
+.tips code{background:#fff6;color:inherit}
+.table-wrap{margin-top:22px;overflow-x:auto}
+article table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+article th{font:700 1.08rem/1.25 var(--head);letter-spacing:-.01em;text-align:left;vertical-align:bottom;padding:0 18px 12px 0}
+article td{border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:14px 18px 14px 0;vertical-align:top}
+article td:first-child{font-weight:600}
+article th:last-child,article td:last-child{padding-right:0}
+.faq,.related{padding:0}
+.faq h2{margin-bottom:22px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font:700 1.18rem/1.28 var(--head);letter-spacing:-.015em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:500 1.7rem/1 var(--head);color:var(--blue)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0;padding:0 40px 22px 0;color:var(--muted)}
+.related ul{list-style:none;padding:0;margin-top:20px}
+.related li{margin:0;padding:0;border-top:1px solid var(--line)}
+.related li:last-child{border-bottom:1px solid var(--line)}
+.related a{display:block;padding:15px 0;color:var(--ink);font:700 1.15rem/1.3 var(--head);letter-spacing:-.015em;text-decoration-color:var(--yellow);text-decoration-thickness:2px}
+.related a:hover{color:var(--blue)}
+.end p{max-width:32em}
+.end h2{font-size:clamp(2.1rem,4.7vw,4rem);max-width:12em}
+/* verktøyene i guidene */
+.verktoy{margin-top:22px;background:var(--soft);border-radius:20px;padding:clamp(20px,3vw,30px);color-scheme:light dark}
+.verktoy label{display:block;font-weight:600;margin-top:18px}
+.verktoy label:first-child{margin-top:0}
+.verktoy label[hidden]{display:none}
+.verktoy input,.verktoy select,.verktoy textarea{display:block;width:100%;margin-top:8px;padding:13px 15px;font:400 1.05rem/1.5 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:10px}
+.verktoy textarea{resize:vertical}
+.verktoy button{margin:18px 8px 0 0;padding:14px 22px;font:600 1rem "Instrument Sans",system-ui,sans-serif;cursor:pointer;color:var(--btn-ink);background:var(--btn);border:0;border-radius:10px}
+.verktoy button:hover{background:var(--yellow);color:#17211E}
+.verktoy button.lett{color:var(--ink);background:none;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 30%,transparent)}
+.verktoy .v-tittel{font-weight:600;margin-top:22px}
+.verktoy .v-svar{margin-top:8px;padding:14px 16px;background:var(--paper);border-radius:10px;overflow-wrap:anywhere}
+.verktoy .kode{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.95rem}
+.verktoy mark{background:var(--yellow);color:#17211E;border-radius:3px;padding:0 3px}
+@media (max-width:960px){
+  .gdel .in{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:0;border:0}
+  .innhold{position:static;max-height:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .innhold summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .innhold summary::after{content:"+";font:500 1.7rem/1 var(--head);color:var(--blue)}
+  .innhold[open] summary::after{content:"\2212"}
+  .innhold ol{padding-bottom:14px}
+}
+@media (min-width:961px){.innhold summary{pointer-events:none}}
+@media (max-width:480px){article{font-size:1.05rem}article table{font-size:.92rem;hyphens:auto;-webkit-hyphens:auto}article th,article td{padding-right:12px}.faq details p{padding-right:0}}
+@media (max-width:640px){article pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px}}

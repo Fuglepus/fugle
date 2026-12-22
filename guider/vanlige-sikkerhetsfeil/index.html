@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,50 +73,46 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Vanlige sikkerhetsfeil</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Vanlige sikkerhetsfeil</nav>
+  <h1>7 vanlige sikkerhetsfeil på nettsider, og hvordan du unngår dem</h1>
+  <p class="ingress">De fleste nettsider som blir hacket, rammes ikke av genial hacking, men av de samme kjente feilene om og om igjen. Her er de syv vanligste, hva de kan koste deg, og hva du gjør i stedet.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#1-hemmeligheter-i-koden">1. Hemmeligheter i koden</a></li><li><a href="#2-stole-pa-det-brukerne-sender-inn">2. Stole på det brukerne sender inn</a></li><li><a href="#3-hjemmelaget-innlogging">3. Hjemmelaget innlogging</a></li><li><a href="#4-ingen-grenser-pa-noe">4. Ingen grenser på noe</a></li><li><a href="#5-utdaterte-avhengigheter">5. Utdaterte avhengigheter</a></li><li><a href="#6-apne-databaser-og-lagringsbotter">6. Åpne databaser og lagringsbøtter</a></li><li><a href="#7-ingen-plan-for-nar-det-smeller">7. Ingen plan for når det smeller</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>7 vanlige sikkerhetsfeil på nettsider, og hvordan du unngår dem</h1>
-    <p class="ingress">De fleste nettsider som blir hacket, rammes ikke av genial hacking, men av de samme kjente feilene om og om igjen. Her er de syv vanligste, hva de kan koste deg, og hva du gjør i stedet.</p>
-
-    <h2>1. Hemmeligheter i koden</h2>
+<h2 id="1-hemmeligheter-i-koden">1. Hemmeligheter i koden</h2>
     <p>API-nøkler, passord og tilgangskoder som ligger rett i kildekoden, havner før eller siden på avveie, gjerne via GitHub. Konsekvensen kan være en regning på titusener, se <a href="/guider/lekket-api-nokkel/">hva som skjer når en API-nøkkel lekker</a>.</p>
     <p><strong>Gjør i stedet:</strong> legg hemmeligheter i miljøvariabler, og la <code>.env</code>-filen stå i <code>.gitignore</code>.</p>
 
-    <h2>2. Stole på det brukerne sender inn</h2>
+    <h2 id="2-stole-pa-det-brukerne-sender-inn">2. Stole på det brukerne sender inn</h2>
     <p>Alt som kommer fra et skjema eller en URL kan være fiendtlig. Uten validering på serveren kan innsendte data manipulere databasen din (SQL-injeksjon) eller plante skript hos andre besøkende (XSS).</p>
     <p><strong>Gjør i stedet:</strong> valider og rens all inndata på serveren, ikke bare i nettleseren, og bruk databaseverktøy som skiller data fra kommandoer.</p>
 
-    <h2>3. Hjemmelaget innlogging</h2>
+    <h2 id="3-hjemmelaget-innlogging">3. Hjemmelaget innlogging</h2>
     <p>Egen passordhåndtering ender lett med passord lagret i klartekst eller økter som aldri utløper. Innlogging er blant det vanskeligste å få riktig.</p>
     <p><strong>Gjør i stedet:</strong> bruk en etablert innloggingstjeneste eller et velprøvd bibliotek, og la brukerne logge inn med Google, Vipps eller BankID der det passer.</p>
 
-    <h2>4. Ingen grenser på noe</h2>
+    <h2 id="4-ingen-grenser-pa-noe">4. Ingen grenser på noe</h2>
     <p>Uten trafikkbegrensning kan en bot prøve tusenvis av passord i minuttet eller kalle det dyre KI-endepunktet ditt til kontoen er tom.</p>
     <p><strong>Gjør i stedet:</strong> sett opp begrensning på innloggingsforsøk og API-kall, og sett forbrukstak med varsler hos alle betalte tjenester.</p>
 
-    <h2>5. Utdaterte avhengigheter</h2>
+    <h2 id="5-utdaterte-avhengigheter">5. Utdaterte avhengigheter</h2>
     <p>Nettsider bygges på biblioteker som jevnlig får kjente sårbarheter. Botter skanner nettet etter sider som kjører gamle versjoner, og angriper automatisk.</p>
     <p><strong>Gjør i stedet:</strong> skru på automatiske sårbarhetsvarsler, for eksempel Dependabot på GitHub, og oppdater jevnlig.</p>
 
-    <h2>6. Åpne databaser og lagringsbøtter</h2>
+    <h2 id="6-apne-databaser-og-lagringsbotter">6. Åpne databaser og lagringsbøtter</h2>
     <p>En database eller skylagring som står åpen mot internett, blir funnet. Det finnes søkemotorer laget kun for å finne dem, og norske virksomheter har fått GDPR-saker på akkurat dette.</p>
     <p><strong>Gjør i stedet:</strong> steng alt som ikke må være åpent, krev autentisering på databasen, og sjekk delingsinnstillingene på lagringen din.</p>
 
-    <h2>7. Ingen plan for når det smeller</h2>
+    <h2 id="7-ingen-plan-for-nar-det-smeller">7. Ingen plan for når det smeller</h2>
     <p>Uten sikkerhetskopier og logger er et innbrudd eller en feil katastrofal i stedet for irriterende. Mange oppdager først etter uhellet at backupen aldri fungerte.</p>
     <p><strong>Gjør i stedet:</strong> automatiske sikkerhetskopier du faktisk har testet å gjenopprette, og logger som viser hva som skjedde.</p>
 
@@ -125,7 +122,7 @@
     </div>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hvorfor skulle noen angripe min lille nettside?</summary>
         <p>Angrepene er automatiserte og bryr seg ikke om størrelse. Botter skanner hele internett etter kjente svakheter og angriper alt de finner. En liten norsk nettside blir truffet av de samme skannerne som de store, ofte samme dag som den lanseres.</p>
@@ -139,19 +136,18 @@
         <p>Sjekk for sikkerhetsoppdateringer minst månedlig, og umiddelbart når en alvorlig sårbarhet blir kjent i noe du bruker. Verktøy som GitHub sin Dependabot kan varsle deg automatisk, så du slipper å følge med manuelt.</p>
       </details>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha noen til å sjekke siden din?</h2>
-      <p>Vi går gjennom nettsiden eller appen din mot nettopp denne listen, og bygger nye løsninger med sikkerheten på plass fra start. Send oss en melding, så tar vi det derfra.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha noen til å sjekke siden din?</h2>
+  <p>Vi går gjennom nettsiden eller appen din mot nettopp denne listen, og bygger nye løsninger med sikkerheten på plass fra start. Send oss en melding, så tar vi det derfra.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

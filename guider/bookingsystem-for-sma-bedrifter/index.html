@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,26 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Bookingsystem for små bedrifter</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Bookingsystem for små bedrifter</nav>
+  <h1>Bookingsystem for små bedrifter</h1>
+  <p class="ingress">Kort svar: de fleste små bedrifter klarer seg med et ferdig bookingsystem til mellom 0 og 500 kr i måneden. Det som avgjør om valget blir billig eller dyrt, er sjelden månedsprisen, men provisjon på nye kunder, SMS-kostnader og om du får med deg kundelisten den dagen du vil bytte. Her er alternativene, prisene per oktober 2026 og hva vi selv ville valgt.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-koster-et-bookingsystem-i-2026">Hva koster et bookingsystem i 2026?</a></li><li><a href="#hvilken-type-bookingsystem-trenger-du">Hvilken type bookingsystem trenger du?</a></li><li><a href="#hvilke-funksjoner-betyr-faktisk-noe">Hvilke funksjoner betyr faktisk noe?</a></li><li><a href="#hva-er-fallgruvene-med-bookingsystemer">Hva er fallgruvene med bookingsystemer?</a></li><li><a href="#nar-lonner-det-seg-med-et-eget-bookingsystem">Når lønner det seg med et eget bookingsystem?</a></li><li><a href="#slik-velger-du-bookingsystem-steg-for-steg">Slik velger du bookingsystem, steg for steg</a></li><li><a href="#hva-vi-ville-valgt">Hva vi ville valgt</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Bookingsystem for små bedrifter</h1>
-    <p class="ingress">Kort svar: de fleste små bedrifter klarer seg med et ferdig bookingsystem til mellom 0 og 500 kr i måneden. Det som avgjør om valget blir billig eller dyrt, er sjelden månedsprisen, men provisjon på nye kunder, SMS-kostnader og om du får med deg kundelisten den dagen du vil bytte. Her er alternativene, prisene per oktober 2026 og hva vi selv ville valgt.</p>
-
-    <h2>Hva koster et bookingsystem i 2026?</h2>
+<h2 id="hva-koster-et-bookingsystem-i-2026">Hva koster et bookingsystem i 2026?</h2>
     <p>Et bookingsystem for en liten bedrift koster typisk fra gratis til rundt 500 kr i måneden for én til tre ansatte, pluss transaksjonsgebyr hvis kundene betaler på nett. Tabellen viser listeprisene hos de mest brukte løsningene i Norge, hentet fra leverandørenes egne prissider i oktober 2026. Unntaket er Timely, som ikke viser priser åpent for oss, der vi bygger på tredjepartsoversikter.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>System</th><th>Pris</th><th>Passer for</th><th>Verdt å vite</th></tr></thead>
@@ -158,7 +155,7 @@
       Legg sammen abonnement, SMS-påminnelser, kortgebyrer og eventuell provisjon for 12 måneder. Et system til 120 kr i måneden kan fort bli dyrere enn et til 400 kr hvis det tar provisjon på hver nye kunde.
     </div>
 
-    <h2>Hvilken type bookingsystem trenger du?</h2>
+    <h2 id="hvilken-type-bookingsystem-trenger-du">Hvilken type bookingsystem trenger du?</h2>
     <p>Det finnes fire typer bookingsystemer, og det viktigste valget er å finne riktig type før du sammenligner leverandører.</p>
     <ol>
       <li><strong>Møtebooking.</strong> Kunden velger et ledig tidspunkt i kalenderen din, og det er det. Calendly, Microsoft Bookings og bookingsidene i Google Kalender dekker dette. Perfekt for rådgivere, regnskapsførere, eiendomsmeglere og alle som selger tid i møter.</li>
@@ -168,7 +165,7 @@
     </ol>
     <p>De fleste problemene vi ser, kommer av at noen har valgt et system laget for type 1 og prøver å bruke det til type 3. Det går en stund, og så sitter man med regneark ved siden av.</p>
 
-    <h2>Hvilke funksjoner betyr faktisk noe?</h2>
+    <h2 id="hvilke-funksjoner-betyr-faktisk-noe">Hvilke funksjoner betyr faktisk noe?</h2>
     <p>Fem funksjoner skiller et godt bookingsystem fra et middelmådig, og resten er stort sett pynt.</p>
     <ul>
       <li><strong>Automatiske påminnelser på SMS eller e-post.</strong> Uteblivelser er den største skjulte kostnaden for de fleste timebaserte bedrifter, og en påminnelse dagen før er det enkleste tiltaket som finnes. Sjekk hva hver SMS koster. Fresha gir for eksempel 20 gratis meldinger per ansatt i måneden og tar 1,15 kr per melding etter det.</li>
@@ -179,7 +176,7 @@
     </ul>
     <p>Siden systemet lagrer navn, telefonnummer og ofte helseopplysninger eller notater om kunden, er leverandøren databehandler for deg etter GDPR. Du skal ha en databehandleravtale, og du bør vite om dataene lagres i EØS. Vi har skrevet mer om dette i guiden om <a href="/guider/ki-og-personvern/">KI og personvern</a>.</p>
 
-    <h2>Hva er fallgruvene med bookingsystemer?</h2>
+    <h2 id="hva-er-fallgruvene-med-bookingsystemer">Hva er fallgruvene med bookingsystemer?</h2>
     <p>Den største fallgruven er provisjon på kunder du egentlig hadde fått uansett.</p>
     <p>Markedsplasser som Fresha og Treatwell gir deg synlighet overfor folk som leter etter en ny frisør eller massør. Det er reelt verdt noe. Men provisjonen på 20 % av første besøk hos Fresha betyr at en ny kunde som bestiller farge til 1 500 kr koster deg 300 kr. Bestiller kunden via din egen bookinglenke, på nettsiden eller fra Instagram, er det ingen provisjon. Poenget er altså å sørge for at kundene som finner deg på Google, havner på din egen lenke og ikke på markedsplassen.</p>
     <p>Andre ting vi ofte ser gå galt:</p>
@@ -190,12 +187,12 @@
       <li><strong>Binding.</strong> Unngå lange avtaler før du har brukt systemet i en hel sesong.</li>
     </ul>
 
-    <h2>Når lønner det seg med et eget bookingsystem?</h2>
+    <h2 id="nar-lonner-det-seg-med-et-eget-bookingsystem">Når lønner det seg med et eget bookingsystem?</h2>
     <p>Et skreddersydd bookingsystem lønner seg når de ferdige systemene ikke passer arbeidsflyten din, eller når provisjon og abonnement til sammen koster mer enn en engangsinvestering.</p>
     <p>Typiske tilfeller er utleie med depositum og henting, kurs med flere nivåer og klippekort, bedrifter med flere lokasjoner og egne regler for hver, eller når booking skal henge sammen med medlemskap, nettbutikk eller et internt system. Et enkelt regnestykke: får du 40 nye kunder i måneden via en markedsplass, med en snittbestilling på 600 kr, betaler du 4 800 kr i provisjon hver måned. Det er over 57 000 kr i året, bare for nye kunder.</p>
     <p>Før var et eget bookingsystem et prosjekt til flere hundre tusen kroner. Med moderne KI-verktøy bygger vi slike løsninger på en brøkdel av tiden, og da ser regnestykket annerledes ut for små bedrifter også. Men vi sier det rett ut: for en vanlig frisør med tre stoler er et ferdig system nesten alltid det riktige.</p>
 
-    <h2>Slik velger du bookingsystem, steg for steg</h2>
+    <h2 id="slik-velger-du-bookingsystem-steg-for-steg">Slik velger du bookingsystem, steg for steg</h2>
     <ol>
       <li><strong>Skriv ned hva som bookes.</strong> Personer, rom, utstyr eller plasser på et kurs? Hvor lang tid tar hver tjeneste, og trengs det pause mellom?</li>
       <li><strong>Bestem betalingsmodell.</strong> Betaling i lokalet, depositum, full forhåndsbetaling eller klippekort.</li>
@@ -206,7 +203,7 @@
       <li><strong>Bygg bookingen inn på nettsiden</strong> og i Google Bedriftsprofil, så kundene bestiller direkte hos deg.</li>
     </ol>
 
-    <h2>Hva vi ville valgt</h2>
+    <h2 id="hva-vi-ville-valgt">Hva vi ville valgt</h2>
     <p>Vi ville startet så enkelt som mulig og latt behovet styre resten.</p>
     <ul>
       <li><strong>Konsulent eller rådgiver alene:</strong> bookingsidene i Google Kalender eller Microsoft Bookings, som du sannsynligvis allerede betaler for. Calendly hvis du vil ha litt mer.</li>
@@ -216,7 +213,7 @@
     <p>Uansett valg: koble bookingen til en rask nettside på eget domene, og la påminnelsene gå automatisk. Vil du automatisere mer enn bookingen, har vi skrevet om hvordan du kan <a href="/guider/automatisere-kundeservice/">automatisere kundeservice med KI</a>. Og lurer du på hva selve nettsiden koster, se <a href="/guider/hva-koster-en-nettside/">hva en nettside koster</a> eller <a href="/tjenester/">tjenestene våre</a>.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva koster et bookingsystem for en liten bedrift?</summary>
         <p>De fleste ferdige bookingsystemer koster fra gratis til rundt 500 kr i måneden for én til tre ansatte. Fresha koster 182,95 kr i måneden for én ansatt, SimplyBook.me er gratis opptil 50 bookinger, og Calendly har en gratisplan. I tillegg kommer SMS, kortgebyrer og eventuell provisjon på nye kunder.</p>
@@ -240,7 +237,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/nettside-for-frisor/">Nettside for frisør og salong</a></li>
         <li><a href="/guider/betaling-pa-nettsiden/">Betaling på nettsiden: Vipps, Stripe, Klarna og Nets</a></li>
@@ -248,19 +245,18 @@
         <li><a href="/guider/automatisere-kundeservice/">Automatisere kundeservice med KI</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Trenger du booking som passer måten dere jobber på?</h2>
-      <p>Vi hjelper deg å velge riktig ferdig system, eller bygger en egen løsning når det faktisk lønner seg. Fortell oss hva som skal bookes, så får du et ærlig råd og et konkret prisforslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Trenger du booking som passer måten dere jobber på?</h2>
+  <p>Vi hjelper deg å velge riktig ferdig system, eller bygger en egen løsning når det faktisk lønner seg. Fortell oss hva som skal bookes, så får du et ærlig råd og et konkret prisforslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

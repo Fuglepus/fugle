@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,26 +78,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hva koster en nettside?</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Hva koster en nettside?</nav>
+  <h1>Hva koster en nettside i 2026?</h1>
+  <p class="ingress">Kort svar: alt fra noen hundrelapper i måneden til over 100 000 kr, avhengig av hvem som bygger og hvor mye siden skal gjøre. Her er de reelle prisene i Norge, og hvorfor regnestykket nettopp har endret seg kraftig.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#prisene-i-markedet-i-dag">Prisene i markedet i dag</a></li><li><a href="#hvorfor-regnestykket-har-endret-seg">Hvorfor regnestykket har endret seg</a></li><li><a href="#hva-er-riktig-valg-for-deg">Hva er riktig valg for deg?</a></li><li><a href="#skjulte-kostnader-a-se-opp-for">Skjulte kostnader å se opp for</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Hva koster en nettside i 2026?</h1>
-    <p class="ingress">Kort svar: alt fra noen hundrelapper i måneden til over 100 000 kr, avhengig av hvem som bygger og hvor mye siden skal gjøre. Her er de reelle prisene i Norge, og hvorfor regnestykket nettopp har endret seg kraftig.</p>
-
-    <h2>Prisene i markedet i dag</h2>
+<h2 id="prisene-i-markedet-i-dag">Prisene i markedet i dag</h2>
     <p>Spør du ti leverandører, får du ti svar. Men de norske prisguidene og byråene lander stort sett i disse leiene:</p>
     <ul>
       <li><strong>Nettsidebygger (Wix, Squarespace og lignende):</strong> 150 til 400 kr i måneden. Du gjør jobben selv med ferdigmaler.</li>
@@ -107,7 +104,7 @@
     </ul>
     <p>I tillegg kommer de løpende kostnadene: et .no-domene koster rundt 100 til 200 kr i året, og hosting for en vanlig bedriftsside er ofte gratis eller under hundrelappen i måneden hos moderne tjenester.</p>
 
-    <h2>Hvorfor regnestykket har endret seg</h2>
+    <h2 id="hvorfor-regnestykket-har-endret-seg">Hvorfor regnestykket har endret seg</h2>
     <p>Byråprisene over er bygget på timepris ganger timer, og timetallet stammer fra hvordan nettsider ble laget før. KI-verktøy har endret det fundamentalt. En jobb som tok et byrå tre uker, kan i dag gjøres på dager eller timer av noen som behersker verktøyene. Kvaliteten er ikke lavere av den grunn, selve håndverket har bare flyttet seg fra å skrive hver linje selv til å styre, kvalitetssikre og gjøre kloke valg.</p>
     <p>Det betyr ikke at alt bør være billig. Det betyr at du bør spørre hva du faktisk betaler for. Design, tekst, sikkerhet og skjønn koster fortsatt, men ren produksjonstid er ikke lenger flaskehalsen.</p>
     <div class="tips">
@@ -115,7 +112,7 @@
       "Hvordan bygger dere, og hvorfor tar det så mange timer?" En leverandør som bruker moderne verktøy effektivt, kan levere det samme til en brøkdel av tradisjonell byråpris.
     </div>
 
-    <h2>Hva er riktig valg for deg?</h2>
+    <h2 id="hva-er-riktig-valg-for-deg">Hva er riktig valg for deg?</h2>
     <ul>
       <li><strong>Test en idé eller hobbyside:</strong> bygg gratis selv. Med KI-verktøy er terskelen lav, se guiden vår om å <a href="/guider/lag-nettside-med-claude-code/">lage nettside med Claude Code</a>.</li>
       <li><strong>Bedriftsside som skal se proff ut:</strong> få noen som kan verktøyene til å bygge den. Da får du eget design og eget domene uten byråprislappen.</li>
@@ -123,7 +120,7 @@
       <li><strong>Stort og komplekst prosjekt:</strong> mange integrasjoner og spesialkrav er fortsatt byråterreng, og da er prisene over reelle.</li>
     </ul>
 
-    <h2>Skjulte kostnader å se opp for</h2>
+    <h2 id="skjulte-kostnader-a-se-opp-for">Skjulte kostnader å se opp for</h2>
     <ul>
       <li><strong>Månedsavtaler for "drift"</strong> som i praksis bare er hosting til tidobbel pris.</li>
       <li><strong>Innlåsing:</strong> sider bygget i lukkede systemer der du ikke får med deg noe hvis du bytter leverandør. Krev å eie domenet og innholdet ditt selv.</li>
@@ -131,7 +128,7 @@
     </ul>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva koster en enkel nettside i Norge?</summary>
         <p>Hos et byrå koster en enkel presentasjonsside typisk 15 000 til 40 000 kr. En frilanser tar gjerne 5 000 til 25 000 kr. Bygger du selv med en nettsidebygger, betaler du noen hundrelapper i måneden. KI-bygde nettsider har åpnet et nytt prispunkt langt under byrånivå.</p>
@@ -149,19 +146,18 @@
         <p>Når prosjektet er stort og komplekst: mange integrasjoner, spesialdesign, strenge krav til universell utforming eller en stor nettbutikk. For en vanlig bedriftsside med noen sider og et kontaktskjema er byråpris sjelden nødvendig lenger.</p>
       </details>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du vite hva din nettside ville kostet?</h2>
-      <p>Vi bygger nettsider med moderne KI-verktøy, som gjør oss raskere og rimeligere enn tradisjonelle byråer. Fortell oss hva du trenger, så får du et konkret og uforpliktende prisforslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du vite hva din nettside ville kostet?</h2>
+  <p>Vi bygger nettsider med moderne KI-verktøy, som gjør oss raskere og rimeligere enn tradisjonelle byråer. Fortell oss hva du trenger, så får du et konkret og uforpliktende prisforslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

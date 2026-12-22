@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,25 +121,22 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Zapier, Make eller n8n?</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Zapier, Make eller n8n?</nav>
+  <h1>Zapier, Make eller n8n?</h1>
+  <p class="ingress">Kort svar: velg Zapier hvis du vil ha det enkleste verktøyet med flest ferdige koblinger og ikke har store volum. Velg Make hvis du vil ha mye automatisering for lite penger og liker et visuelt oppsett. Velg n8n hvis arbeidsflytene har mange steg, du vil bygge KI-agenter, eller du vil kunne drifte alt selv i Europa.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-forskjellen-pa-zapier-make-og-n8n">Hva er forskjellen på Zapier, Make og n8n?</a></li><li><a href="#hva-koster-zapier-make-og-n8n">Hva koster Zapier, Make og n8n?</a></li><li><a href="#hvorfor-er-prismodellen-viktigere-enn-prisen">Hvorfor er prismodellen viktigere enn prisen?</a></li><li><a href="#nar-bor-du-velge-zapier">Når bør du velge Zapier?</a></li><li><a href="#nar-bor-du-velge-make">Når bør du velge Make?</a></li><li><a href="#nar-bor-du-velge-n8n">Når bør du velge n8n?</a></li><li><a href="#hva-med-personvern-og-gdpr">Hva med personvern og GDPR?</a></li><li><a href="#hva-med-power-automate">Hva med Power Automate?</a></li><li><a href="#hva-vi-selv-ville-valgt">Hva vi selv ville valgt</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Zapier, Make eller n8n?</h1>
-    <p class="ingress">Kort svar: velg Zapier hvis du vil ha det enkleste verktøyet med flest ferdige koblinger og ikke har store volum. Velg Make hvis du vil ha mye automatisering for lite penger og liker et visuelt oppsett. Velg n8n hvis arbeidsflytene har mange steg, du vil bygge KI-agenter, eller du vil kunne drifte alt selv i Europa.</p>
-    <h2>Hva er forskjellen på Zapier, Make og n8n?</h2>
+<h2 id="hva-er-forskjellen-pa-zapier-make-og-n8n">Hva er forskjellen på Zapier, Make og n8n?</h2>
     <p>Alle tre kobler sammen apper og automatiserer arbeid, men de er bygget for ulike brukere og tar betalt på helt ulike måter. Zapier er laget for at hvem som helst skal klare det på ti minutter. Make er et visuelt lerret der du ser hele flyten som bobler og piler, og kan bygge mer avansert logikk. n8n er et mer teknisk verktøy med åpen kildekode som du kan bruke i skyen eller installere på egen server.</p>
     <div class="table-wrap"><table>
       <thead><tr><th></th><th>Zapier</th><th>Make</th><th>n8n</th></tr></thead>
@@ -153,7 +151,7 @@
     </table></div>
     <p>Antall integrasjoner endrer seg hele tiden, så ta tallene som størrelsesorden. Det viktige er at Zapier nesten alltid har en ferdig kobling til det norske eller nisjepregede systemet ditt, mens du i n8n oftere må koble deg på via API selv.</p>
 
-    <h2>Hva koster Zapier, Make og n8n?</h2>
+    <h2 id="hva-koster-zapier-make-og-n8n">Hva koster Zapier, Make og n8n?</h2>
     <p>For en liten bedrift koster alle tre fra 0 til et par hundre kroner i måneden i starten, men prisen vokser svært ulikt med volum. Prisene under er hentet fra leverandørenes egne sider og prissammenligninger per oktober 2026, omregnet med Norges Banks kurs i midten av oktober 2026, rundt 9,45 kroner per dollar og 10,6 kroner per euro. Prisene er uten mva. og endres ofte, så sjekk alltid prissiden før du bestemmer deg.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Plan</th><th>Pris per måned (årlig betaling)</th><th>Inkludert bruk</th></tr></thead>
@@ -171,7 +169,7 @@
     </table></div>
     <p>Alle tre har dyrere planer for team og bedrifter. Make Teams koster 29 dollar i måneden ved årlig betaling for 10 000 kreditter. Både Zapier og Make blir dyrere når du skrur opp antall oppgaver eller kreditter: hos Zapier koster 5 000 oppgaver på Professional 89 dollar i måneden, og hos Make betaler du rundt 0,90 dollar per 1 000 kreditter på Core. Går du tom for kreditter i Make, stopper flytene til du kjøper mer. Zapier kan settes opp til å fakturere overforbruk per oppgave, men det er avslått som standard.</p>
 
-    <h2>Hvorfor er prismodellen viktigere enn prisen?</h2>
+    <h2 id="hvorfor-er-prismodellen-viktigere-enn-prisen">Hvorfor er prismodellen viktigere enn prisen?</h2>
     <p>Prismodellen avgjør hva du betaler når flytene vokser, og der er forskjellene enorme. Ta et konkret eksempel: en flyt som tar imot en bestilling fra nettsiden, slår opp kunden, lager en rad i regnearket, sender bekreftelse og varsler i Slack. Det er fire handlinger etter selve utløseren.</p>
     <ul>
       <li><strong>Zapier</strong> teller hver handling som en oppgave. 500 bestillinger i måneden blir 2 000 oppgaver. Utløseren er gratis.</li>
@@ -184,31 +182,31 @@
       Skriv opp de tre flytene du faktisk skal bygge, antall steg i hver og hvor ofte de kjører i måneden. Gang ut. Det tar fem minutter og kan spare deg for å bytte verktøy om et halvt år.
     </div>
 
-    <h2>Når bør du velge Zapier?</h2>
+    <h2 id="nar-bor-du-velge-zapier">Når bør du velge Zapier?</h2>
     <p>Zapier er riktig valg når du vil komme i gang i dag, ikke har teknisk bakgrunn og har moderate volum. Du skriver hva du vil på vanlig språk, og Zapier foreslår oppsettet. Integrasjonene er mange og godt vedlikeholdt, og feilmeldingene er forståelige.</p>
     <p>Ulempen er prisen ved vekst. Når du passerer noen tusen oppgaver i måneden, blir Zapier fort det dyreste alternativet. Logikk med mange forgreninger blir også tungvint sammenlignet med Make og n8n.</p>
 
-    <h2>Når bør du velge Make?</h2>
+    <h2 id="nar-bor-du-velge-make">Når bør du velge Make?</h2>
     <p>Make er riktig valg når du vil ha mye automatisering for lite penger og liker å se hele flyten visuelt. Forgreninger, filtre, løkker og feilhåndtering er enklere å bygge og forstå enn i Zapier. For mange små bedrifter er Make Core det beste forholdet mellom pris og kraft i markedet.</p>
     <p>Ulempen er at det tar litt lenger tid å lære, og at kredittforbruket kan overraske. En flyt som sjekker etter nye e-poster bruker en kreditt hver gang den sjekker, også når det ikke er noe nytt. Sjekker den hvert minutt, er det rundt 43 000 kreditter i måneden før den har gjort noe nyttig. Hvert 15. minutt gir rundt 2 900. Bruk webhooks der det går an, altså at den andre tjenesten selv varsler Make når noe skjer.</p>
 
-    <h2>Når bør du velge n8n?</h2>
+    <h2 id="nar-bor-du-velge-n8n">Når bør du velge n8n?</h2>
     <p>n8n er riktig valg når flytene er lange og komplekse, når du vil bygge <a href="/guider/hva-er-en-ki-agent/">KI-agenter</a>, eller når du vil ha full kontroll over hvor dataene ligger. n8n har kommet lengst av de tre på KI-agenter, med egne noder for språkmodeller, verktøy, hukommelse og støtte for <a href="/guider/hva-er-mcp/">MCP</a>. Du kan også skrive egen kode i flyten når de ferdige nodene ikke strekker til.</p>
     <p>Den store fordelen er at du kan drifte n8n selv. Community Edition er gratis og har ingen grense på antall kjøringer, så du betaler bare for serveren. Ulempen er at du da også har ansvar for oppdateringer, sikkerhet og backup. Det er ikke farlig, men det er en jobb. Lisensen er en såkalt fair-code-lisens: du kan bruke n8n fritt i egen bedrift, men ikke selge det videre som en tjeneste.</p>
 
-    <h2>Hva med personvern og GDPR?</h2>
+    <h2 id="hva-med-personvern-og-gdpr">Hva med personvern og GDPR?</h2>
     <p>Alle tre flytter data mellom systemer, så de behandler ofte personopplysninger, og du trenger databehandleravtale med leverandøren. Zapier er et amerikansk selskap. Make og n8n har hovedsete i EU, i henholdsvis Tsjekkia og Tyskland, og det kan gjøre vurderingen enklere for noen. Velger du n8n på egen server i Europa, forlater dataene bare din infrastruktur når flyten selv sender dem videre. Les mer i guiden om <a href="/guider/ki-og-personvern/">KI og personvern</a>, og husk at hemmeligheter som API-nøkler alltid skal ligge i verktøyets innebygde nøkkellager, aldri i klartekst i flyten.</p>
 
-    <h2>Hva med Power Automate?</h2>
+    <h2 id="hva-med-power-automate">Hva med Power Automate?</h2>
     <p>Bruker bedriften Microsoft 365 fra før, bør du se på Power Automate før du betaler for noe annet. De fleste Microsoft 365-abonnementer for bedrifter gir deg flyter mellom Outlook, Teams, SharePoint, Excel og andre standardkoblinger uten ekstra kostnad. Trenger du premiumkoblinger, for eksempel mot Salesforce eller egne API-er, koster Power Automate Premium 15 dollar per bruker i måneden ved årlig betaling, ca. 140 kr. Det fungerer best når nesten alt du skal koble ligger i Microsoft-verdenen. Skal du koble mange tjenester utenfor, er Make eller n8n som regel enklere og billigere.</p>
 
-    <h2>Hva vi selv ville valgt</h2>
+    <h2 id="hva-vi-selv-ville-valgt">Hva vi selv ville valgt</h2>
     <p>For en liten bedrift som skal automatisere noen få ting, som skjema til regneark, varsler og enkle e-poster, ville vi startet med Make Core. Det er billig, kraftig nok og tilgivende. Er du helt fersk og bare skal ha én eller to enkle flyter, er gratisversjonen av Zapier helt grei.</p>
     <p>Skal du bygge noe som er kjernen i driften, med mange steg, KI-agenter eller sensitive data, ville vi valgt n8n, gjerne på egen server i Europa. Det er det vi selv bruker når vi bygger automatisering for kunder, fordi kostnaden ikke eksploderer med volum og fordi vi kan skrive egen kode der det trengs.</p>
     <p>Og noen ganger er svaret ingen av dem. Når en flyt er helt sentral, kjører tusenvis av ganger om dagen og må være stabil i årevis, er det ofte billigere og tryggere med en liten, skreddersydd integrasjon direkte mot <a href="/guider/hva-er-et-api/">API-ene</a>. Det er en vurdering vi gjerne tar sammen med deg, og noe vi bygger som del av <a href="/tjenester/">tjenestene våre</a>. Vil du se flere eksempler på hva som lønner seg å automatisere, les <a href="/guider/automatisere-kundeservice/">automatisere kundeservice med KI</a>.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva er billigst av Zapier, Make og n8n?</summary>
         <p>For små volum er alle tre gratis eller koster et par hundre kroner i måneden. Make er ofte billigst blant skytjenestene, med 9 dollar i måneden for 10 000 kreditter ved årlig betaling og 10,59 dollar ved månedlig betaling. n8n på egen server er gratis for programvaren og lønner seg mest ved mange og lange flyter.</p>
@@ -232,7 +230,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/automatisere-kundeservice/">Automatisere kundeservice med KI</a></li>
         <li><a href="/guider/hva-er-et-api/">Hva er et API?</a></li>
@@ -241,19 +239,18 @@
         <li><a href="/guider/ki-i-excel/">KI i Excel</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha automatiseringen satt opp riktig fra start?</h2>
-      <p>Vi bygger automatisering i Make, n8n og egne integrasjoner, og velger verktøyet etter hva som er billigst og tryggest for deg over tid, ikke det vi liker best. Fortell oss hvilke oppgaver du vil slippe, så foreslår vi et oppsett med pris.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha automatiseringen satt opp riktig fra start?</h2>
+  <p>Vi bygger automatisering i Make, n8n og egne integrasjoner, og velger verktøyet etter hva som er billigst og tryggest for deg over tid, ikke det vi liker best. Fortell oss hvilke oppgaver du vil slippe, så foreslår vi et oppsett med pris.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>

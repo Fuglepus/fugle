@@ -111,7 +111,7 @@
 </div></section>
 
 <section id="tjenester"><div class="in">
-  <div class="split"><h2>Hva vi kan bygge for deg</h2><p class="lead">Sju nettsider vi har laget for å vise hva som går an. Bedriftene er oppdiktet, men sidene virker, så åpne dem og prøv.</p></div>
+  <div class="split"><h2>Nettsider vi kan bygge for deg</h2><p class="lead">Sju nettsider vi har laget for å vise hva som går an. Bedriftene er oppdiktet, men sidene virker, så åpne dem og prøv.</p></div>
   <!-- eksempler start -->
   <div class="vis" id="eksempler">
     <ul class="spor" tabindex="0" aria-label="Eksempler på nettsider">
@@ -125,15 +125,48 @@
     </ul>
     <div class="styr" hidden><button type="button" aria-label="Forrige eksempel">←</button><span aria-live="polite">1 av 7</span><button type="button" aria-label="Neste eksempel">→</button></div>
   </div>
-  <p class="lead velg">Lurer du på hva det blir til i ditt fag? Hver av disse sidene har et eksempel du kan prøve.</p>
   <!-- eksempler slutt -->
-  <div class="kit">
-    <a class="cell c7" href="/tjenester/nettside-for-rorlegger/"><h3>Nettside for rørleggere</h3><p>Én side for den som har vann i kjelleren, og én for den som skal pusse opp badet.</p><b>Se eksempelet</b></a>
-    <a class="cell c5 k" href="/tjenester/nettside-for-elektriker/"><h3>Nettside for elektrikere</h3><p>Et skjema som gir deg det du trenger for å gi pris på elbilladeren.</p><b>Prøv skjemaet</b></a>
-    <a class="cell c5 y" href="/tjenester/automatisering-for-handverkere/"><h3>Automatisering for håndverkere</h3><p>Tilbud og timelister fra en talemelding i bilen.</p><b>Regn ut tiden du bruker</b></a>
-    <a class="cell c7" href="/tjenester/ki-losninger-for-bedrifter/"><h3>KI-løsninger for bedrifter</h3><p>KI som leser, sorterer og skriver utkast, og sier fra når den er usikker.</p><b>Se hva KI-en leser ut</b></a>
+  <ul class="lenker rad-l"><li><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a></li><li><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a></li></ul>
+</div></section>
+
+<section class="alt" id="ki-tjenester"><div class="in">
+  <div class="split"><h2>Tjenester vi kan bygge for deg</h2><p class="lead">KI og automatisering som tar jobbene du gjør om igjen hver uke. Velg en, og se hvordan den virker.</p></div>
+  <div class="prov">
+    <div class="pick seks" hidden><button type="button" data-s="t-auto">Automasjon</button><button type="button" data-s="t-chat">Chatbot</button><button type="button" data-s="t-booking">Booking</button><button type="button" data-s="t-tilbud">Tilbud</button><button type="button" data-s="t-epost">E-post</button><button type="button" data-s="t-omtaler">Omtaler</button></div>
+    <div class="set">
+      <div class="two" id="t-auto">
+        <div class="panel"><h3>Når dette skjer</h3><p class="sub">Trykk på en av dem</p>
+          <div class="knapper hendelse" id="a-k"><button type="button" aria-pressed="true" data-f="Med en gang=Kunden får svar|Samtidig=Du får en SMS|I listen din=Ny kunde lagt til|Etter to dager=Påminnelse til deg" data-n="Ingen forespørsel blir glemt.">Noen fyller ut skjemaet på nettsiden</button><button type="button" aria-pressed="false" data-f="Samme dag=Kunden får en takk|Dagen etter=Spør om en omtale|I listen din=Merket som ferdig|Etter ett år=Tilbud om service" data-n="Kunden hører fra deg igjen.">En jobb er ferdig</button><button type="button" aria-pressed="false" data-f="Ukens jobber=Sendt til alle|Ubesvarte tilbud=Samlet i en liste|Forrige uke=Kort oppsummert|Ledige timer=Vist per dag" data-n="Uken er klar før kaffen.">Det er mandag klokken 07</button></div></div>
+        <div class="panel d"><h3>Går resten av seg selv</h3><p class="sub">Du bestemmer stegene, vi setter det opp</p><dl class="facts" id="a-f" aria-live="polite"><div><dt>Med en gang</dt><dd>Kunden får svar</dd></div><div><dt>Samtidig</dt><dd>Du får en SMS</dd></div><div><dt>I listen din</dt><dd>Ny kunde lagt til</dd></div><div><dt>Etter to dager</dt><dd>Påminnelse til deg</dd></div></dl><div class="next"><small>Resultatet</small><b id="a-n">Ingen forespørsel blir glemt.</b></div></div>
+      </div>
+      <div class="two" id="t-chat">
+        <div class="panel"><h3>Chatbot på nettsiden</h3><p class="sub">Trykk på et spørsmål</p>
+          <div class="chat" aria-live="polite"><p class="fra" id="c-q">Har dere åpent på lørdag?</p><p class="til" id="c-a">Ja, fra 10 til 16. Skal du levere noe til reparasjon, bør du komme før 15.</p></div>
+          <div class="knapper" id="c-k"><button type="button" aria-pressed="true" data-a="Ja, fra 10 til 16. Skal du levere noe til reparasjon, bør du komme før 15.">Har dere åpent på lørdag?</button><button type="button" aria-pressed="false" data-a="Ja. Har du ikke kvitteringen, holder det med kontoutskriften som viser kjøpet. Fristen er 30 dager.">Kan jeg bytte uten kvittering?</button><button type="button" aria-pressed="false" data-a="Det vil jeg ikke gjette på. Legg igjen nummeret ditt, så ringer en av oss deg i morgen tidlig.">Hva koster det å fikse min?</button></div></div>
+        <div class="panel d"><h3>Den svarer når du ikke kan</h3><p class="sub">Med det du har skrevet, ikke det den finner på</p><dl class="facts"><div><dt>Åpningstider og priser</dt><dd>Svarer selv</dd></div><div><dt>Bytte og levering</dt><dd>Svarer selv</dd></div><div><dt>Kveld og helg</dt><dd>Alltid på</dd></div><div><dt>Vanskelige spørsmål</dt><dd>Går til deg</dd></div></dl><div class="next"><small>Når den er usikker</small><b>Den spør deg i stedet for å gjette.</b></div></div>
+      </div>
+      <div class="two" id="t-booking">
+        <div class="panel"><h3>Bestill time</h3><p class="sub">Trykk på en ledig tid, torsdag</p>
+          <div class="knapper tid" id="b-k"><button type="button" aria-pressed="false">09.00</button><button type="button" aria-pressed="false">10.30</button><button type="button" aria-pressed="true">12.00</button><button type="button" disabled>13.30</button><button type="button" aria-pressed="false">15.00</button><button type="button" disabled>16.30</button></div>
+          <p class="mailtext">Kunden velger selv, også klokken elleve om kvelden. Opptatte tider kan ikke bestilles.</p></div>
+        <div class="panel d"><h3>Timen er satt</h3><p class="sub">Dette skjer uten at du løfter røret</p><dl class="facts"><div><dt>Tid</dt><dd id="b-t">Torsdag 12.00</dd></div><div><dt>Kunden</dt><dd>Får bekreftelse</dd></div><div><dt>Dagen før</dt><dd>Får påminnelse</dd></div><div><dt>Må avlyse</dt><dd>Gjør det selv</dd></div></dl><div class="next"><small>Kalenderen din</small><b id="b-n">12.00 er opptatt.</b></div></div>
+      </div>
+      <div class="two" id="t-tilbud">
+        <div class="panel"><h3>Tilbud fra en talemelding</h3><p class="sub">Du snakker inn etter befaringen</p><div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:95%"></i><i style="height:50%"></i><i style="height:35%"></i><i style="height:72%"></i><i style="height:88%"></i><i style="height:60%"></i><i style="height:40%"></i><i style="height:25%"></i><i style="height:58%"></i><i style="height:84%"></i><i style="height:70%"></i><i style="height:46%"></i><i style="height:92%"></i><i style="height:64%"></i><i style="height:38%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:44%"></i><i style="height:30%"></i><i style="height:60%"></i><i style="height:85%"></i><i style="height:48%"></i><i style="height:34%"></i></div><p class="say">«Bytte bereder hos Hansen, to hundre liter. Regn fire timer, og ta med bortkjøring av den gamle.»</p></div>
+        <div class="panel d"><h3>Tilbudet ligger klart</h3><p class="sub">Med priser fra din egen liste</p><dl class="facts"><div><dt>Kunde</dt><dd>Hansen</dd></div><div><dt>Bereder</dt><dd>200 liter</dd></div><div><dt>Arbeid</dt><dd>4 timer</dd></div><div><dt>Bortkjøring</dt><dd>Tatt med</dd></div></dl><div class="next"><small>Neste steg</small><b>Les gjennom og trykk send.</b></div></div>
+      </div>
+      <div class="two" id="t-epost">
+        <div class="panel"><h3>E-post som sorterer seg selv</h3><p class="sub">Fra en fast kunde, klokken 07.52</p><p class="mailtext">Hei! Kan vi få det samme som sist, men 40 esker i stedet for 25? Trenger det før torsdag. Lever på lageret, ikke i butikken.</p></div>
+        <div class="panel d"><h3>Lest før du er på jobb</h3><p class="sub">Det viktige er plukket ut</p><dl class="facts"><div><dt>Type</dt><dd>Bestilling</dd></div><div><dt>Antall</dt><dd>40 esker</dd></div><div><dt>Frist</dt><dd>Før torsdag</dd></div><div><dt>Levering</dt><dd>Lageret</dd></div></dl><div class="next"><small>Går videre</small><b>Svaret er skrevet. Du godkjenner.</b></div></div>
+      </div>
+      <div class="two" id="t-omtaler">
+        <div class="panel"><h3>Flere omtaler på Google</h3><p class="sub">SMS dagen etter at jobben er ferdig</p><div class="chat"><p class="til">Hei, Marte! Takk for at vi fikk legge gulvet hos deg. Har du et minutt, blir vi glade for en omtale. Er det noe vi bør rette, så svar på denne meldingen.</p><p class="fra">Så fint det ble! Skal legge igjen noen ord.</p></div></div>
+        <div class="panel d"><h3>Alle blir spurt</h3><p class="sub">Også de du ellers hadde glemt</p><dl class="facts"><div><dt>Sendes</dt><dd>Dagen etter</dd></div><div><dt>Hvem</dt><dd>Alle kunder, også misfornøyde</dd></div><div><dt>Purring</dt><dd>Én gang, så aldri mer</dd></div><div><dt>Svar på omtalen</dt><dd>Utkast til deg</dd></div></dl><div class="next"><small>Når noen er misfornøyd</small><b>Du får beskjed med en gang.</b></div></div>
+      </div>
+    </div>
+    <p class="note">Bedriftene og kundene er oppdiktet. Vi tilpasser alt til hvordan du jobber.</p>
   </div>
-  <p class="also">Driver du med noe annet, eller har en idé som ikke ligner på noe av dette? Vi bygger også nettsider for andre bransjer, botter og komplette produkter. Se <a href="/tjenester/">alle tjenestene</a>.</p>
+  <ul class="lenker rad-l"><li><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a></li><li><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a></li><li><a href="/tjenester/">Alle tjenestene</a></li></ul>
 </div></section>
 
 <section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
@@ -161,6 +194,21 @@
   function vis(){var i=nr();n.textContent=(i+1)+' av '+l.length;b[0].disabled=i===0;b[1].disabled=i===l.length-1}
   function til(d){var i=Math.max(0,Math.min(l.length-1,nr()+d));t.scrollTo({left:l[i].offsetLeft-l[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
   b[0].onclick=function(){til(-1)};b[1].onclick=function(){til(1)};t.addEventListener('scroll',vis,{passive:true});addEventListener('resize',vis);s.hidden=false;vis();
+})();
+</script>
+<script>
+/* tjenester */
+(function(){
+  var p=document.querySelector('.pick.seks'),b=p.querySelectorAll('button');
+  document.documentElement.classList.add('js');
+  function show(id){b.forEach(function(x){var on=x.dataset.s===id;x.setAttribute('aria-pressed',on);document.getElementById(x.dataset.s).hidden=!on;});}
+  b.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.s);});});
+  p.hidden=false;show(b[0].dataset.s);
+  var g=function(i){return document.getElementById(i)};
+  function valg(k,f){k.addEventListener('click',function(e){var x=e.target.closest('button');if(!x||x.disabled)return;k.querySelectorAll('button:not([disabled])').forEach(function(y){y.setAttribute('aria-pressed',y===x)});f(x)})}
+  valg(g('a-k'),function(x){g('a-f').innerHTML=x.dataset.f.split('|').map(function(r){r=r.split('=');return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'}).join('');g('a-n').textContent=x.dataset.n});
+  valg(g('c-k'),function(x){g('c-q').textContent=x.textContent;g('c-a').textContent=x.dataset.a});
+  valg(g('b-k'),function(x){g('b-t').textContent='Torsdag '+x.textContent;g('b-n').textContent=x.textContent+' er opptatt.'});
 })();
 </script>
 </body>

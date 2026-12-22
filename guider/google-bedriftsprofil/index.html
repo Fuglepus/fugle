@@ -15,8 +15,9 @@
 <link rel="apple-touch-icon" href="/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,32 +121,29 @@
 </head>
 <body>
 
-<header class="wrap">
-  <div class="mark">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-      <circle cx="13" cy="13" r="12" fill="var(--blue)"/>
-      <circle cx="13" cy="15.5" r="6.5" fill="var(--yellow)"/>
-      <circle cx="17.5" cy="9" r="1.6" fill="var(--paper)"/>
-      <path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/>
-    </svg>
-    <a href="/">fugle.no</a>
-  </div>
-  <nav class="crumb"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Google Bedriftsprofil</nav>
-</header>
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
 
-<main class="wrap">
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Google Bedriftsprofil</nav>
+  <h1>Google Bedriftsprofil: slik setter du den opp riktig</h1>
+  <p class="ingress">Kort svar: opprett profilen gratis på business.google.com, bruk det ekte bedriftsnavnet, velg den mest presise hovedkategorien, verifiser med metoden Google tilbyr, og fyll ut åpningstider, tjenester og ekte bilder. Her er hvert steg, og feilene som oftest får profiler suspendert.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#hva-er-google-bedriftsprofil">Hva er Google Bedriftsprofil?</a></li><li><a href="#hva-koster-google-bedriftsprofil">Hva koster Google Bedriftsprofil?</a></li><li><a href="#slik-oppretter-du-profilen-steg-for-steg">Slik oppretter du profilen, steg for steg</a></li><li><a href="#hvordan-verifiserer-du-bedriftsprofilen">Hvordan verifiserer du bedriftsprofilen?</a></li><li><a href="#hvilken-kategori-bor-du-velge">Hvilken kategori bør du velge?</a></li><li><a href="#hva-bor-du-fylle-ut-i-profilen">Hva bør du fylle ut i profilen?</a></li><li><a href="#hvordan-far-du-flere-anmeldelser">Hvordan får du flere anmeldelser?</a></li><li><a href="#bor-du-bruke-innlegg-i-bedriftsprofilen">Bør du bruke innlegg i bedriftsprofilen?</a></li><li><a href="#hva-har-forsvunnet-fra-bedriftsprofilen">Hva har forsvunnet fra bedriftsprofilen?</a></li><li><a href="#hvilke-feil-kan-fa-profilen-suspendert">Hvilke feil kan få profilen suspendert?</a></li><li><a href="#hvordan-ser-du-om-profilen-gir-kunder">Hvordan ser du om profilen gir kunder?</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
   <article>
-    <img class="article-logo" src="/ai.png" alt="AI-ikon" width="60" height="60">
-    <h1>Google Bedriftsprofil: slik setter du den opp riktig</h1>
-    <p class="ingress">Kort svar: opprett profilen gratis på business.google.com, bruk det ekte bedriftsnavnet, velg den mest presise hovedkategorien, verifiser med metoden Google tilbyr, og fyll ut åpningstider, tjenester og ekte bilder. Her er hvert steg, og feilene som oftest får profiler suspendert.</p>
-    <h2>Hva er Google Bedriftsprofil?</h2>
+<h2 id="hva-er-google-bedriftsprofil">Hva er Google Bedriftsprofil?</h2>
     <p>Google Bedriftsprofil er den gratis oppføringen som viser bedriften din i Google Søk og Google Maps, med adresse, åpningstider, telefon, bilder og anmeldelser. Den het tidligere Google My Business, og den er ofte det første en kunde ser av deg, før de i det hele tatt har klikket seg inn på nettsiden.</p>
     <p>For lokale bedrifter er profilen viktigere enn de fleste tror. Søker noen "frisør" eller "bilverksted" på mobilen, er det kartet med tre bedrifter som får mesteparten av oppmerksomheten. Den strategiske siden, hvordan du klatrer i kartet over tid, dekker vi i guiden om <a href="/guider/lokal-seo/">lokal SEO</a>. Denne guiden handler om å få selve profilen riktig.</p>
 
-    <h2>Hva koster Google Bedriftsprofil?</h2>
+    <h2 id="hva-koster-google-bedriftsprofil">Hva koster Google Bedriftsprofil?</h2>
     <p>Profilen er helt gratis, og Google tar ikke betalt for verifisering eller bedre plassering. Det er nyttig å vite, fordi mange bedrifter får telefoner fra selgere som later som de ringer "fra Google" og tilbyr å verifisere eller "sikre plassen" mot betaling. Legg på. Google skriver selv at det ikke finnes noen måte å betale seg til en bedre lokal plassering.</p>
 
-    <h2>Slik oppretter du profilen, steg for steg</h2>
+    <h2 id="slik-oppretter-du-profilen-steg-for-steg">Slik oppretter du profilen, steg for steg</h2>
     <p>Hele oppsettet tar rundt en time, pluss ventetid på verifisering. Gjør det i denne rekkefølgen:</p>
     <ol>
       <li><strong>Sjekk om profilen finnes fra før.</strong> Søk opp bedriften i Google Maps. Mange bedrifter har en profil som Google eller en kunde har laget. Da velger du "Gjør krav på denne bedriften" i stedet for å lage en ny, ellers risikerer du duplikater.</li>
@@ -158,7 +156,7 @@
       <li><strong>Fyll ut resten</strong> når profilen er verifisert: åpningstider, tjenester, beskrivelse, bilder og attributter.</li>
     </ol>
 
-    <h2>Hvordan verifiserer du bedriftsprofilen?</h2>
+    <h2 id="hvordan-verifiserer-du-bedriftsprofilen">Hvordan verifiserer du bedriftsprofilen?</h2>
     <p>Verifisering beviser at bedriften finnes og at du har rett til å styre den, og Google bestemmer hvilke metoder du får se. Dette er alternativene som finnes i dag:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Metode</th><th>Slik fungerer det</th><th>Verdt å vite</th></tr></thead>
@@ -177,11 +175,11 @@
       Film i ett strekk uten klipp. Start utenfor, med gateskilt eller nabobygg som viser hvor du er, gå inn og vis skilt, utstyr eller varer, og avslutt med noe som beviser at du driver stedet: nøkkel som låser opp, kassasystemet eller et område bare ansatte har tilgang til. Har du ikke lokale, vis firmabilen med logo og verktøyet du jobber med.
     </div>
 
-    <h2>Hvilken kategori bør du velge?</h2>
+    <h2 id="hvilken-kategori-bor-du-velge">Hvilken kategori bør du velge?</h2>
     <p>Velg den mest presise hovedkategorien som beskriver det bedriften i hovedsak gjør, og bruk tilleggskategorier bare for det du faktisk tilbyr. Du har én hovedkategori og inntil ni tilleggskategorier. Hovedkategorien betyr klart mest.</p>
     <p>"Rørlegger" er bedre enn "Entreprenør" for en rørlegger. "Sushirestaurant" er bedre enn "Restaurant" hvis det er det du er. Et triks vi bruker: søk etter tjenesten din i Google Maps og se hvilken kategori som står under navnet til de tre som ligger øverst. Det sier mye om hva Google mener passer søket.</p>
 
-    <h2>Hva bør du fylle ut i profilen?</h2>
+    <h2 id="hva-bor-du-fylle-ut-i-profilen">Hva bør du fylle ut i profilen?</h2>
     <p>Fyll ut alt som er relevant, fordi en komplett profil både rangerer bedre og får flere til å ta kontakt. Dette er feltene som betyr mest:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Felt</th><th>Vårt råd</th></tr></thead>
@@ -196,14 +194,14 @@
     </table></div>
     <p>Driver du salong eller restaurant, se også guidene om <a href="/guider/nettside-for-frisor/">nettside for frisør</a> og <a href="/guider/nettside-for-restaurant/">nettside for restaurant</a>, der vi går gjennom hvordan nettsiden og profilen bør henge sammen.</p>
 
-    <h2>Hvordan får du flere anmeldelser?</h2>
+    <h2 id="hvordan-far-du-flere-anmeldelser">Hvordan får du flere anmeldelser?</h2>
     <p>Den enkleste metoden er å sende kunden en direkte anmeldelseslenke rett etter at jobben er gjort. Lenken finner du i profilen under "Be om anmeldelser". Send den på SMS, legg den i kvitteringen eller sett en QR-kode ved kassa.</p>
     <p>Svar på alle anmeldelser, også de gode. På dårlige anmeldelser svarer du kort og saklig, uten å krangle, og tilbyr å løse saken. Google forbyr å gi rabatter eller gaver i bytte mot anmeldelser, og det gjelder også å be folk fjerne negative anmeldelser mot en fordel.</p>
 
-    <h2>Bør du bruke innlegg i bedriftsprofilen?</h2>
+    <h2 id="bor-du-bruke-innlegg-i-bedriftsprofilen">Bør du bruke innlegg i bedriftsprofilen?</h2>
     <p>Innlegg er nyttige, men de er ikke en snarvei til bedre plassering. De fungerer best som en måte å vise at bedriften lever: et nytt tilbud, et sesongprodukt, et prosjekt du nettopp har fullført, eller endrede åpningstider. Ett innlegg i måneden med et ekte bilde er bedre enn fem generiske. Bruk heller tiden på bilder og anmeldelser hvis du må velge, fordi det er det kundene faktisk ser på når de sammenligner deg med naboen.</p>
 
-    <h2>Hva har forsvunnet fra bedriftsprofilen?</h2>
+    <h2 id="hva-har-forsvunnet-fra-bedriftsprofilen">Hva har forsvunnet fra bedriftsprofilen?</h2>
     <p>Flere funksjoner som eldre guider fortsatt anbefaler, finnes ikke lenger. Bruk ikke tid på å lete etter dem:</p>
     <ul>
       <li><strong>Chat og meldinger</strong> ble avviklet sommeren 2024.</li>
@@ -211,7 +209,7 @@
       <li><strong>Spørsmål og svar</strong> ble faset ut fra slutten av 2025 og er erstattet av KI-genererte svar i Google Maps, satt sammen av profilen, anmeldelsene og nettsiden din. Opplysningene du legger ut er derfor enda viktigere.</li>
     </ul>
 
-    <h2>Hvilke feil kan få profilen suspendert?</h2>
+    <h2 id="hvilke-feil-kan-fa-profilen-suspendert">Hvilke feil kan få profilen suspendert?</h2>
     <p>De fleste suspensjoner vi ser skyldes noen få gjengangere:</p>
     <ul>
       <li>Søkeord i bedriftsnavnet.</li>
@@ -221,11 +219,11 @@
     </ul>
     <p>Blir profilen suspendert, kan du sende en klage gjennom Googles egen klageside med dokumentasjon som bilder av skilt, firmaattest og en faktura med adressen.</p>
 
-    <h2>Hvordan ser du om profilen gir kunder?</h2>
+    <h2 id="hvordan-ser-du-om-profilen-gir-kunder">Hvordan ser du om profilen gir kunder?</h2>
     <p>Under "Ytelse" i profilen ser du hvor mange som har ringt, bedt om veibeskrivelse, klikket til nettsiden og hvilke søk de brukte. Legg gjerne til en sporingsparameter på nettsidelenken, så ser du trafikken fra profilen separat i analyseverktøyet ditt. For trafikken fra vanlige søk til nettsiden er <a href="/guider/google-search-console/">Google Search Console</a> det riktige verktøyet.</p>
 
     <section class="faq" aria-label="Ofte stilte spørsmål">
-      <h2>Ofte stilte spørsmål</h2>
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
       <details>
         <summary>Hva koster Google Bedriftsprofil?</summary>
         <p>Google Bedriftsprofil er gratis. Google tar ikke betalt for verifisering eller plassering, og det finnes ingen måte å betale for bedre lokal synlighet. Selgere som ringer og sier de er fra Google og vil ha betalt, bør du avvise.</p>
@@ -249,7 +247,7 @@
     </section>
 
     <section class="related">
-      <h2>Les også</h2>
+      <h2 id="les-ogsa">Les også</h2>
       <ul>
         <li><a href="/guider/lokal-seo/">Lokal SEO: bli funnet i ditt område</a></li>
         <li><a href="/guider/seo-for-sma-bedrifter/">SEO for små bedrifter: komplett nybegynnerguide</a></li>
@@ -257,19 +255,18 @@
         <li><a href="/guider/bookingsystem-for-sma-bedrifter/">Bookingsystem for små bedrifter: alternativer og priser</a></li>
       </ul>
     </section>
-
-    <div class="cta-box">
-      <h2>Vil du ha en nettside som spiller på lag med profilen?</h2>
-      <p>Bedriftsprofilen får folk til å legge merke til deg, nettsiden er der de bestemmer seg. Vi bygger raske nettsider med moderne KI-verktøy, med tjenestesider, kontaktinformasjon og strukturerte data som matcher profilen din. Send oss en e-post, så får du et konkret forslag.</p>
-      <a class="mail" href="mailto:hei@fugle.no">Send oss en e-post</a>
-    </div>
   </article>
-</main>
+</div></section>
 
-<footer class="wrap">
-  <span><a href="/">fugle.no</a></span>
-  <span><a href="/guider/">Flere guider</a></span>
-</footer>
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Vil du ha en nettside som spiller på lag med profilen?</h2>
+  <p>Bedriftsprofilen får folk til å legge merke til deg, nettsiden er der de bestemmer seg. Vi bygger raske nettsider med moderne KI-verktøy, med tjenestesider, kontaktinformasjon og strukturerte data som matcher profilen din. Send oss en e-post, så får du et konkret forslag.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
 
 </body>
 </html>
