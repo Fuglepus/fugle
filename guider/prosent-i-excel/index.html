@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regne prosent i Excel: formler og kalkulator | Fugle.no</title>
+<meta name="description" content="Skriv inn tallene og få både svaret og den norske Excel-formelen. Trekk fra prosent, legg til mva, regn ut økning og finn andelen av et tall.">
+<link rel="canonical" href="https://www.fugle.no/guider/prosent-i-excel/">
+<meta property="og:title" content="Regne prosent i Excel: formler og kalkulator">
+<meta property="og:description" content="Skriv inn tallene og få både svaret og den norske Excel-formelen. Trekk fra prosent, legg til mva, regn ut økning og finn andelen av et tall.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.fugle.no/guider/prosent-i-excel/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png?v=2">
+<link rel="apple-touch-icon" href="/favicon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tjeneste.css">
+<link rel="stylesheet" href="/guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Regne prosent i Excel",
+      "description": "Skriv inn tallene og få både svaret og den norske Excel-formelen. Trekk fra prosent, legg til mva, regn ut økning og finn andelen av et tall.",
+      "inLanguage": "nb-NO",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "image": "https://www.fugle.no/og-fugle.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Fugle",
+        "url": "https://www.fugle.no"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fugle",
+        "url": "https://www.fugle.no"
+      },
+      "mainEntityOfPage": "https://www.fugle.no/guider/prosent-i-excel/",
+      "citation": [
+        "https://support.microsoft.com/nb-no/excel/calculate-percentages",
+        "https://support.microsoft.com/nb-no/excel/format-numbers-as-percentages-in-excel"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forsiden",
+          "item": "https://www.fugle.no/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guider",
+          "item": "https://www.fugle.no/guider/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Prosent i Excel",
+          "item": "https://www.fugle.no/guider/prosent-i-excel/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvordan trekker jeg fra prosent i Excel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bruk =A2*(1-B2), der A2 er tallet og B2 er prosenten, for eksempel 20 %. Du kan også skrive =A2*(1-20%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hva er formelen for prosent av et tall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gang tallet med prosenten: =A2*B2. Med 800 i A2 og 25 % i B2 blir svaret 200."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan regner jeg ut prosentvis økning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trekk det gamle tallet fra det nye, og del på det gamle: =(B2-A2)/A2. Sett prosentformat på cellen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan finner jeg prisen uten mva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Del prisen på 1,25 når satsen er 25 prosent: =A2/1,25. Ikke trekk fra 25 prosent, for det gir feil svar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Virker formlene i Google Regneark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Regnestykkene er de samme. Med norsk innstilling bruker du komma i desimaltall og semikolon mellom argumentene der også."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="og:image" content="https://www.fugle.no/og-fugle.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KI-tjenester, nettsider og mer. Fugle.no.">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<header class="top"><div class="in">
+  <a class="mark" href="/"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="13" cy="15.5" r="6.5" fill="#F2B90F"/><circle cx="17.5" cy="9" r="1.6" fill="#fff"/><path d="M25 13 L20 11.5 L20 14.5 Z" fill="var(--ink)"/></svg>fugle.no</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/guider/">Guider</a><a class="btn" href="#kontakt">Kontakt</a></nav>
+</div></header>
+
+<main>
+<section class="gtopp"><div class="in">
+  <nav class="crumb" aria-label="Du er her"><a href="/">Forsiden</a> / <a href="/guider/">Guider</a> / Prosent i Excel</nav>
+  <h1>Regne prosent i Excel</h1>
+  <p class="ingress">Prosent av et tall er =A2*B2 når B2 er skrevet som prosent. Skal du trekke fra 20 prosent, skriver du =A2*(1-20%). Velg det du skal regne ut under, så får du svaret og formelen som virker i norsk Excel.</p>
+</div></section>
+
+<section class="gdel"><div class="in">
+  <details class="innhold" open><summary>Innhold</summary><ol><li><a href="#regn-ut-og-kopier-formelen">Regn ut, og kopier formelen</a></li><li><a href="#alle-prosentformlene-samlet">Alle prosentformlene samlet</a></li><li><a href="#hvorfor-blir-svaret-2-500-i-stedet-for-25">Hvorfor blir svaret 2 500 % i stedet for 25 %?</a></li><li><a href="#hvordan-legger-du-til-og-trekker-fra-mva">Hvordan legger du til og trekker fra mva?</a></li><li><a href="#hvordan-regner-du-andel-av-en-sum-nedover">Hvordan regner du andel av en sum nedover?</a></li><li><a href="#hva-er-forskjellen-pa-prosent-og-prosentpoeng">Hva er forskjellen på prosent og prosentpoeng?</a></li><li><a href="#hva-hvis-du-deler-pa-null">Hva hvis du deler på null?</a></li><li><a href="#kilder">Kilder</a></li><li><a href="#ofte-stilte-sporsmal">Ofte stilte spørsmål</a></li><li><a href="#les-ogsa">Les også</a></li></ol></details>
+  <article>
+<h2 id="regn-ut-og-kopier-formelen">Regn ut, og kopier formelen</h2>
+<div class="verktoy">
+  <label>Hva vil du regne ut?<select id="p-v"><option value="0">Prosent av et tall</option><option value="1">Trekke fra prosent, for eksempel rabatt</option><option value="2">Legge til prosent, for eksempel mva</option><option value="3">Økning eller nedgang i prosent</option><option value="4">Hvor mange prosent et tall er av et annet</option><option value="5">Prisen før prosenten ble lagt til</option></select></label>
+  <label><span id="p-la"></span><input id="p-a" inputmode="decimal" autocomplete="off"></label>
+  <label><span id="p-lb"></span><input id="p-b" inputmode="decimal" autocomplete="off"></label>
+  <p class="v-tittel">Svar</p>
+  <p class="v-svar" id="p-s" aria-live="polite"></p>
+  <p class="v-tittel">Formel, med tallene i A2 og B2</p>
+  <p class="v-svar kode" id="p-f"></p>
+  <p id="p-m"></p>
+  <button type="button" id="p-k">Kopier formelen</button>
+</div>
+
+<h2 id="alle-prosentformlene-samlet">Alle prosentformlene samlet</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Du vil</th><th>Formel</th><th>Eksempel</th></tr></thead>
+<tbody>
+<tr><td>Finne prosent av et tall</td><td><code>=A2*B2</code></td><td>25 % av 800 er 200</td></tr>
+<tr><td>Trekke fra prosent</td><td><code>=A2*(1-B2)</code></td><td>800 minus 25 % er 600</td></tr>
+<tr><td>Legge til prosent</td><td><code>=A2*(1+B2)</code></td><td>800 pluss 25 % er 1 000</td></tr>
+<tr><td>Finne endringen</td><td><code>=(B2-A2)/A2</code></td><td>Fra 800 til 1 000 er 25 % opp</td></tr>
+<tr><td>Finne andelen</td><td><code>=A2/B2</code></td><td>200 av 800 er 25 %</td></tr>
+<tr><td>Regne tilbake</td><td><code>=A2/(1+B2)</code></td><td>1 000 med 25 % mva er 800 uten</td></tr>
+</tbody></table></div>
+<p>I de tre første og den siste skal B2 være en prosentcelle, altså 25 % og ikke 25. I de to andre får du et desimaltall, som 0,25. Trykk på prosentknappen på Hjem-fanen for å vise det som 25 %.</p>
+
+<h2 id="hvorfor-blir-svaret-2-500-i-stedet-for-25">Hvorfor blir svaret 2 500 % i stedet for 25 %?</h2>
+<p>Fordi 25 betyr 2 500 prosent for Excel. Når du setter prosentformat på et tall som allerede står i cellen, ganges det med 100. Skriv heller <code>25%</code> rett i cellen, eller sett prosentformat på cellen før du skriver tallet.</p>
+<p>Står det 25 nedover en hel kolonne, skriv <code>=A2/100</code> i kolonnen ved siden av, fyll nedover og sett prosentformat på den.</p>
+
+<h2 id="hvordan-legger-du-til-og-trekker-fra-mva">Hvordan legger du til og trekker fra mva?</h2>
+<p>Den vanlige satsen i Norge er 25 prosent. Den vanligste feilen er å trekke 25 prosent fra prisen med mva. Det blir feil, for mva er lagt på et lavere tall.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Du har</th><th>Du vil ha</th><th>Formel</th></tr></thead>
+<tbody>
+<tr><td>Pris uten mva</td><td>Pris med mva</td><td><code>=A2*1,25</code></td></tr>
+<tr><td>Pris med mva</td><td>Pris uten mva</td><td><code>=A2/1,25</code></td></tr>
+<tr><td>Pris med mva</td><td>Bare mva-beløpet</td><td><code>=A2-A2/1,25</code></td></tr>
+</tbody></table></div>
+<p>1 000 kroner med mva er 800 uten, ikke 750.</p>
+
+<h2 id="hvordan-regner-du-andel-av-en-sum-nedover">Hvordan regner du andel av en sum nedover?</h2>
+<p>Har du salg per produkt i B2 til B10 og vil vite hvor mye hvert av dem utgjør, må summen låses med dollartegn:</p>
+<pre class="raw"><code>=B2/SUMMER(B$2:B$10)</code></pre>
+<p>Uten dollartegnene flytter summen seg når du drar formelen nedover, og tallene blir feil. Trykk F4 når markøren står i adressen, så setter Excel dem inn. Kontroller at andelene blir 100 prosent til sammen.</p>
+
+<h2 id="hva-er-forskjellen-pa-prosent-og-prosentpoeng">Hva er forskjellen på prosent og prosentpoeng?</h2>
+<p>Går renten fra 4 til 5 prosent, har den økt med ett prosentpoeng, men med 25 prosent. I Excel er <code>=B2-A2</code> prosentpoeng og <code>=(B2-A2)/A2</code> prosent. Skriv hvilken du mener når tallene skal til andre.</p>
+
+<h2 id="hva-hvis-du-deler-pa-null">Hva hvis du deler på null?</h2>
+<p>Da får du <code>#DIV/0!</code>. Det skjer når fjoråret var null, og da finnes det ingen prosentvis økning. Vis en strek eller et ord i stedet:</p>
+<pre class="raw"><code>=HVIS(A2=0;"Ny";(B2-A2)/A2)</code></pre>
+<p>Virker ikke formler du finner på nettet, er de trolig engelske. Da kan du <a href="/guider/ki-i-excel/">oversette dem til norsk Excel her</a>.</p>
+
+    <h2 id="kilder">Kilder</h2>
+    <p>Sjekket 24. desember 2026: <a href="https://support.microsoft.com/nb-no/excel/calculate-percentages" rel="noopener">Microsoft om å beregne prosent</a>, <a href="https://support.microsoft.com/nb-no/excel/format-numbers-as-percentages-in-excel" rel="noopener">Microsoft om prosentformat</a>. Priser, regler og menyer endres, så se der hvis noe ikke stemmer.</p>
+
+    <section class="faq" aria-label="Ofte stilte spørsmål">
+      <h2 id="ofte-stilte-sporsmal">Ofte stilte spørsmål</h2>
+      <details>
+        <summary>Hvordan trekker jeg fra prosent i Excel?</summary>
+        <p>Bruk =A2*(1-B2), der A2 er tallet og B2 er prosenten, for eksempel 20 %. Du kan også skrive =A2*(1-20%).</p>
+      </details>
+      <details>
+        <summary>Hva er formelen for prosent av et tall?</summary>
+        <p>Gang tallet med prosenten: =A2*B2. Med 800 i A2 og 25 % i B2 blir svaret 200.</p>
+      </details>
+      <details>
+        <summary>Hvordan regner jeg ut prosentvis økning?</summary>
+        <p>Trekk det gamle tallet fra det nye, og del på det gamle: =(B2-A2)/A2. Sett prosentformat på cellen.</p>
+      </details>
+      <details>
+        <summary>Hvordan finner jeg prisen uten mva?</summary>
+        <p>Del prisen på 1,25 når satsen er 25 prosent: =A2/1,25. Ikke trekk fra 25 prosent, for det gir feil svar.</p>
+      </details>
+      <details>
+        <summary>Virker formlene i Google Regneark?</summary>
+        <p>Ja. Regnestykkene er de samme. Med norsk innstilling bruker du komma i desimaltall og semikolon mellom argumentene der også.</p>
+      </details>
+    </section>
+
+    <section class="related">
+      <h2 id="les-ogsa">Les også</h2>
+      <ul>
+        <li><a href="/guider/ki-i-excel/">KI i Excel</a></li>
+        <li><a href="/guider/hvordan-bruke-copilot/">Hvordan bruke Copilot</a></li>
+        <li><a href="/guider/pdf-til-word/">Gjøre om PDF til Word gratis</a></li>
+        <li><a href="/guider/ki-for-sma-bedrifter/">KI for små bedrifter: hva kan automatiseres?</a></li>
+      </ul>
+    </section>
+  </article>
+</div></section>
+
+<section class="end" id="kontakt"><svg class="bird" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#2A62B5"/><circle cx="12" cy="17" r="7" fill="#fff"/><circle cx="17" cy="8" r="1.7" fill="#fff"/><circle cx="17.4" cy="8" r=".8" fill="#17211E"/><path d="M26 11.6 L20.4 9.6 L20.4 13.4 Z" fill="#17211E"/></svg><div class="in">
+  <h2>Fyller dere ut det samme regnearket hver uke?</h2>
+  <p>Vi kan lage en løsning som henter tallene og regner for dere. Fortell oss hva arket gjør i dag, så sier vi om det lønner seg.</p>
+  <a class="btn" href="mailto:hei@fugle.no">Skriv til Hei@Fugle.no</a>
+</div></section>
+</main>
+<script>if(matchMedia('(max-width:960px)').matches)document.querySelector('.innhold').open=false</script>
+<script>(function(){var $=function(i){return document.getElementById(i)};
+function kopi(b,f){b.addEventListener('click',function(){var t=b.textContent;navigator.clipboard.writeText(f()).then(function(){b.textContent='Kopiert';setTimeout(function(){b.textContent=t},1800)})})}
+
+var V=[['Tall','Prosent','800','25','=A2*B2',function(a,b){return a*b/100}],['Tall eller pris','Prosent som skal trekkes fra','800','25','=A2*(1-B2)',function(a,b){return a*(1-b/100)}],['Tall eller pris','Prosent som skal legges til','800','25','=A2*(1+B2)',function(a,b){return a*(1+b/100)}],['Gammelt tall','Nytt tall','800','1000','=(B2-A2)/A2',function(a,b){return(b-a)/a*100},1],['Delen','Det hele','200','800','=A2/B2',function(a,b){return a/b*100},1],['Pris med prosenten','Prosent som er lagt til','1000','25','=A2/(1+B2)',function(a,b){return a/(1+b/100)}]];
+function tall(s){s=s.replace(/[\s%]|kr/gi,'').replace(',','.');return s===''?NaN:Number(s)}
+function regn(){var v=V[$('p-v').value],r=v[5](tall($('p-a').value),tall($('p-b').value));$('p-s').textContent=isFinite(r)?r.toLocaleString('nb-NO',{maximumFractionDigits:2})+(v[6]?' %':''):'Fyll inn to tall. Du kan ikke dele på null.';$('p-f').textContent=v[4];$('p-m').textContent=v[6]?'Sett prosentformat på cellen med formelen.':'B2 må være en prosentcelle, for eksempel 25 %, ikke 25.'}
+function bytt(){var v=V[$('p-v').value];$('p-la').textContent=v[0];$('p-lb').textContent=v[1];$('p-a').value=v[2];$('p-b').value=v[3];regn()}
+$('p-v').addEventListener('input',bytt);$('p-a').addEventListener('input',regn);$('p-b').addEventListener('input',regn);kopi($('p-k'),function(){return $('p-f').textContent});bytt()
+})();</script>
+
+<footer class="foot"><div class="in"><a href="/">fugle.no</a><a href="/tjenester/">Tjenester</a><a href="/tjenester/ki-losninger-for-bedrifter/">KI-løsninger for bedrifter</a><a href="/tjenester/automatisering-for-handverkere/">Automatisering for håndverkere</a><a href="/tjenester/nettside-for-rorlegger/">Nettside for rørleggere</a><a href="/tjenester/nettside-for-elektriker/">Nettside for elektrikere</a><a href="/guider/">Guider</a></div></footer>
+
+</body>
+</html>

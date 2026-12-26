@@ -69,6 +69,20 @@ article th:last-child,article td:last-child{padding-right:0}
 .verktoy .v-svar{margin-top:8px;padding:14px 16px;background:var(--paper);border-radius:10px;overflow-wrap:anywhere}
 .verktoy .kode{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.95rem}
 .verktoy mark{background:var(--yellow);color:#17211E;border-radius:3px;padding:0 3px}
+.verktoy .linjer{white-space:pre-line}
+.verktoy ol.v-svar{padding-left:2.4em}
+.verktoy button:disabled{opacity:.4;cursor:not-allowed}
+.verktoy input[type=color]{height:52px;padding:6px}
+.verktoy input[type=range]{padding:0;border:0;background:none;accent-color:var(--blue)}
+.verktoy .hake{font-weight:400}
+.verktoy .hake input{display:inline-block;width:20px;height:20px;margin:0 8px 0 0;vertical-align:-4px;accent-color:var(--blue)}
+.v-bilde{margin-top:22px;background:#fff;border-radius:14px;padding:12px;text-align:center}
+.v-bilde canvas{display:block;margin:0 auto;max-width:100%;height:auto;max-height:420px}
+#q-c{width:260px}
+.v-bilde.ruter{background:repeating-conic-gradient(#dfe3e0 0 25%,#fff 0 50%) 0 0/22px 22px}
+.v-logo{display:grid;gap:12px;margin-top:10px}
+.v-logo canvas{display:block;width:100%;height:auto;border-radius:12px}
+.v-logo div canvas{width:44px;border-radius:10px}
 @media (max-width:960px){
   .gdel .in{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:0;border:0}
   .innhold{position:static;max-height:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
