@@ -38,7 +38,7 @@
 .toggle button[hidden]{display:none}
 .rest{margin-top:40px;background:var(--paper);color:var(--ink);border-radius:26px;padding:8px clamp(20px,3vw,40px)}
 .rest[hidden]{display:none}
-.rest li{list-style:none;display:grid;grid-template-columns:210px 1fr auto;gap:8px 32px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
+.rest li{list-style:none;display:grid;grid-template-columns:210px 1fr;gap:8px 32px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
 .rest li:first-child{border:0}
 .rest h3 a{text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--yellow)}
 .rest p{color:var(--muted);max-width:40em}
