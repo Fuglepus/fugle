@@ -23,7 +23,9 @@
 .own{display:grid;grid-template-columns:1.1fr 1fr;gap:16px 56px;align-items:center;margin-bottom:clamp(20px,4vw,56px);padding:clamp(24px,2.6vw,34px) 0 clamp(30px,3.4vw,48px);border-top:1px solid var(--line);color:var(--ink);background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(-2px -100vmax 0)}
 .own h2{font-size:clamp(1.35rem,2vw,1.75rem)}
 .own p{color:var(--muted);font-size:1.05rem}
-.three-up{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:20px}
+.three-up{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:20px}
+.three-up>*{grid-column:span 2}
+.three-up>:nth-child(-n+2){grid-column:span 3}
 .proj{background:#fff;color:#17211E;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .proj .shot{border-radius:0;box-shadow:none;border-bottom:1px solid #DDE2DC}
 .proj div{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
@@ -47,6 +49,7 @@
 .also{margin-top:32px;color:var(--muted);max-width:44em}
 @media (max-width:960px){
   .first,.three-up,.own{grid-template-columns:1fr}
+  .three-up>:nth-child(n){grid-column:auto}
   .first>div{padding:0 8px 10px}
   .rest li{grid-template-columns:1fr}
 }
